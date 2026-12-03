@@ -22,7 +22,7 @@ created: 2026-12-03
 | D3 | `00_OCCUPATION/` holds the work series (01–12) plus its two overviews. |
 | D4 | The 13 lineages are the top-level spine: `01_GROWER_AND_HERDER/` … `13_SCRIBE_AND_RECORD_KEEPER/`. Each holds its tree note and its occupations. |
 | D5 | An occupation lives under its **primary parent** lineage. Other parents' tree notes link to it. |
-| D6 | Each occupation folder has `00_overview.md`, `01_guide.md` (how to get in) and `01_path.md` (how to grow). Guide and path are separate notes. |
+| D6 | Each occupation folder has `00_overview.md`, `00_guide.md` (how to get in) and `00_path.md` (how to grow). Guide and path are separate notes, and all three take `00_` because together they introduce the occupation (first named `01_guide`/`01_path`, renamed 2026-12-03 after Phase 2). |
 | D7 | Links to notes that stay in other vaults become **GitHub URL** links: `[Text](https://github.com/oat431/<repo>/blob/main/<url-encoded path>)`. |
 | D8 | Migration doesn't add new content. Missing halves get a stub marked "to write". The writing happens in Phase 4. |
 
@@ -54,18 +54,18 @@ Inside each occupation folder:
 | Source file | Destination |
 |---|---|
 | `<Name> - Overview.md` | `00_overview.md` |
-| `00_University_Guide_and_Career_Paths.md` | split at the "Career Paths" heading: the career-paths section goes to `01_path.md`, everything else (university guide, licensing, terminology, "is it right for you") goes to `01_guide.md`. Both keep the Related Notes section. |
+| `00_University_Guide_and_Career_Paths.md` | split at the "Career Paths" heading: the career-paths section goes to `00_path.md`, everything else (university guide, licensing, terminology, "is it right for you") goes to `00_guide.md`. Both keep the Related Notes section. |
 | numbered study notes, `source.md`, course files | same filenames |
-| `3d_animator/` (no university guide) | `01_guide.md` and `01_path.md` created as stubs |
+| `3d_animator/` (no university guide) | `00_guide.md` and `00_path.md` created as stubs |
 
 ### Software engineering career map (`swe-knowledge/career-path/`)
 
 | Source | Destination |
 |---|---|
-| `00_Career_Path_Overview.md` | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/01_path.md` |
+| `00_Career_Path_Overview.md` | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path.md` |
 | `audit.md` | `…/software_engineer/audit.md` |
 | `01_Software_Engineer/` … `19_Forward_Deployed_Engineer/` | `…/software_engineer/` (same folder names) |
-| (none) | `…/software_engineer/00_overview.md` and `01_guide.md` as stubs |
+| (none) | `…/software_engineer/00_overview.md` and `00_guide.md` as stubs |
 
 ## Link rules
 
@@ -90,18 +90,45 @@ Inside each occupation folder:
 - [x] `.obsidian` set up: Blue Topaz theme, obsidian-git plugin
 - [x] `LICENSE` (Unlicense), `README.md`, this plan
 - [x] `00_OCCUPATION/` and the 13 lineage folders (`.gitkeep` placeholders)
-- [ ] First commit
-- [ ] GitHub repo `oat431/occupation-knowledge` (public): Panomete creates it, or approves it first
+- [x] First commit (by Panomete)
+- [x] GitHub repo `oat431/occupation-knowledge` set as `origin`
 
-### Phase 2: Migrate by copying
+### Phase 2: Migrate by copying ✅ (2026-12-03, uncommitted until reviewed)
 
-- [ ] Copy the files per the mapping. The originals stay untouched.
-- [ ] Rename the overview, guide and path files, and split the 7 university guides.
-- [ ] Create the stubs (D8).
-- [ ] Rewrite links per the link rules, with a script that writes a report: links changed per file, external targets, and anything it could not resolve.
-- [ ] Link check: no broken links except those already broken in the sources.
-- [ ] Open the vault in Obsidian, spot-check the graph and a few notes from each source.
-- [ ] Update `README.md` (status line, note counts), remove the `.gitkeep` files from folders that now have notes, commit.
+- [x] Copy the files per the mapping. The originals stay untouched (all three source repos: 0 changes).
+- [x] Rename the overview, guide and path files, and split the 7 university guides.
+- [x] Create the stubs (D8).
+- [x] Rewrite links per the link rules, with a script that writes a report.
+- [x] Link check: no broken links except those already broken in the sources.
+- [ ] Open the vault in Obsidian, spot-check the graph and a few notes from each source (Panomete).
+- [x] Update `README.md` (status line, note counts), remove the `.gitkeep` files.
+- [ ] Commit (Panomete).
+
+#### Phase 2 report
+
+| Measure | Result |
+|---|---|
+| Source files read | 1,148 |
+| Notes written | 1,159 (1,148 + 7 guide halves + 4 stubs) |
+| Wikilinks left as they were | 4,050 |
+| Wikilinks rewritten to new paths | 2,677 |
+| Links turned into GitHub URLs | 1,252 |
+| Guide splits checked line by line | 7 of 7, no lines lost |
+| Longest file path | 221 characters (Windows limit 260) |
+
+**Fixed along the way (17 links).** These links used a folder path that didn't exist but named a unique note, so they now point at that note. 13 are in `02_Senior_Software_Engineer/09_Promotion_Evidence_and_Capstone/07_Mid_to_Senior_Promotion.md`, which linked `02_Senior_Software_Engineer/05_Career_Ladders` and similar paths without the `09_…` folder. The other 4 are in nurse `01_Foundation_Sciences` (3) and the nurse overview (1), which linked `body-of-knowledge/Science/…` instead of `general-knowledge/Science/Fundamental/…`; they are now GitHub URLs.
+
+**Table pipes fixed after Phase 2 (194 rows, 49 files).** Wikilinks with an alias inside a table must write the pipe as `\|`, or the table splits into an extra column. 118 rows were already wrong in `swe-knowledge/career-path`; 76 more came from the migration script giving bare table links an alias with a plain pipe. All are escaped now, and the Career Families table in `software_engineer/00_path` (which a formatter had padded around the split) was rebuilt to its 4 columns.
+
+**Still broken (10 links, all already broken in the sources).** Most point at occupations that don't exist yet, so they are Phase 4 candidates:
+
+| Note | Missing target |
+|---|---|
+| `03_MAKER/engineer/00_overview` | architect, technician |
+| `07_HEALER/nurse/00_overview` | doctor (medicine), pharmacist |
+| `07_HEALER/psychologist/00_overview` | doctor (medicine), psychiatrist, social worker |
+| `11_RULER_AND_STEWARD/lawyer/00_overview` | judge / prosecutor, diplomat |
+| `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/audit` | a literal `[[link]]` placeholder |
 
 ### Phase 2b: Relocate the Hermes references
 
@@ -117,8 +144,8 @@ Inside each occupation folder:
 
 ### Phase 4: Write (after migration)
 
-- [ ] `software_engineer/00_overview.md` and `01_guide.md` (Thai CS/SE degree, TCAS)
-- [ ] `3d_animator/01_guide.md` and `01_path.md`
+- [ ] `software_engineer/00_overview.md` and `00_guide.md` (Thai CS/SE degree, TCAS)
+- [ ] `3d_animator/00_guide.md` and `00_path.md`
 - [ ] Cross-links from secondary parents (04 → engineer, 08 → nurse, 10 → accountant)
 - [ ] Occupations for the empty lineages, when a real question appears
 - [ ] Ikigai: the later goal

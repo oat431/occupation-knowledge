@@ -13,15 +13,15 @@ created: 2026-12-03
 
 An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
 
-> **Status:** Phase 1, skeleton only. The notes are copied in during Phase 2; see [[MIGRATION_PLAN]].
+> **Status:** Phase 2 done (2026-12-03): 1,159 notes migrated, originals still in place until Phase 3. See [[MIGRATION_PLAN]].
 
 ## Three lenses, one spine
 
 | Lens | Question | Where it lives |
 |---|---|---|
 | Work | Why do humans work, how is work mapped, where do new jobs come from? | `00_OCCUPATION/` |
-| Guide | How do I get into this occupation? Degree, admission, licensing. | `NN_LINEAGE/<occupation>/01_guide.md` |
-| Path | How do I grow inside it? Levels, branches, salaries. | `NN_LINEAGE/<occupation>/01_path.md` |
+| Guide | How do I get into this occupation? Degree, admission, licensing. | `NN_LINEAGE/<occupation>/00_guide.md` |
+| Path | How do I grow inside it? Levels, branches, salaries. | `NN_LINEAGE/<occupation>/00_path.md` |
 
 The spine is the **13 lineages of work**: ancestral kinds of work that already existed when writing began, and that today's jobs descend from. Every occupation in this vault lives under exactly one lineage, its primary parent. Its other parents link to it from their own tree notes.
 
@@ -54,25 +54,25 @@ NN_LINEAGE/
 ├── NN_lineage-name.md        ← the family tree note
 └── <occupation>/
     ├── 00_overview.md        ← what the occupation is
-    ├── 01_guide.md           ← how to get in
-    ├── 01_path.md            ← how to grow inside it
+    ├── 00_guide.md           ← how to get in
+    ├── 00_path.md            ← how to grow inside it
     └── ...                   ← numbered study notes, or role folders
 ```
 
 ## Conventions
 
-- Notes inside the vault link with `[[wikilinks]]`, path-qualified where a filename repeats (`[[lawyer/01_guide|Lawyer guide]]`).
+- Notes inside the vault link with `[[wikilinks]]`, path-qualified where a filename repeats (`[[lawyer/00_guide|Lawyer guide]]`).
 - Notes in other vaults are linked by GitHub URL, for example `https://github.com/oat431/swe-knowledge/blob/main/...`.
 - Frontmatter carries `title`, `tags`, and `created: YYYY-MM-DD`.
 
 ## Where the notes came from
 
-| Source | Destination |
-|---|---|
-| `oralita_md/personal/work/` (01–12 + overview) | `00_OCCUPATION/` |
-| `oralita_md/personal/work/lineage-of-work/` | the 13 lineage folders |
-| `general-knowledge/career/` (8 occupation guides) | `<lineage>/<occupation>/` |
-| `swe-knowledge/career-path/` (19 roles) | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/` |
+| Source | Destination | Notes |
+|---|---|---:|
+| `oralita_md/personal/work/` (01–12 + overview) | `00_OCCUPATION/` | 14 |
+| `oralita_md/personal/work/lineage-of-work/` | the 13 lineage folders | 13 |
+| `general-knowledge/career/` (8 occupation guides) | `<lineage>/<occupation>/` | 77 |
+| `swe-knowledge/career-path/` (19 roles) | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/` | 1,055 |
 
 ## License
 
