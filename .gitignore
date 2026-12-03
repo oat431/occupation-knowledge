@@ -1,3 +1,8 @@
 .obsidian
 .vscode
 .DS_Store
+
+# internal notes (local only)
+HANDOFF.md
+MIGRATION_PLAN.md
+.migration/

@@ -13,7 +13,7 @@ created: 2026-12-03
 
 An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
 
-> **Status:** Phase 2 done (2026-12-03): 1,159 notes migrated, originals still in place until Phase 3. See [[MIGRATION_PLAN]].
+> **Status:** migrated 2026-12-03: 1,159 notes. The original folders in the source vaults are removed in a later step.
 
 ## Three lenses, one spine
 
