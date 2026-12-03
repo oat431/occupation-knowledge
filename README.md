@@ -1,0 +1,79 @@
+---
+title: "Occupation Knowledge"
+tags:
+  - occupation
+  - work
+  - career
+  - overview
+  - index
+created: 2026-12-03
+---
+
+# Occupation Knowledge
+
+An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
+
+> **Status:** Phase 1, skeleton only. The notes are copied in during Phase 2; see [[MIGRATION_PLAN]].
+
+## Three lenses, one spine
+
+| Lens | Question | Where it lives |
+|---|---|---|
+| Work | Why do humans work, how is work mapped, where do new jobs come from? | `00_OCCUPATION/` |
+| Guide | How do I get into this occupation? Degree, admission, licensing. | `NN_LINEAGE/<occupation>/01_guide.md` |
+| Path | How do I grow inside it? Levels, branches, salaries. | `NN_LINEAGE/<occupation>/01_path.md` |
+
+The spine is the **13 lineages of work**: ancestral kinds of work that already existed when writing began, and that today's jobs descend from. Every occupation in this vault lives under exactly one lineage, its primary parent. Its other parents link to it from their own tree notes.
+
+## The 13 lineages
+
+Ordered from work on **things**, through work on **people**, to work on **data**.
+
+| # | Lineage | Works on | Occupations in this vault |
+|---|---|---|---|
+| 01 | `01_GROWER_AND_HERDER/` | things | agriculture |
+| 02 | `02_HUNTER_FISHER_AND_GATHERER/` | things | — |
+| 03 | `03_MAKER/` | things | engineer |
+| 04 | `04_BUILDER/` | things | — (civil engineering links from 03) |
+| 05 | `05_CARRIER/` | things | — |
+| 06 | `06_WARRIOR_AND_GUARD/` | people | — |
+| 07 | `07_HEALER/` | people | nurse, psychologist |
+| 08 | `08_CARER_AND_SERVANT/` | people | — (nurse links from 07) |
+| 09 | `09_PERFORMER_AND_ARTIST/` | people | 3d_animator |
+| 10 | `10_MERCHANT/` | people and data | — (accountant links from 13) |
+| 11 | `11_RULER_AND_STEWARD/` | people and data | lawyer |
+| 12 | `12_PRIEST_AND_SCHOLAR/` | data | teacher |
+| 13 | `13_SCRIBE_AND_RECORD_KEEPER/` | data | accountant, software_engineer |
+
+An empty lineage is an open slot, not a gap: an occupation joins when there is a real reason to write it.
+
+## Folder shape
+
+```
+NN_LINEAGE/
+├── NN_lineage-name.md        ← the family tree note
+└── <occupation>/
+    ├── 00_overview.md        ← what the occupation is
+    ├── 01_guide.md           ← how to get in
+    ├── 01_path.md            ← how to grow inside it
+    └── ...                   ← numbered study notes, or role folders
+```
+
+## Conventions
+
+- Notes inside the vault link with `[[wikilinks]]`, path-qualified where a filename repeats (`[[lawyer/01_guide|Lawyer guide]]`).
+- Notes in other vaults are linked by GitHub URL, for example `https://github.com/oat431/swe-knowledge/blob/main/...`.
+- Frontmatter carries `title`, `tags`, and `created: YYYY-MM-DD`.
+
+## Where the notes came from
+
+| Source | Destination |
+|---|---|
+| `oralita_md/personal/work/` (01–12 + overview) | `00_OCCUPATION/` |
+| `oralita_md/personal/work/lineage-of-work/` | the 13 lineage folders |
+| `general-knowledge/career/` (8 occupation guides) | `<lineage>/<occupation>/` |
+| `swe-knowledge/career-path/` (19 roles) | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/` |
+
+## License
+
+Public domain, under [The Unlicense](LICENSE).
