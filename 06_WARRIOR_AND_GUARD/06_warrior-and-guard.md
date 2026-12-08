@@ -71,6 +71,8 @@ The modern soldier was made by the French Revolution. On **16 August 1793** the 
 
 The word **police** comes through French from Latin *politia*, the administration of a city, from Greek *politeia*, citizenship. For centuries the work was local: a town watch, a constable, a night watchman paid by the parish. The watch caught drunks and raised alarms; it did not investigate. The **thief-taker** was the private alternative, a bounty hunter who recovered stolen goods for a fee, and the line between thief-taker and thief was thin.
 
+The modern branch has its own occupation folder: **[[06_WARRIOR_AND_GUARD/police_officer/00_overview|police officer]]** — ranks, entry paths, and career growth in today's force.
+
 The **Metropolitan Police** changed the model. Founded by Home Secretary **Robert Peel** under the Metropolitan Police Act **1829**, with the first constables on the streets of London on **29 September 1829**, it was a paid, uniformed, disciplined force under central command, and its stated purpose was prevention rather than detection. The force's early principles, often called policing by consent, made the officer a citizen in uniform rather than a soldier in a barracks. Professionalisation followed: fingerprints (Galton's work of **1892**), radio dispatch, the emergency telephone, and CCTV each added a branch, and the **detective** became a specialist inside the force.
 
 ### 3.3 The firefighter: the vigiles and the municipal brigade
@@ -137,7 +139,7 @@ The core of the habitat is public (O 84), which is unusual in this folder: most 
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The police branch is written up in detail: [[06_WARRIOR_AND_GUARD/police_officer/00_guide|police officer guide]].
 
 Historically the door was the **levy**: a lord called his tenants, a city called its watch, a state called its subjects. The officer's door was property: in Britain, commissions were bought and sold until the **Cardwell Reforms** abolished purchase on **1 November 1871**, and the academy gradually replaced it. The modern door is a **standard**: a medical, a fitness test, a background check, and a training course. The constant is that the family admits people on a test of **trustworthiness**, because the work is force.
 
