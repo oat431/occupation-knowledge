@@ -63,6 +63,8 @@ flowchart LR
 
 ### 3.1 The soldier: from legionary to conscript to professional
 
+> The modern occupation folder: **[[06_WARRIOR_AND_GUARD/soldier/00_overview|soldier]]** — ranks of all three forces, conscription, entry paths, and military pay.
+
 The Roman legion is the first army in this tree with a career structure. Augustus' legions were permanent units with standards, a chain of command, engineers, and a retirement promise; the soldier's loyalty ran through his oath to the emperor, not to a city. Medieval kings called knights and levies, but **gunpowder** made the armoured knight obsolete: cannon appeared at Crécy in **1346**, and infantry with firearms became the core of armies.
 
 The modern soldier was made by the French Revolution. On **16 August 1793** the National Convention decreed the **levée en masse**, conscripting able-bodied men aged 18 to 25; the nation itself became the army's reservoir. **Napoleon** turned the mass levy into a professional instrument with the corps system, a staff, and a career officer corps. The 19th century spread conscription across Europe, and the two world wars made it total; the professional volunteer army is a late 20th-century correction, not the historical norm.
