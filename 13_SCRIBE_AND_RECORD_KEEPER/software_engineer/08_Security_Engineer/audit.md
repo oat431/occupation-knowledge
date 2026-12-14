@@ -23,7 +23,7 @@ tags:
 | Words | ~54k (avg ~1,080/note) |
 | Wikilinks | All resolve ✅ |
 | Module → topic navigation | ❌ Modules 01, 02, 05, 06, 07 list topics as `` `file.md` `` text (30 topics not clickable); `07_.../06_Security_Governance_and_Enablement` has **no inbound links** |
-| External template paths | ⚠️ 89 references (84 lines) across 33 notes point to `F:\obsidian_note\document_template\14_Security\...`, a folder **outside this vault**, as plain text (not clickable, machine-specific) |
+| External template paths | ⚠️ 89 references (84 lines) across 33 notes point to `~/knowledge_base/document_template/14_Security/...`, a folder **outside this vault**, as plain text (not clickable, machine-specific) |
 | Frontmatter | `created` missing in **50/50** |
 | Exercises | **42/42** ✅ |
 | Checklists / templates in topics | 0/42 · 0/42 (module overviews do have checklists) |
@@ -60,7 +60,7 @@ tags:
 
 ## ⚠️ What to Improve
 
-- **Make the template references usable.** Replace `F:\obsidian_note\document_template\14_Security\Threat-Model.md` and similar with `obsidian://open?vault=document_template&file=14_Security%2FThreat-Model` URIs, or copy the security templates into this vault's `document-template/`. Plain absolute paths aren't clickable and break on any other machine.
+- **Make the template references usable.** Replace `~/knowledge_base/document_template/14_Security/Threat-Model.md` and similar with `obsidian://open?vault=document_template&file=14_Security%2FThreat-Model` URIs, or copy the security templates into this vault's `document-template/`. Plain absolute paths aren't clickable and break on any other machine.
 - **Fix navigation.** Convert backtick filenames to wikilinks in modules 01, 02, 05, 06, 07, and link `07_.../06_Security_Governance_and_Enablement` from its module overview.
 - **Add a "Standards Mapping" line to each "Core Frameworks" section,** e.g., "This scorecard complements CVSS + EPSS + KEV; here's when each misleads".
 - **Add `created`** to all 50 notes.

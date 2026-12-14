@@ -143,7 +143,7 @@ The same topics recur at different levels, which is fine because text duplicatio
 | `created` missing | All 19 role overviews + root; all of Security, Data/ML, Product Manager, Applied AI; most of SRE and Senior | **279 / 965** | Add `created:` |
 | Mixed frontmatter schemas | Senior alone uses 7 key sets (`note_type` vs `type`, `career_path` vs `role`, …) | N/A | Adopt one schema |
 | Date typo | Senior `09_...` (4 notes): `2026-01-05` → git says `2026-08-05` | 4 | Correct |
-| Absolute paths to a folder outside the vault | Security (`F:\obsidian_note\document_template\...`) | 89 refs / 33 notes | `obsidian://` URIs or in-vault copies |
+| Absolute paths to a folder outside the vault | Security (`~/knowledge_base/document_template/...`) | 89 refs / 33 notes | `obsidian://` URIs or in-vault copies |
 | Wikilink targets with spaces (vault convention) | 161 notes → 53 targets in BOK / SWEBOK folders | 472 links (7%) | Rename the *target* files vault-wide (Obsidian updates links); outside `career-path` |
 | Stale labels | Root says "career overviews only"; "Suggested Future Note Route" in 18/19 role overviews; "(planned)" in Applied AI and FDE; Quality trackers show "- [ ] … - Complete" | N/A | Rename or remove |
 | Malformed table | Senior role overview (`\|\|` header → 4 cells vs 3) | 1 | Fix header |
