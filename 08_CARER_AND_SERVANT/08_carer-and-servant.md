@@ -75,6 +75,8 @@ The status climb came in the 19th century, when the restaurant and the grand hot
 
 The chef is the cook who no longer cooks every dish: he designs the menu, runs the brigade, and answers for the kitchen. The climb is organizational, not legal. No law says who may call themselves a chef, and no licence protects the title.
 
+> The modern occupation folder: **[[08_CARER_AND_SERVANT/chef/00_overview|chef]]** — the brigade today, the hygiene training and skill tests, schools, pay, and working abroad.
+
 ### 3.2 The nanny and the wet nurse: the intimate branch
 
 The word **nurse** began as the word for a wet nurse. It comes from the Latin *nutrix*, a woman who suckles a child, and in ancient Rome the *nutrix* was often a slave. The healer's tree later took the word for the medical nurse (1860, [[07_healer]]).
@@ -150,7 +152,7 @@ The habitat tells the history. The nanny sits in T, the household, because the j
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The chef branch is written up in detail: [[08_CARER_AND_SERVANT/chef/00_guide|chef guide]].
 
 The historical door was the household itself. You entered service by being born into it, by being sent into it as a child, or by migrating into it, and the training was done in the house, by watching. The professional doors came later: the apprenticeship kitchen, the nanny college (Norland, 1892), the hotel school (Lausanne, 1893), and the social work school (New York, 1898). The ancestor's door was a back door; the descendants' doors are front doors with a diploma.
 
