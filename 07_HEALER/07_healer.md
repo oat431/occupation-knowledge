@@ -58,6 +58,7 @@ flowchart LR
     PH["Physician"] -->|"split"| SP["Medical specialists"]
     PH -->|"new tool, 1895"| RAD["Radiologist"]
     RAD -->|"split, by the 1930s"| RT["Radiographer"]
+    PH -->|"new tool, split 1928"| MT["Medical technologist"]
     PRI["Priest and scholar"] -.->|"merge, 1879"| PSY["Psychologist<br/>(main ancestor: scholar)"]
     PH -.->|"merge"| PSY
     PH -->|"split, EHR era"| MS["Medical scribe<br/>being automated by AI scribes"]
@@ -71,6 +72,10 @@ flowchart LR
 The physician's branch is the one that went to school. Europe's first and most important medieval medical school, the Schola Medica Salernitana in Salerno, was founded in the 9th century and began in the dispensary of a monastery: a merge with the priest and scholar line. From there the learned physician became a university graduate, and specialization did the rest: one branch per organ, age group, and method.
 
 New tools grew new branches. On 8 November 1895 Wilhelm Röntgen discovered X-rays, and medical imaging was born. For its first three decades there was no standard line between the technician who took the images and the physician who read them; by the 1930s the branch had split into the **radiographer** (a technologist) and the **radiologist** (a physician).
+
+The laboratory split the same way. Pathologists trained assistants to run their tests, and in 1928 the American Society of Clinical Pathologists set up a registry to certify them; the **medical technologist** runs and signs the test, the **pathologist** (a physician) diagnoses from it. In Thailand the technologist gained a separate licensing council under the Medical Technology Profession Act of 2004 (พ.ศ. 2547).
+
+> The modern occupation folder: **[[07_HEALER/medical_technologist/00_overview|medical technologist]]** — the licence, accredited schools, the council exam, pay, and working abroad.
 
 ### 3.2 The surgeon: the craft that climbed twice
 
@@ -101,14 +106,14 @@ The newest branch is not clinical at all. In the electronic health record era, p
 
 ### 3.7 In Thailand: two healer lines side by side
 
-Thailand runs both main branches of this tree at once. The traditional line continues through แพทย์แผนไทย (Thai traditional medicine practitioners) and หมอนวด (traditional massage therapists), with Wat Pho as its historic school. The Western line was institutionalized when King Chulalongkorn founded Siriraj Hospital in 1888, the first public hospital in Thailand, and its medical school, the Bhatayakorn School (โรงเรียนแพทยากร), opened there in May 1889. The Thai names map onto the tree: แพทย์ (physician), ศัลยแพทย์ (surgeon), ทันตแพทย์ (dentist), เภสัชกร (pharmacist), พยาบาล (nurse).
+Thailand runs both main branches of this tree at once. The traditional line continues through แพทย์แผนไทย (Thai traditional medicine practitioners) and หมอนวด (traditional massage therapists), with Wat Pho as its historic school. The Western line was institutionalized when King Chulalongkorn founded Siriraj Hospital in 1888, the first public hospital in Thailand, and its medical school, the Bhatayakorn School (โรงเรียนแพทยากร), opened there in May 1889. The Thai names map onto the tree: แพทย์ (physician), ศัลยแพทย์ (surgeon), ทันตแพทย์ (dentist), เภสัชกร (pharmacist), พยาบาล (nurse), นักเทคนิคการแพทย์ (medical technologist).
 
 ## 4. The moves in this tree
 
 | Move | Cases in this tree |
 |---|---|
 | **Status climb** | surgeons leave the barbers (1745) and become a royal college (1800); apothecaries licensed as practitioners (1815); first dental college (1840); pharmaceutical society (1841); nurse training school (1860); the pharmacists' society becomes a royal college (2025) |
-| **Split** | physician, barber-surgeon, apothecary, dentist, and midwife from the healer; medical specialties; radiographer and radiologist (by the 1930s) |
+| **Split** | physician, barber-surgeon, apothecary, dentist, and midwife from the healer; medical specialties; radiographer and radiologist (by the 1930s); medical technologist and pathologist (from 1928) |
 | **Merge** | priest and healer (monastic medicine, Buddhist medicine); merchant and healer (the apothecary); carer and healer (the nurse); scribe and healer (the medical scribe) |
 | **New tool** | X-rays (1895) and medical imaging; electronic health records (the medical scribe); AI scribes |
 | **Death or absorption** | the barber's surgical role; the human medical scribe, now being automated |
@@ -119,7 +124,7 @@ Compare this with [[13_scribe-and-record-keeper]]. The scribe tree is driven by 
 
 | ISIC Rev.4 | Division | Descendants found there |
 |---|---|---|
-| Q | 86: Human health activities (hospitals; medical and dental practice) | physicians, surgeons, dentists, nurses, radiographers |
+| Q | 86: Human health activities (hospitals; medical and dental practice) | physicians, surgeons, dentists, nurses, radiographers, medical technologists |
 | Q | 87-88: Residential care; social work without accommodation | nurses and care workers (the carer seam) |
 | G | 47: Retail trade (pharmacies) | community pharmacists: the merchant seam, still visible |
 | C | 21: Manufacture of pharmaceutical products | industrial pharmacists, chemists |
@@ -146,7 +151,7 @@ The habitat tells the history. The community pharmacist still works in retail (G
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The medical technologist branch is written up in detail: [[07_HEALER/medical_technologist/00_guide|medical technologist guide]].
 
 For centuries this family had two doors, and the door decided the status: physicians entered through the university, while surgeons and apothecaries entered through apprenticeship to a guild. The status climbs in this tree are largely the story of the apprenticeship doors being rebuilt as university doors, ending in today's licensing examinations, which control entry to every branch.
 
@@ -154,6 +159,8 @@ For centuries this family had two doors, and the door decided the status: physic
 
 - Abbott, A. (1988). *The System of Professions: An Essay on the Division of Expert Labor*. University of Chicago Press.
 - Royal College of Surgeons of England. (n.d.). History of the RCS. https://www.rcseng.ac.uk/about-the-rcs/history-of-the-rcs/
+- American Society for Clinical Pathology. (2018). History 1930–1962. https://s3.amazonaws.com/ascpcdn/static/BOC/elinks/2018/History-1930-1962.pdf
+- American Society for Clinical Laboratory Science. (n.d.). History of the Medical Laboratory Science Profession. https://ascls.org/history-of-the-medical-laboratory-science-profession/
 - The Barbers' Company. (n.d.). History of the Company. https://barberscompany.org/history-of-the-company/
 - Wikipedia articles, accessed 2026-12-01: Apothecary; Barber surgeon; Code of Hammurabi; Faculty of Medicine Siriraj Hospital, Mahidol University; Florence Nightingale Faculty of Nursing, Midwifery and Palliative Care; Hesy-Ra; Medical scribe; Radiographer; Royal College of Pharmacy; Royal College of Surgeons of England; Schola Medica Salernitana; Siriraj Hospital; Traditional Thai medicine; University of Maryland School of Dentistry; Wat Pho; Wilhelm Wundt; Worshipful Society of Apothecaries.
 
