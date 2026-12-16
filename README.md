@@ -70,7 +70,7 @@ Ordered from work on **things**, through work on **people**, to work on **data**
 | 04 | `04_BUILDER/` | things | — (civil engineering links from 03) |
 | 05 | `05_CARRIER/` | things | — |
 | 06 | `06_WARRIOR_AND_GUARD/` | people | police_officer, soldier |
-| 07 | `07_HEALER/` | people | nurse, psychologist, medical_technologist |
+| 07 | `07_HEALER/` | people | nurse, psychologist, medical_technologist, physical_therapist |
 | 08 | `08_CARER_AND_SERVANT/` | people | chef (nurse links from 07) |
 | 09 | `09_PERFORMER_AND_ARTIST/` | people | 3d_animator |
 | 10 | `10_MERCHANT/` | people and data | — (accountant links from 13) |
