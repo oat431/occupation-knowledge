@@ -96,6 +96,8 @@ The trader took the gap of **price**. A merchant who buys grain in autumn and se
 
 The purest descendant has no shop, no brand, no customer relationship: only the price and the position. Electronic markets added speed, and the algorithmic trader is the latest leaf, a merchant whose judgement has been written as a rule and handed to a machine.
 
+> The modern occupation folder: **[[10_MERCHANT/trader/00_overview|trader]]** — whose money is being traded, the four doors in Thailand, registration and red lines, pay, and the odds of living off your own account.
+
 ### 3.6 In Thailand: the shophouse and the market
 
 Thai keeps the whole family in ordinary words: **ตลาด** (market), **พ่อค้า** (trader), **แม่ค้า** (market vendor, usually a woman). The bazaar form never left: the market stall and the shophouse remain the base unit of Thai retail.
@@ -144,7 +146,7 @@ The habitat shows the occupation-versus-industry lesson of [[02_domains-of-work]
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The trader branch is written up in detail: [[10_MERCHANT/trader/00_guide|trader guide]] and [[10_MERCHANT/trader/00_path|trader path]].
 
 For most of history the door was the counting house: a boy was apprenticed to a merchant, learned the ledger, the letter, and the road, and inherited a share or a territory if he was useful. The modern doors are the business school, the sales training programme, and the platform itself, which lets anyone open a stall without a lease. It still admits people by **capital plus trust**.
 

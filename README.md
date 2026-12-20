@@ -13,7 +13,7 @@ created: 2026-12-03
 
 An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
 
-> **Status:** 15 occupations, each with the same four starting notes (since 2026-12-20). `software_engineer` is the one developed beyond them, with 19 role folders. Migrated from other vaults on 2026-12-03.
+> **Status:** 16 occupations, each with the same four starting notes (since 2026-12-20). `software_engineer` is the one developed beyond them, with 19 role folders. Migrated from other vaults on 2026-12-03.
 
 ## Pre-flight: set up `~/knowledge_base`
 
@@ -73,7 +73,7 @@ Ordered from work on **things**, through work on **people**, to work on **data**
 | 07 | `07_HEALER/` | people | doctor, nurse, psychologist, medical_technologist, physical_therapist |
 | 08 | `08_CARER_AND_SERVANT/` | people | chef (nurse links from 07) |
 | 09 | `09_PERFORMER_AND_ARTIST/` | people | 3d_animator |
-| 10 | `10_MERCHANT/` | people and data | — (accountant links from 13) |
+| 10 | `10_MERCHANT/` | people and data | trader (accountant links from 13) |
 | 11 | `11_RULER_AND_STEWARD/` | people and data | lawyer |
 | 12 | `12_PRIEST_AND_SCHOLAR/` | data | teacher |
 | 13 | `13_SCRIBE_AND_RECORD_KEEPER/` | data | accountant, software_engineer |
@@ -104,7 +104,7 @@ Every occupation starts with those four notes and nothing else. Copy the set fro
 | `00_path.md` | Part B, §8–13: whole path, pay, settings, abroad, honest notes, questions to ask |
 | `source.md` | Law and licence first, then schools, pay, history, Last Verified, How to verify |
 
-Where an occupation has several doors or no licence, the guide's sections follow the doors instead (chef, police officer, soldier).
+Where an occupation has several doors or no licence, the guide's sections follow the doors instead (chef, police officer, soldier, trader).
 
 - ✅ = page opened and read. 🔎 = seen only in a search summary. An unknown stays written as unknown.
 - Go deeper only after the four are solid. `software_engineer` shows how far that can go: role folders, then modules, then topic notes.
