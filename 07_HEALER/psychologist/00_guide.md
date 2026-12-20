@@ -1,30 +1,48 @@
 ---
 title: "Psychologist: Career Guide"
 tags:
+  - psychologist
   - psychology
   - university-guide
   - career-paths
-  - TCAS
-  - salary
-source: "Thai Psychology Council; TCAS; University websites; Department of Mental Health"
-created: 2026-07-27
+  - tcas
+  - licensing-exam
+  - thai-education
+source: "พ.ร.บ.การประกอบโรคศิลปะ (ฉบับที่ 4) พ.ศ. 2556; ประกาศสอบความรู้สาขาจิตวิทยาคลินิก 2564; TCAS70; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
 domain: "Career Guide"
 prerequisites: ["[[07_HEALER/psychologist/00_overview|Psychologist - Overview]]"]
 ---
 
 # Psychologist: Career Guide
 
-> How to grow once you are in: [[07_HEALER/psychologist/00_path|Psychologist career path]]
+> What happens after the degree: [[07_HEALER/psychologist/00_path|Psychologist career path]]
 
-> *"Psychology is one of the most versatile degrees. But if you want to be a licensed clinical psychologist, the path is specific — and you need to know it from the start."*
+> *ปริญญาจิตวิทยาเปิดหลายประตู แต่ประตูห้องตรวจต้องใช้กุญแจดอกเฉพาะ*
 
-This is the practical guide: where to study, how to get in, the licensing process, what you'll earn, and where psychology can take you.
+This is the practical guide: who can apply, which programmes there are, how admission works, what it costs, and how the clinical licence works.
+
+> **⚠️ เกณฑ์เปลี่ยนทุกปี** กฎหมายตรวจเมื่อ 20 ธ.ค. 2569 ข้อที่มี 🔎 เห็นจากสรุปผลค้นหาเท่านั้น ค่าเรียนและน้ำหนักคะแนนมาจากโน้ตเดิมที่ยังไม่ได้ตรวจซ้ำ ก่อนสมัครให้เปิดหน้าทางการจาก [[07_HEALER/psychologist/source|แหล่งข้อมูล]]
 
 ---
 
-## Part A: University Guide (แนวทางเข้าศึกษา)
+## Part A: The Doors In
 
-### 1 | Admission Requirements
+| ขั้น | ทำอะไร | ใช้เวลา | ด่าน |
+|---|---|---|---|
+| **1. เลือกสาย** | คลินิก หรือไม่ใช่คลินิก | ก่อนสมัคร | ถ้าเลือกคลินิก หลักสูตรต้องตรงเงื่อนไขใบอนุญาต |
+| **2. เรียน** | ปริญญาตรีทางจิตวิทยา | 4 ปี | สถิติและวิจัยคือวิชาที่คนมักไม่คาดคิด |
+| **3. ฝึกปฏิบัติ** | ฝึกทางคลินิกตามที่คณะกรรมการกำหนด | ต้องตรวจจำนวนเดือน | เฉพาะสายคลินิก |
+| **4. สอบ** | ข้อเขียน ≥ 60% ทุกส่วน แล้วสัมภาษณ์ | แล้วแต่รอบสอบ | เฉพาะสายคลินิก |
+| **5. ทำงาน** | โรงพยาบาล หรือองค์กร | หลังจบ | สายอื่นแข่งด้วยประสบการณ์ ไม่ใช่ใบอนุญาต |
+
+> 🎯 **คำแนะนำ:** ถามคณะเป็นลายลักษณ์อักษรว่า "บัณฑิตหลักสูตรนี้มีสิทธิสอบใบอนุญาตสาขาจิตวิทยาคลินิกหรือไม่" ก่อนยืนยันสิทธิ์
+
+---
+
+### 1 | Who Can Become One
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Requirement | Details |
 |---|---|
@@ -34,44 +52,24 @@ This is the practical guide: where to study, how to get in, the licensing proces
 | **Key aptitude** | Strong reading comprehension, analytical thinking, English skills |
 | **Age** | Typically 17–25 at enrollment |
 
-> **⚡ Key difference from nursing:** Psychology bachelor's programs accept BOTH science and arts tracks! This makes it more accessible for arts-language students.
+**สำหรับใบอนุญาตคลินิก:** คุณสมบัติอยู่ในมาตรา 33 ของ พ.ร.บ.การประกอบโรคศิลปะและประกาศของคณะกรรมการวิชาชีพ เท่าที่เห็น ต้องจบสายจิตวิทยาคลินิกและผ่านการฝึกปฏิบัติตามที่กำหนด 🔎 จำนวนเดือนและรายวิชายังไม่ได้ตรวจ
 
-### 2 | TCAS Admission Rounds
+---
 
-| Round | Period | Description | Suitable For |
+### 2 | Programmes
+
+| University | Faculty | Location | Notable Features |
 |---|---|---|---|
-| **TCAS 1 — Portfolio** | Oct–Dec | Portfolio + GPAX + activities | Students with strong extracurriculars |
-| **TCAS 2 — Quota** | Jan–Mar | Regional/special quotas | Students from specific provinces/schools |
-| **TCAS 3 — Admission 1** | Mar–May | Central admission via TGAT/TPAT + A-Level | Most students |
-| **TCAS 4 — Admission 2** | May–Jun | Direct admission by university | Flexible requirements |
-| **TCAS 5 — Direct** | Jun–Jul | Final round | Remaining seats |
-
-### 3 | Exams Required for Psychology (TCAS 3)
-
-| Exam | Subject | Typical Weight |
-|---|---|---|
-| **TGAT** | Thai General Aptitude Test — communication, thinking, English | 30–50% |
-| **A-Level English** | ภาษาอังกฤษ | 15–25% |
-| **A-Level Biology** | ชีววิทยา (for some programs) | 10–20% |
-| **A-Level Thai / Social Studies** | ภาษาไทย / สังคมศึกษา | 10–15% |
-| **TPAT 1** | Medical Aptitude (for clinical-heavy programs) | Occasionally required |
-
-> **Note:** Psychology is generally less math-intensive than medicine/nursing. The emphasis is on reading, writing, analytical thinking, and English.
-
-### Psychology Programs in Thailand
-
-| University                                 | Faculty                                                                        | Location                                         | Notable Features                                                      |
-| ------------------------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------ | --------------------------------------------------------------------- |
-| **Mahidol University**                     | สถาบันชีววิทยาศาสตร์โมเลกุล (Neuroscience focus) / วิทยาลัยวิทยาศาสตร์การแพทย์ | Bangkok (Salaya)                                 | Neuroscience-heavy; research-focused; international collaborations    |
-| **Kasetsart University**                   | สาขาจิตวิทยา คณะสังคมศาสตร์                                                    | Bangkok (Bang Khen)                              | Strong I-O and community psychology; counseling psychology            |
-| **Srinakharinwirot University**            | สาขาจิตวิทยา คณะมนุษยศาสตร์                                                    | Bangkok                                          | Strong educational psychology; teacher training tradition             |
-| **Burapha University**                     | สาขาจิตวิทยา คณะมนุษยศาสตร์และสังคมศาสตร์                                      | Chonburi                                         | Eastern seaboard; growing clinical program                            |
-| **Prince of Songkla University**           | สาขาจิตวิทยา คณะมนุษยศาสตร์และสังคมศาสตร์                                      | Pattani / Hat Yai                                | Southern Thailand hub; cross-cultural psychology (deep south context) |
-| **Khon Kaen University**                   | คณะมนุษยศาสตร์ฯ                                                                | Khon Kaen                                        | -                                                                     |
-| **Naresuan University**                    | คณะสังคมศาสตร์                                                                 | Phitsanulok                                      | -                                                                     |
-| **Silpakorn University**                   | คณะศึกษาศาสตร์                                                                 | Nakhon Pathom                                    | -                                                                     |
-| **Ramkhamhaeng University**                | คณะศึกษาศาสตร์                                                                 | Bangkok (open university — lower tuition)        | -                                                                     |
-| **Sukhothai Thammathirat Open University** | สาขาวิชาจิตวิทยา | Distance learning (เหมาะสำหรับผู้ที่ทำงานไปด้วย) | -                                                                     |
+| **Mahidol University** | สถาบันชีววิทยาศาสตร์โมเลกุล (Neuroscience focus) / วิทยาลัยวิทยาศาสตร์การแพทย์ | Bangkok (Salaya) | Neuroscience-heavy; research-focused; international collaborations |
+| **Kasetsart University** | สาขาจิตวิทยา คณะสังคมศาสตร์ | Bangkok (Bang Khen) | Strong I-O and community psychology; counseling psychology |
+| **Srinakharinwirot University** | สาขาจิตวิทยา คณะมนุษยศาสตร์ | Bangkok | Strong educational psychology; teacher training tradition |
+| **Burapha University** | สาขาจิตวิทยา คณะมนุษยศาสตร์และสังคมศาสตร์ | Chonburi | Eastern seaboard; growing clinical program |
+| **Prince of Songkla University** | สาขาจิตวิทยา คณะมนุษยศาสตร์และสังคมศาสตร์ | Pattani / Hat Yai | Southern Thailand hub; cross-cultural psychology (deep south context) |
+| **Khon Kaen University** | คณะมนุษยศาสตร์ฯ | Khon Kaen | — |
+| **Naresuan University** | คณะสังคมศาสตร์ | Phitsanulok | — |
+| **Silpakorn University** | คณะศึกษาศาสตร์ | Nakhon Pathom | — |
+| **Ramkhamhaeng University** | คณะศึกษาศาสตร์ | Bangkok (open university — lower tuition) | — |
+| **Sukhothai Thammathirat Open University** | สาขาวิชาจิตวิทยา | Distance learning (เหมาะสำหรับผู้ที่ทำงานไปด้วย) | — |
 
 #### 🏥 Clinical Training Institutions (Postgraduate)
 
@@ -87,7 +85,36 @@ For the **master's in clinical psychology**, these are the premier institutions:
 | **Srithanya Hospital (กรมสุขภาพจิต)** | หลักสูตรเฉพาะทาง | Psychiatric hospital — hands-on clinical training |
 | **Somdet Chaopraya Institute of Psychiatry** | หลักสูตรเฉพาะทาง | Thailand's largest psychiatric hospital |
 
-### 5 | Tuition & Costs (ค่าใช้จ่าย)
+> ⚠️ ตารางนี้ **ไม่ได้บอก** ว่าหลักสูตรไหนใช้สอบใบอนุญาตคลินิกได้ ชื่อคณะบางแห่งไม่ตรงกับใน [[07_HEALER/psychologist/source|แหล่งข้อมูล]] และตารางปริญญาตรียังไม่มีคณะจิตวิทยา จุฬาฯ ให้ตรวจที่เว็บคณะ
+
+---
+
+### 3 | The Admission Routes
+
+| รอบ (TCAS70 ปีการศึกษา 2570) | สมัครเมื่อไร 🔎 | ใช้อะไร | เหมาะกับใคร |
+|---|---|---|---|
+| **1 Portfolio** | เปิดตั้งแต่ปลายปี 2569 แต่ละมหาวิทยาลัยกำหนดเอง | แฟ้มผลงาน GPAX บางแห่งสัมภาษณ์ | คนที่มีผลงานตรงสาขา |
+| **2 Quota** | ราวเดือนมีนาคม แล้วแต่มหาวิทยาลัย | เงื่อนไขพื้นที่หรือโควตา บางแห่งใช้คะแนนสอบ | เด็กในพื้นที่ หรือมีคุณสมบัติพิเศษ |
+| **3 Admission** | 7–11 พ.ค. 2570 ที่ mytcas.com | TGAT / TPAT / A-Level ตามที่คณะกำหนด | คนที่คะแนนสอบดี |
+| **4 Direct Admission** | ปลาย พ.ค.–มิ.ย. แล้วแต่มหาวิทยาลัย | เกณฑ์ของแต่ละคณะ | ที่นั่งที่เหลือ |
+
+**น้ำหนักคะแนนรอบ 3 (จากโน้ตเดิม):**
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
+
+| Exam | Subject | Typical Weight |
+|---|---|---|
+| **TGAT** | Thai General Aptitude Test — communication, thinking, English | 30–50% |
+| **A-Level English** | ภาษาอังกฤษ | 15–25% |
+| **A-Level Biology** | ชีววิทยา (for some programs) | 10–20% |
+| **A-Level Thai / Social Studies** | ภาษาไทย / สังคมศึกษา | 10–15% |
+| **TPAT 1** | Medical Aptitude (for clinical-heavy programs) | Occasionally required |
+
+---
+
+### 4 | What It Costs
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Type | Tuition per Year (Approx.) | Notes |
 |---|---|---|
@@ -96,53 +123,54 @@ For the **master's in clinical psychology**, these are the premier institutions:
 | **Public University — Master's** | ฿30,000–฿80,000 | Clinical master's often more expensive |
 | **International Program** | ฿150,000–฿400,000 | English-medium, often joint degrees |
 
----
+#### ทุน
 
-## Part B: The Licensing Process (การขอรับใบอนุญาต)
-
-### 6 | Becoming a Licensed Psychologist in Thailand
-
-```mermaid
-flowchart LR
-    A["B.Sc./B.A.<br/>Psychology<br/>4 years"] --> B["M.Sc./M.A.<br/>Clinical/Counseling<br/>2 years"]
-    B --> C["Supervised Practice<br/>1,000+ hours"]
-    C --> D["Licensure Exam<br/>สภานักจิตวิทยา"]
-    D --> E["Licensed Psychologist<br/>นักจิตวิทยา"]
-    E --> F["Renewal every 5 years<br/>Continuing Education"]
-```
-
-### 7 | License Categories Under the Psychology Profession Act B.E. 2560
-
-| Category | Education Required | Exam |
+| Scholarship | Sponsor | Details |
 |---|---|---|
-| **นักจิตวิทยาคลินิก (Clinical Psychologist)** | M.Sc./M.A. in Clinical Psychology | Clinical psychology licensure exam |
-| **นักจิตวิทยาการปรึกษา (Counseling Psychologist)** | M.Sc./M.A. in Counseling Psychology | Counseling psychology licensure exam |
-| **นักจิตวิทยาอุตสาหกรรมและองค์การ (I-O Psychologist)** | M.Sc./M.A. in I-O Psychology | I-O psychology exam |
-| **นักจิตวิทยาพัฒนาการ (Developmental Psychologist)** | M.Sc./M.A. in Developmental Psychology | Developmental psychology exam |
-| **นักจิตวิทยาชุมชน (Community Psychologist)** | M.Sc./M.A. in Community Psychology | Community psychology exam |
+| **ทุนกรมสุขภาพจิต** | Department of Mental Health | For clinical psychology training + work commitment |
+| **ทุน ก.พ.** | Civil Service Commission | For government psychologist positions |
+| **ทุนมหาวิทยาลัย** | Individual universities | Teaching assistantships, research assistantships (especially at master's/Ph.D. level) |
+| **ทุน Fulbright** | US Government | For Ph.D. study in USA (competitive) |
+| **ทุนรัฐบาลไทย (ก.พ.)** | Royal Thai Government | Graduate study abroad + return service |
+| **ทุน กยศ. (Student Loan Fund)** | Government | Low-interest loan |
 
 ---
 
-## 15 | Summary: Is Psychology Right for You?
+### 5 | The Four Years
 
-| ✅ You'll thrive if you... | ⚠️ Consider carefully if you... |
-|---|---|
-| Are genuinely curious about why people think, feel, and act as they do | Just want to "help people" but don't like science |
-| Enjoy reading and writing (a LOT of both) | Dislike reading research papers and statistics |
-| Can separate your emotions from others' problems (professional boundaries) | Absorb others' pain and can't let go |
-| Are comfortable with uncertainty (the mind is complex) | Need clear-cut, black-and-white answers |
-| Like working one-on-one or with small groups | Prefer working alone or only with data |
-| Are patient — change takes time, sometimes years | Expect quick fixes or dramatic breakthroughs |
-| Can handle being with someone in deep pain without "fixing" them immediately | Feel compelled to solve everyone's problems |
-| Want a versatile degree that opens many doors | Already know you want clinical only AND dislike 6+ years of study |
+| ช่วง | เรียนอะไร | เจอคนไหม |
+|---|---|---|
+| **ปีแรก** | จิตวิทยาทั่วไป ชีววิทยา สถิติ | ยัง |
+| **ปีกลาง** | พัฒนาการ สังคม การรู้คิด บุคลิกภาพ การทดสอบ | ฝึกสัมภาษณ์และทดสอบ |
+| **ปีท้าย** | เลือกสาย โครงงานวิจัย ฝึกงาน | โรงพยาบาล องค์กร หรือโรงเรียน |
 
-> **Final thought:** Psychology is not about reading minds. It's not about having all the answers. It's about being willing to sit with uncertainty, to listen deeply, to apply scientific rigor to the most complex subject in the universe — the human mind. If that excites you more than it intimidates you, welcome.
+ลำดับโดยทั่วไป แต่ละหลักสูตรจัดต่างกัน
+
+---
+
+### 6 | The Clinical Licence (โรคศิลปะ สาขาจิตวิทยาคลินิก)
+
+- **ผู้จัดสอบ:** คณะกรรมการวิชาชีพสาขาจิตวิทยาคลินิก ภายใต้กรมสนับสนุนบริการสุขภาพ
+- **ข้อเขียน** (ตามประกาศปี 2564): กฎหมายที่เกี่ยวข้อง และความรู้ทางจิตวิทยาคลินิกทั้งปรนัยและอัตนัย ต้องได้ส่วนละ **60%** ขึ้นไป
+- **สัมภาษณ์:** หลังผ่านข้อเขียน
+- **การต่ออายุ:** ยังไม่ได้ตรวจ
+
+ปริญญาโททางคลินิกช่วยเรื่องความลึกและตำแหน่งงาน แต่ **ไม่พบหลักฐาน** ว่าเป็นเงื่อนไขของใบอนุญาต
+
+---
+
+### 7 | After the Exam, and a Checklist
+
+- [ ] รู้แล้วว่าอยากอยู่สายคลินิกหรือไม่ หรือยังไม่รู้และเลือกหลักสูตรที่เปิดไว้ทั้งสองทาง
+- [ ] มีคำตอบจากคณะเรื่องสิทธิสอบใบอนุญาต
+- [ ] ดูประกาศสอบรอบล่าสุดของ สบส. แล้ว
+- [ ] ลองอ่านงานวิจัยจิตวิทยาจริงหนึ่งชิ้น และยังอยากเรียนอยู่
 
 ---
 
 ## Related Notes
 
-- [[07_HEALER/psychologist/00_overview|Psychologist - Overview]] — Start here for the big picture
-- [[01_Foundations_of_Psychology]] — What you'll study in Year 1–2
-- [[03_Clinical_Psychology]] — The clinical specialization track
-- [[05_Applied_Psychology_Specialties]] — Non-clinical career options
+- [[07_HEALER/psychologist/00_overview|Psychologist - Overview]]: start here
+- [[07_HEALER/psychologist/00_path|Psychologist career path]]: tracks, pay, settings
+- [[07_HEALER/psychologist/source|Psychologist sources]]
+- [[07_HEALER/doctor/00_guide|Doctor career guide]]: the route to psychiatry

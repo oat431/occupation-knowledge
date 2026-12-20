@@ -1,10 +1,50 @@
-# 🔧 Engineer Career — Sources & References
+# Engineer Sources
 
-> Last Verified: 2026-07-27
+> **Purpose:** Every law, licence rule, school link and pay figure behind the engineer notes, with how far each one was checked.
+> **How to use:** ✅ = opened and read. 🔎 = seen only in a search summary, so open it before relying on it. A link with no mark has not been checked.
+
+> ⚠️ **จุดอ่อนหลักของชุดนี้:** ยังไม่ได้อ่านตัวกฎกระทรวง พ.ศ. 2565 ที่บอกว่างานไหนเป็นงานควบคุม ค่าเรียน เงินเดือน และน้ำหนักคะแนนมาจากโน้ตเดิม (27 ก.ค. 2569) ที่ไม่ได้อ้างแหล่ง
 
 ---
 
-## 🏫 University Program Links — Engineering Faculties
+## Law & Licence (สภาวิศวกร)
+
+| Source | Description | URL |
+|---|---|---|
+| **พ.ร.บ.วิศวกร พ.ศ. 2542** (สำเนากรมพัฒนาที่ดิน) | ข้อห้าม (ม.45), 4 ระดับ (ม.46), การใช้ชื่อ (ม.47), สมาชิกภาพ (ม.49), เพิกถอน (ม.65), โทษ (ม.71–72), คณะกรรมการเดิมตาม พ.ร.บ. 2505 (ม.75) | http://www1.ldd.go.th/web_egd/Law_Engineering%20Bureau/lawPRB_Eng42.pdf ✅ |
+| **สไลด์คณะอนุกรรมการ สภาวิศวกร (2565)** | ขอบเขตภาคี / สามัญ / วุฒิ, เกณฑ์เลื่อนเป็นสามัญ | https://dcd.hss.moph.go.th/web/attachments/article/551/220422_074548.pdf ✅ |
+| **กฎกระทรวงกำหนดสาขาวิศวกรรมควบคุม พ.ศ. 2565** | สาขาและงานควบคุม ใช้ตั้งแต่ 2 ม.ค. 2566 | https://www.reic.or.th/Upload/2_23438_1665539605_34764.pdf 🔎 |
+| **ศูนย์รวมข้อมูลเพื่อติดต่อราชการ** | ขั้นตอนขอใบอนุญาต | https://info.go.th/procedure/94e56d41-9455-427d-9ede-0a73721bc04d/view 🔎 |
+| **สภาวิศวกร** | รายชื่อปริญญาที่รับรอง ข้อบังคับ | https://www.coe.or.th |
+
+> ⚠️ อายุใบอนุญาต: แหล่งหนึ่งเขียน 3 ปี อีกแหล่งเขียน 5 ปี ยังไม่ได้ข้อสรุป · โน้ตเดิมเขียนว่ามี 3 ระดับ และภาคีได้อัตโนมัติเมื่อเรียนจบ **ไม่ถูกต้อง** กฎหมายมี 4 ระดับ และภาคีต้องยื่นขอ
+
+---
+
+## International Recognition
+
+| Source | Description | URL |
+|---|---|---|
+| **International Engineering Alliance** | Council of Engineers Thailand อยู่ในสถานะ provisional | https://www.internationalengineeringalliance.org/accords/washington-accord 🔎 |
+| **accreditation.org: TABEE** | TABEE เป็นหน่วยของสภาวิศวกร | https://accreditation.org/accreditation-processes/accrediting-bodies/thailand-accreditation-board-engineering-education 🔎 |
+| **Wikipedia: Washington Accord** | ไทยไม่อยู่ในรายชื่อสมาชิกเต็ม (ข้อมูล ม.ค. 2024) | https://en.wikipedia.org/wiki/Washington_Accord_(credentials) ✅ |
+
+> ⚠️ โน้ตเดิมเขียนว่าไทยเป็น signatory และปริญญาใช้ได้ใน 20+ ประเทศ **ไม่ถูกต้อง**
+
+---
+
+## Admission (TCAS)
+
+| Source | Description | URL |
+|---|---|---|
+| **TCAS (ทปอ.)** | ระบบสมัครกลาง และเกณฑ์ของแต่ละหลักสูตร | https://www.mytcas.com ✅ เปิดได้ (ก.ค. 2569) |
+| **สทศ. (NIETS)** | TGAT / TPAT / A-Level | https://www.niets.or.th ✅ เปิดได้ (ก.ค. 2569) |
+| **OnDemand: ปฏิทิน TCAS70** | ตารางสอบและรอบสมัคร | https://www.ondemand.in.th/tcas-calendar/ 🔎 |
+| **Dream Nest Hub: TCAS70** | 4 รอบ, รอบ Admission 7–11 พ.ค. 2570 | https://dreamnesthub.com/tcas/70 🔎 |
+
+---
+
+## Schools
 
 | มหาวิทยาลัย | คณะ | เว็บไซต์ |
 |---|---|---|
@@ -29,40 +69,11 @@
 | มหาวิทยาลัยศรีปทุม (Sripatum) | คณะวิศวกรรมศาสตร์ | [eng.spu.ac.th](https://www.eng.spu.ac.th) |
 | มหาวิทยาลัยอัสสัมชัญ (ABAC) | คณะวิศวกรรมศาสตร์ | [www.au.edu](https://www.au.edu) |
 
----
-
-## 📋 TCAS & Admission (ระบบ TCAS)
-
-| รายการ | ลิงก์ |
-|---|---|
-| myTCAS — ระบบสมัคร TCAS | [mytcas.com](https://www.mytcas.com) |
-| NIETS — สถาบันทดสอบทางการศึกษาแห่งชาติ | [niets.or.th](https://www.niets.or.th) |
-
-### วิชาสอบที่ใช้สำหรับวิศวกรรมศาสตร์
-
-| วิชา | รายละเอียด |
-|---|---|
-| TGAT | Thai General Aptitude Test — ความถนัดทั่วไป (ภาษาอังกฤษ, จริยธรรม, สมรรถนะ) |
-| TPAT 3 | ความถนัดทางวิทยาศาสตร์ เทคโนโลยี และวิศวกรรมศาสตร์ |
-| A-Level Math 1 | คณิตศาสตร์พื้นฐาน (แคลคูลัส, เรขาคณิต, สถิติ) |
-| A-Level Physics | ฟิสิกส์ (กลศาสตร์, ไฟฟ้า, คลื่น, แสง) |
-| A-Level Chemistry | เคมี (อะตอม, พันธะ, ปฏิกิริยา, เคมีอินทรีย์) |
-| A-Level English | ภาษาอังกฤษ |
+ยังไม่ได้ตรวจทีละลิงก์
 
 ---
 
-## 🏛️ Professional Licensing — ใบอนุญาตประกอบวิชาชีพวิศวกรรม
-
-| รายการ | รายละเอียด |
-|---|---|
-| สภาวิศวกร (Council of Engineers Thailand — COE) | [coe.or.th](https://www.coe.or.th) |
-| ประเภทใบอนุญาต | สามัญวิศวกร, วิฒิวิศวกร, ภาคีวิศวกร |
-| สอบใบอนุญาต | สอบข้อเขียน + สัมภาษณ์ ผ่านสภาวิศวกร |
-| ใบอนุญาตที่ต้องมี | วุฒิวิศวกร (ควบคุมงาน), สามัญวิศวกร (ออกแบบ), ภาคีวิศวกร (ปฏิบัติงาน) |
-
----
-
-## 💼 Career & Salary Data — ข้อมูลอาชีพและเงินเดือน
+## Career & Pay
 
 | แหล่งข้อมูล | ลิงก์ |
 |---|---|
@@ -74,7 +85,7 @@
 
 ---
 
-## 🎓 Scholarships — ทุนการศึกษา
+## Scholarships
 
 | ทุน | รายละเอียด |
 |---|---|
@@ -87,7 +98,7 @@
 
 ---
 
-## 📐 Curriculum & Standards — หลักสูตรและมาตรฐาน
+## Curriculum & Standards
 
 | รายการ | รายละเอียด |
 |---|---|
@@ -98,14 +109,27 @@
 
 ---
 
-## 📚 Additional Resources
+## History & Lineage
 
-| แหล่งข้อมูล | ลิงก์ |
-|---|---|
-| สำนักงานคณะกรรมการข้าราชการพลเรือน (ก.พ.) | [ocsc.go.th](https://www.ocsc.go.th) |
-| สมาคมวิศวกรรมสถานแห่งประเทศไทย (EIT) | [eit.or.th](https://www.eit.or.th) |
-| วิศวกรรมศาสตร์ — Wikipedia (TH) | [th.wikipedia.org/wiki/วิศวกรรมศาสตร์](https://th.wikipedia.org/wiki/วิศวกรรมศาสตร์) |
+| Source | Description | URL |
+|---|---|---|
+| **Maker family tree** | Carnot 1824, IMechE 1847, คำว่าช่าง | โน้ต 03_maker ใน vault นี้ |
 
 ---
 
-*Sources compiled for career guidance reference. Verify all links before use.*
+## Last Verified
+
+| Item | Date | Verified By |
+|---|---|---|
+| พ.ร.บ. 2542 | 2026-12-20 | อ่านสำเนา ไม่ได้เทียบราชกิจจานุเบกษาหรือฉบับแก้ไข |
+| เกณฑ์เลื่อนเป็นสามัญ | 2026-12-20 | อ่านสไลด์ปี 2565 อาจเปลี่ยนแล้ว |
+| สาขาควบคุม, Washington Accord | 2026-12-20 | สรุปผลค้นหาเป็นหลัก |
+| รอบ TCAS70 | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| ค่าเรียน เงินเดือน ทุน EEC | — | ยังไม่ได้ตรวจ |
+
+### How to verify
+
+1. เปิด https://www.coe.or.th ดูรายชื่อปริญญาที่รับรอง ข้อบังคับ และอายุใบอนุญาต
+2. อ่านกฎกระทรวง พ.ศ. 2565 เฉพาะหัวข้อสาขาที่สนใจ
+3. ดูเกณฑ์คะแนนใน https://www.mytcas.com
+4. ดูสถานะของไทยที่หน้า signatories ของ International Engineering Alliance

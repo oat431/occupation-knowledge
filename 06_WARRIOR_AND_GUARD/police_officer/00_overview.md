@@ -25,9 +25,27 @@ This is a **career guidance knowledge base** for Thai students and career-change
 
 A police officer is a **state official who enforces the law, keeps public order, protects life and property, and investigates crime** — and is licensed to use force where the law allows. In Thailand the officer is a **ข้าราชการตำรวจ** (police civil servant) under the **สำนักงานตำรวจแห่งชาติ (สตช.) / Royal Thai Police (RTP)**, governed by the **พระราชบัญญัติตำรวจแห่งชาติ พ.ศ. 2547** and the current **พระราชบัญญัติตำรวจแห่งชาติ พ.ศ. 2565 (2022)**, which took effect in October 2022 and introduced new salary schedules aimed at fairer pay for junior officers.
 
-## The Thai Police Profession in a Glance
+## What the Job Is
 
-### Regulatory & Organisational Structure
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **ป้องกัน** | สายตรวจ ชุมชน จราจร | เหตุเกิดซ้ำที่เดิม |
+| **รับแจ้งและระงับเหตุ** | ไปถึง ประเมิน ใช้กำลังเท่าที่จำเป็น | คนเจ็บ หรือใช้กำลังเกินกฎหมาย |
+| **รักษาที่เกิดเหตุ** | กันพื้นที่ เก็บหลักฐาน | คดีพิสูจน์ไม่ได้ |
+| **สืบสวนสอบสวน** | หาตัวผู้กระทำ สอบปากคำ ทำสำนวน | จับผิดคน หรืออัยการสั่งไม่ฟ้อง |
+| **เอกสารและศาล** | บันทึก เบิกความ | งานทั้งหมดก่อนหน้านี้เสียเปล่า |
+
+## How the Branch Split Off
+
+1. **One figure did it all.** For most of history the fighter also kept order. Rome's *vigiles* (AD 6), a fire brigade with military discipline, are the first clear split in the family.
+2. **The watch.** For centuries policing was local: a constable, a night watchman, a private thief-taker paid by the catch.
+3. **A paid, uniformed force.** Robert Peel's Metropolitan Police Act of 1829 put the first constables on London's streets on 29 September 1829, under central command and with prevention as the stated purpose.
+4. **Detectives split off** from the uniformed officer.
+5. **In Thailand** the provincial and urban forces were unified in 1915.
+
+## Who Sets the Rules?
+
+### Organisations
 
 | Organization | Thai Name | Role |
 |---|---|---|
@@ -43,7 +61,7 @@ A police officer is a **state official who enforces the law, keeps public order,
 - **กฎ ก.ตร. ว่าด้วยหลักเกณฑ์และวิธีการแต่งตั้งยศ พ.ศ. 2567** — current rules on rank appointment (3 years per rank, qualification shortcuts).
 - **กฎ ก.ตร. ว่าด้วยคุณสมบัติและลักษณะต้องห้ามของการเป็นข้าราชการตำรวจ** — disqualifiers: tattoos, medical conditions, criminal history.
 
-## Ranks: 2 Classes, 14 Ranks (ยศ)
+## Who Is Who: 2 Classes, 14 Ranks (ยศ)
 
 ### ชั้นสัญญาบัตร (Commissioned officers — 9 ranks)
 

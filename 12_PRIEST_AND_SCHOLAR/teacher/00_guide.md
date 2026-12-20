@@ -1,31 +1,48 @@
 ---
 title: "Teacher: Career Guide"
 tags:
-  - teaching
+  - teacher
+  - education
   - university-guide
   - career-paths
-  - TCAS
-  - salary
-  - teacher-license
-source: "Teachers' Council (คุรุสภา); TCAS; University websites; OBEC"
-created: 2026-07-27
+  - tcas
+  - licence
+  - thai-education
+source: "ข้อบังคับคุรุสภาว่าด้วยใบอนุญาตประกอบวิชาชีพ พ.ศ. 2565 (สรุปของคุรุสภา); TCAS70; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
 domain: "Career Guide"
 prerequisites: ["[[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]]"]
 ---
 
 # Teacher: Career Guide
 
-> How to grow once you are in: [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Teacher career path]]
+> What happens after the degree: [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Teacher career path]]
 
-> *"Teaching is not what you do when you can't do anything else. It's what you do when you want to change everything."*
+> *เข้าเรียนไม่ยากเท่าหมอ แต่ใบอนุญาตมีสามขั้น และแต่ละขั้นมีวันหมดอายุ*
 
-This is the practical guide: where to study, how to get in, how to get licensed, what you'll earn, and where a teaching career can take you — from the classroom to the world.
+This is the practical guide: who can apply, which faculties there are, how admission works, what it costs, and how the P, B and A licences fit together.
+
+> **⚠️ เกณฑ์เปลี่ยนทุกปี** เรื่องใบอนุญาตตรวจเมื่อ 20 ธ.ค. 2569 จากเอกสารสรุปของคุรุสภา ข้อที่มี 🔎 เห็นจากสรุปผลค้นหาเท่านั้น ค่าเรียนและน้ำหนักคะแนนมาจากโน้ตเดิมที่ยังไม่ได้ตรวจซ้ำ ก่อนสมัครให้เปิดหน้าทางการจาก [[12_PRIEST_AND_SCHOLAR/teacher/source|แหล่งข้อมูล]]
 
 ---
 
-## Part A: University Guide
+## Part A: The Doors In
 
-### 1 | Admission Requirements
+| ขั้น | ทำอะไร | ใช้เวลา | ด่าน |
+|---|---|---|---|
+| **1. เลือกวิชาเอก** | ครุศาสตร์ / ศึกษาศาสตร์ | ม.6 | วิชาเอกกำหนดว่าจะสอบบรรจุวิชาอะไรได้ |
+| **2. เรียนและฝึกสอน** | ปริญญาที่คุรุสภารับรอง | ราว 4 ปี 🔎 | ปฏิบัติการสอนไม่น้อยกว่า 1 ปี |
+| **3. ขอ P-License** | ยังไม่ต้องสอบ | หลังจบ | อายุ 2 ปี |
+| **4. สอบสมรรถนะ** | ทดสอบกับคุรุสภา | ก่อน P หมดอายุ | ผ่านแล้วขอ B-License 5 ปี |
+| **5. เข้าทำงาน** | สอบบรรจุ หรือสมัครโรงเรียนเอกชน | แล้วแต่รอบ | อัตราว่างของวิชาเอก |
+
+> 🎯 **คำแนะนำ:** เลือก **วิชาเอก** ก่อนเลือกมหาวิทยาลัย ใบอนุญาตออกตามกลุ่มวิชา และอัตราบรรจุของแต่ละวิชาต่างกันมาก
+
+---
+
+### 1 | Who Can Become One
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Requirement | Details |
 |---|---|
@@ -37,17 +54,47 @@ This is the practical guide: where to study, how to get in, how to get licensed,
 
 > ✅ Teaching is one of the most **accessible professions** — no strict science/math requirements unless you want to teach those subjects.
 
-### 2 | TCAS Admission Rounds
+**จบ ป.ตรี สาขาอื่นแล้ว:** ปริญญาที่ไม่ใช่ทางการศึกษายังขาดส่วนของการปฏิบัติการสอนและการรับรองจากคุรุสภา เส้นทางของคนกลุ่มนี้ (เช่น ประกาศนียบัตรบัณฑิตวิชาชีพครู) ยังไม่ได้ตรวจ ต้องถามคุรุสภาโดยตรง
 
-| Round | Period | Best For |
-|---|---|---|
-| **TCAS 1 — Portfolio** | Oct–Dec | Strong extracurriculars, teaching volunteer experience, leadership |
-| **TCAS 2 — Quota** | Jan–Mar | Regional quotas (ครูคืนถิ่น — return to home province to teach) |
-| **TCAS 3 — Admission 1** | Mar–May | Central admission via TGAT/TPAT + A-Level |
-| **TCAS 4 — Admission 2** | May–Jun | Direct admission by each university |
-| **TCAS 5 — Direct** | Jun–Jul | Remaining seats |
+---
 
-### 3 | Exams Required for Education (TCAS 3)
+### 2 | Accredited Schools
+
+| University | Faculty | Location | Notable Features |
+|---|---|---|---|
+| **Srinakharinwirot University (มศว)** | คณะศึกษาศาสตร์ | Bangkok (Prasarnmit) | 🔑 **Historically THE premier teaching university** (formerly College of Education); strong in all education fields; Demonstration School (สาธิต มศว) |
+| **Thammasat University** | คณะวิทยาการเรียนรู้และศึกษาศาสตร์ | Pathum Thani (Rangsit) | Newer faculty; innovative, progressive approach; learning sciences focus |
+| **Chiang Mai University** | คณะศึกษาศาสตร์ | Chiang Mai | Northern Thailand education hub; strong community & rural education |
+| **Khon Kaen University** | คณะศึกษาศาสตร์ | Khon Kaen | — |
+| **Prince of Songkla University** | คณะศึกษาศาสตร์ | Pattani | — |
+| **Burapha University** | คณะศึกษาศาสตร์ | Chonburi | — |
+| **Naresuan University** | คณะศึกษาศาสตร์ | Phitsanulok | — |
+| **Silpakorn University** | คณะศึกษาศาสตร์ | Nakhon Pathom | — |
+| **Mahasarakham University** | คณะศึกษาศาสตร์ | Maha Sarakham | — |
+| **Thaksin University** | คณะศึกษาศาสตร์ | Songkhla | — |
+| **มหาวิทยาลัยราชภัฏสวนสุนันทา** | คณะครุศาสตร์ | Bangkok | — |
+| **มหาวิทยาลัยราชภัฏจันทรเกษม** | คณะครุศาสตร์ | Bangkok | — |
+| **มหาวิทยาลัยราชภัฏเชียงใหม่** | คณะครุศาสตร์ | Chiang Mai | — |
+| **มหาวิทยาลัยราชภัฏนครราชสีมา** | คณะครุศาสตร์ | Nakhon Ratchasima | — |
+| **มหาวิทยาลัยราชภัฏสงขลา** | คณะครุศาสตร์ | Songkhla | — |
+| **มหาวิทยาลัยราชภัฏพระนคร** | คณะครุศาสตร์ | Bangkok | — |
+
+มหาวิทยาลัยอื่นที่มีคณะนี้แต่ไม่อยู่ในตาราง: จุฬาฯ (ครุศาสตร์), เกษตรศาสตร์, รามคำแหง, มสธ. ดูลิงก์ใน [[12_PRIEST_AND_SCHOLAR/teacher/source|แหล่งข้อมูล]]
+
+---
+
+### 3 | The Admission Routes
+
+| รอบ (TCAS70 ปีการศึกษา 2570) | สมัครเมื่อไร 🔎 | ใช้อะไร | เหมาะกับใคร |
+|---|---|---|---|
+| **1 Portfolio** | เปิดตั้งแต่ปลายปี 2569 แต่ละมหาวิทยาลัยกำหนดเอง | แฟ้มผลงาน GPAX บางแห่งสัมภาษณ์ | คนที่มีผลงานตรงสาขา |
+| **2 Quota** | ราวเดือนมีนาคม แล้วแต่มหาวิทยาลัย | เงื่อนไขพื้นที่หรือโควตา บางแห่งใช้คะแนนสอบ | เด็กในพื้นที่ หรือมีคุณสมบัติพิเศษ |
+| **3 Admission** | 7–11 พ.ค. 2570 ที่ mytcas.com | TGAT / TPAT / A-Level ตามที่คณะกำหนด | คนที่คะแนนสอบดี |
+| **4 Direct Admission** | ปลาย พ.ค.–มิ.ย. แล้วแต่มหาวิทยาลัย | เกณฑ์ของแต่ละคณะ | ที่นั่งที่เหลือ |
+
+**น้ำหนักคะแนนรอบ 3 (จากโน้ตเดิม):**
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Exam | Subject | Typical Weight |
 |---|---|---|
@@ -58,68 +105,79 @@ This is the practical guide: where to study, how to get in, how to get licensed,
 | **A-Level Social Studies** | สังคมศึกษา | 10–15% |
 | **A-Level subject** | Depending on teaching major (Math, Science, etc.) | 10–15% |
 
-### Education Programs in Thailand
+---
 
-| University                            | Faculty                           | Location               | Notable Features                                                                                                                                      |
-| ------------------------------------- | --------------------------------- | ---------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Srinakharinwirot University (มศว)** | คณะศึกษาศาสตร์                    | Bangkok (Prasarnmit)   | 🔑 **Historically THE premier teaching university** (formerly College of Education); strong in all education fields; Demonstration School (สาธิต มศว) |
-| **Thammasat University**              | คณะวิทยาการเรียนรู้และศึกษาศาสตร์ | Pathum Thani (Rangsit) | Newer faculty; innovative, progressive approach; learning sciences focus                                                                              |
-| **Chiang Mai University**             | คณะศึกษาศาสตร์                    | Chiang Mai             | Northern Thailand education hub; strong community & rural education                                                                                   |
-| **Khon Kaen University**              | คณะศึกษาศาสตร์                    | Khon Kaen              | -                                                                                                                                                     |
-| **Prince of Songkla University**      | คณะศึกษาศาสตร์                    | Pattani                | -                                                                                                                                                     |
-| **Burapha University**                | คณะศึกษาศาสตร์                    | Chonburi               | -                                                                                                                                                     |
-| **Naresuan University**               | คณะศึกษาศาสตร์                    | Phitsanulok            | -                                                                                                                                                     |
-| **Silpakorn University**              | คณะศึกษาศาสตร์                    | Nakhon Pathom          | -                                                                                                                                                     |
-| **Mahasarakham University**           | คณะศึกษาศาสตร์                    | Maha Sarakham          | -                                                                                                                                                     |
-| **Thaksin University**                | คณะศึกษาศาสตร์                    | Songkhla               | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏสวนสุนันทา** | คณะครุศาสตร์ | Bangkok                | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏจันทรเกษม** | คณะครุศาสตร์ | Bangkok                | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏเชียงใหม่** | คณะครุศาสตร์ | Chiang Mai             | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏนครราชสีมา** | คณะครุศาสตร์ | Nakhon Ratchasima      | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏสงขลา** | คณะครุศาสตร์ | Songkhla               | -                                                                                                                                                     |
-| **มหาวิทยาลัยราชภัฏพระนคร** | คณะครุศาสตร์ | Bangkok                | -                                                                                                                                                     |
+### 4 | What It Costs
 
-
-### 6 | Tuition & Costs
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Type | Tuition per Year (Approx.) | Notes |
 |---|---|---|
 | **Public University** | ฿15,000–฿30,000 | Government subsidized |
 | **Rajabhat University** | ฿8,000–฿20,000 | Most affordable |
 | **Private University** | ฿60,000–฿150,000 | e.g., ABAC, Rangsit |
-| **Additional costs** | Uniforms, teaching materials, practicum travel: ~฿10,000–฿20,000/year |
+| **Additional costs** | Uniforms, teaching materials, practicum travel: ~฿10,000–฿20,000/year | — |
+
+#### ทุน
+
+| Scholarship | Who Offers | Details |
+|---|---|---|
+| **ทุนครู** | Various (คุรุสภา, MOE, universities) | Free tuition + stipend; teach in underserved areas |
+| **ทุนผลิตครูโครงการพิเศษ** | MOE + Rajabhat Universities | Focus on rural teacher shortage |
+| **ทุนครูคืนถิ่น** | Provincial governments | Scholarship to study education; return to teach in home province |
+| **โครงการครูทายาท** | OBEC | Children of teachers get priority/scholarship |
+| **ทุน ก.พ.** | Government | Teaching in government schools |
+| **ทุน Fulbright** | US Government | Graduate study in USA (for experienced teachers) |
+| **ทุน กยศ. (Student Loan Fund)** | Government | Low-interest loan |
 
 ---
 
-## Part B: Licensing Process
+### 5 | The Degree Years
 
-### 7 | Teacher Licensure Exam (การสอบใบอนุญาตประกอบวิชาชีพครู)
+| ช่วง | เรียนอะไร | อยู่โรงเรียนไหม |
+|---|---|---|
+| **ต้น** | วิชาทั่วไป พื้นฐานการศึกษา จิตวิทยา | สังเกตการสอน |
+| **กลาง** | วิชาเอก หลักสูตร การสอน การวัดผล | ทดลองสอน |
+| **ปลาย** | วิจัยในชั้นเรียน | ปฏิบัติการสอน รวมไม่น้อยกว่า 1 ปี |
 
-Administered by **คุรุสภา (Teachers' Council of Thailand)**:
+ลำดับโดยทั่วไป แต่ละหลักสูตรจัดต่างกัน
 
-| Exam Component | Content |
-|---|---|
-| **วิชาชีพครู (Professional Knowledge)** | 4 sections: (1) Teacher Professionalism, (2) Educational Psychology & Guidance, (3) Curriculum & Learning Management, (4) Measurement, Evaluation & Classroom Research |
-| **วิชาเอก (Subject Area)** | Depends on teaching major (Thai, English, Math, Science, etc.) |
-| **ประสบการณ์วิชาชีพ (Practicum Assessment)** | 1 year supervised teaching evaluated by mentor + university supervisor |
+---
 
-**Pass criteria:** ≥ 60% on each section
+### 6 | The Three Licences (P / B / A)
 
-### 8 | License Types
-
-| License | Thai | Duration | Requirements |
+| | P-License | B-License | A-License |
 |---|---|---|---|
-| **Professional License A** | ใบอนุญาตประกอบวิชาชีพครู | 5 years | Pass exam + practicum; renew with CPD |
-| **Provisional License B** | ใบอนุญาตปฏิบัติการสอนชั่วคราว | 2 years (non-renewable) | Degree but haven't passed exam; must pass within 2 years |
-| **Administrative License** | ใบอนุญาตผู้บริหารสถานศึกษา | 5 years | Master's + experience + exam |
-| **Supervisor License** | ใบอนุญาตศึกษานิเทศก์ | 5 years | Experience + exam |
+| **ชื่อ** | ใบอนุญาตปฏิบัติหน้าที่ครู | ใบอนุญาตประกอบวิชาชีพครูชั้นต้น | ใบอนุญาตประกอบวิชาชีพครูชั้นสูง |
+| **อายุ** | 2 ปี | 5 ปี | 7 ปี |
+| **ต้องมี** | ปริญญาที่คุรุสภารับรอง เข้าเรียนตั้งแต่ปีการศึกษา 2562 ปฏิบัติการสอน ≥ 1 ปี | ปริญญา + ปฏิบัติการสอน ≥ 1 ปี + **ผ่านการทดสอบ** | มี B และผ่านการประเมินคุณภาพ หรือมีใบเดิมและวิทยฐานะชำนาญการขึ้นไป |
+| **ต้องสอบไหม** | ยังไม่ต้อง | ต้อง | ประเมิน ไม่ใช่สอบข้อเขียน |
+| **ค่าธรรมเนียม** | 500 บาท | 500 บาท | 500 บาท |
+
+- B และ A ออก **ตามกลุ่มวิชา**
+- เข้าเรียน **ก่อน** ปี 2562: ยกเว้นการทดสอบ
+- เข้าเรียนปี **2562–2565**: ยกเว้นส่วนวิชาเอก
+- จบจากต่างประเทศ: ต้องให้คุรุสภารับรองคุณวุฒิก่อน
+- ผู้บริหารและศึกษานิเทศก์: ต้องมีใบครูก่อน บวกความรู้และประสบการณ์ตามเกณฑ์
+
+เนื้อหาข้อสอบและเกณฑ์ผ่าน (โน้ตเดิมเขียน 60%) ยังไม่ได้ตรวจกับประกาศปัจจุบัน
+
+---
+
+### 7 | After the Licence, and a Checklist
+
+- ต่ออายุได้ภายใน 180 วันก่อนหมดอายุ ค่าต่อ 200 บาท
+- ต่อช้า เสียเพิ่มเดือนละ 200 บาท ไม่เกิน 2,000 บาท
+
+- [ ] หลักสูตรอยู่ในรายชื่อปริญญาที่คุรุสภารับรอง
+- [ ] รู้ว่าวิชาเอกที่เลือกมีอัตราบรรจุในพื้นที่ที่อยากอยู่ไหม
+- [ ] จดวันหมดอายุของ P-License แล้ววางแผนสอบก่อนถึงวันนั้น
+- [ ] เคยไปนั่งในห้องเรียนจริงทั้งวัน
 
 ---
 
 ## Related Notes
 
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]] — Start here for the big picture
-- [[01_Foundations_of_Education]] — The philosophy behind the practice
-- [[02_Curriculum_and_Instruction]] — What you'll actually do every day
-- [[07_HEALER/nurse/00_overview|Nursing]] — Another helping profession
-- [[07_HEALER/psychologist/00_overview|Psychology]] — Related field in educational psychology
+- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]]: start here
+- [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Teacher career path]]: pay, ladder, settings
+- [[12_PRIEST_AND_SCHOLAR/teacher/source|Teacher sources]]

@@ -1,94 +1,105 @@
 ---
+title: "Accountant: Overview"
 tags:
   - overview
+  - accountant
   - accounting
   - auditing
   - tax
-  - finance
   - career
+  - licence
   - thai-education
-source: "Accounting Professions Act B.E. 2547 (2004); Federation of Accounting Professions (สภาวิชาชีพบัญชี)"
-created: 2026-07-27
-profession: "นักบัญชี / ผู้สอบบัญชี (Accountant / CPA)"
-degree: "บช.บ. (บัญชีบัณฑิต) — Bachelor of Accountancy"
-duration: "4 ปี (4 years)"
+source: "พ.ร.บ.วิชาชีพบัญชี พ.ศ. 2547; Dharmniti (เม.ย. 2568); Brand Inside (พ.ย. 2566); กรมสรรพากร; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
+profession: "ผู้ทำบัญชี / ผู้สอบบัญชีรับอนุญาต (CPA) / ผู้สอบบัญชีภาษีอากร (TA)"
+degree: "บัญชีบัณฑิต (บช.บ.) ผู้ทำบัญชีบางกรณีใช้ ปวส. หรืออนุปริญญาทางบัญชีได้"
+duration: "4 ปี + ฝึกงานสอบบัญชีอย่างน้อย 3 ปี และ 3,000 ชั่วโมง (สาย CPA)"
 ---
 
-# Accounting — วิชาชีพบัญชี
+# Accountant — นักบัญชี
 
-> *"Accounting is the language of business."* — Warren Buffett
+> *ทุกธุรกิจเล่าเรื่องตัวเองได้ดี คนทำบัญชีเป็นคนถามว่าเงินอยู่ตรงไหน*
 
-> *"ผู้ประกอบวิชาชีพบัญชี คือ ผู้ซึ่งได้รับใบอนุญาตเป็นผู้ทำบัญชี หรือผู้สอบบัญชีรับอนุญาต จากสภาวิชาชีพบัญชี"* — พ.ร.บ. วิชาชีพบัญชี พ.ศ. 2547
+> **Part of:** [[13_SCRIBE_AND_RECORD_KEEPER/13_scribe-and-record-keeper|Scribe and Record Keeper]] — the **oldest job of the scribe**, counting what came in and what went out. The second parent is the [[10_MERCHANT/10_merchant|merchant]].
 
 ## What Is This?
 
-This is a **career guidance knowledge base** for Thai students considering accounting as a profession. It covers what accounting is, the major specializations, how to get licensed, where you can study, and what career paths exist — from bookkeeping to Big 4 auditing to CFO.
+A career guidance knowledge base for anyone who wants to understand how a person becomes an accountant in Thailand, and what happens after.
 
-Accounting in Thailand is regulated by the **Accounting Professions Act B.E. 2547 (2004)** — พระราชบัญญัติวิชาชีพบัญชี พ.ศ. 2547, administered by the **Federation of Accounting Professions (สภาวิชาชีพบัญชี — FAP)**.
+- Want the whole route, from audit junior to partner or CFO? → [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_path|Accountant career path]]: ladders, pay, employers
+- Want to get in? → [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|Accountant career guide]]: faculties, admission, fees, bookkeeper, TA and CPA
+- Where do the numbers come from? → [[13_SCRIBE_AND_RECORD_KEEPER/accountant/source|Accountant sources]]
 
-> **Every business needs an accountant.** From a street noodle stall to PTT, accounting is the backbone of financial decision-making, tax compliance, and business strategy.
+> 💡 **สามสถานะที่คนสับสน:** **ผู้ทำบัญชี** ทำบัญชีให้กิจการ **CPA** เซ็นรับรองงบการเงิน **TA** ตรวจรับรองเฉพาะห้างหุ้นส่วนขนาดเล็ก สามสถานะนี้ออกโดยคนละระบบ และ **TA ไม่ต้องมี CPA ก่อน**
 
-## Education & Career Pathways
+## What the Job Is
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **เก็บหลักฐาน** | ใบเสร็จ ใบกำกับภาษี สัญญา | ไม่มีอะไรพิสูจน์ตัวเลข |
+| **บันทึก** | แยกประเภท ลงบัญชีคู่ | งบไม่ดุล หรือดุลแต่ผิด |
+| **ปิดงบ** | ปรับปรุง กระทบยอด จัดทำงบการเงิน | ผู้บริหารตัดสินใจจากตัวเลขผิด |
+| **ภาษี** | คำนวณ ยื่นแบบ ตามกำหนด | เบี้ยปรับ เงินเพิ่ม |
+| **สอบบัญชี** | คนนอกตรวจและแสดงความเห็น | ผู้ลงทุนเชื่อสิ่งที่ไม่ควรเชื่อ |
+| **วิเคราะห์** | ต้นทุน งบประมาณ กระแสเงินสด | กำไรในกระดาษ แต่เงินหมด |
+
+คนทำบัญชีกับคนสอบบัญชีของกิจการเดียวกันต้อง **ไม่ใช่คนเดียวกัน** ความเป็นอิสระคือสิ่งที่ผู้สอบบัญชีขาย
+
+## Who Is Who
+
+| | ผู้ทำบัญชี | TA | CPA |
+|---|---|---|---|
+| **งาน** | ทำบัญชีและงบการเงินให้กิจการ | ตรวจสอบและรับรองบัญชีของห้างหุ้นส่วนขนาดเล็ก | สอบบัญชีและแสดงความเห็นต่องบการเงิน |
+| **ใครกำกับ** | สภาวิชาชีพบัญชี + กรมพัฒนาธุรกิจการค้า | กรมสรรพากร | สภาวิชาชีพบัญชี |
+| **วุฒิขั้นต่ำ** | ปวส. หรืออนุปริญญาทางบัญชี (ขึ้นกับขนาดกิจการ) | ปริญญาตรีทางบัญชี 🔎 | ปริญญาตรีทางบัญชี |
+| **ต้องสอบ** | ยังไม่ต้อง (มีร่างเกณฑ์ใหม่) | ✅ | ✅ |
+| **ขอบเขต** | ≤ 100 รายต่อปี | ทุน ≤ 5 ล้าน สินทรัพย์ ≤ 30 ล้าน รายได้ ≤ 30 ล้านบาท | ทุกขนาด |
+
+ใบรับรองสากล เช่น CIA, CMA, CFA, CFE ช่วยเรื่องงาน แต่ไม่ใช่ใบอนุญาตตามกฎหมายไทย
+
+## How the Branch Split Off
+
+1. **The scribe counted.** Records of stores and debts are among the oldest things people wrote down.
+2. **The merchant needed two sides.** Double-entry appeared in northern Italy in the 13th century. Luca Pacioli set it down in print in Venice in 1494.
+3. **A profession took a name.** Edinburgh's accountants organised in 1853 and received a Royal Charter in 1854.
+4. **The office split.** Auditor, controller and CFO all descend from the same bookkeeper.
+5. **Thailand widened the law.** The 2004 Act (พ.ศ. 2547) replaced the 1962 Auditors Act (พ.ศ. 2505) and covers six fields, from bookkeeping to accounting education, instead of auditors alone.
+
+See [[11_professions-and-guilds]]: the chartered accountant is a standard example of an occupation that won a register.
+
+## Who Sets the Rules?
+
+| Organisation | Role | Compulsory? |
+|---|---|---|
+| **สภาวิชาชีพบัญชี (TFAC)** | มาตรฐาน ขึ้นทะเบียน สอบและออกใบ CPA จรรยาบรรณ CPD | ✅ ผู้ทำบัญชีและ CPA |
+| **กรมพัฒนาธุรกิจการค้า (DBD)** | ดูแลผู้ทำบัญชีและการส่งงบการเงิน | ✅ ผู้ทำบัญชี |
+| **กรมสรรพากร** | กฎหมายภาษี และใบอนุญาต TA | ✅ TA |
+| **ก.ล.ต.** | บริษัทจดทะเบียนและผู้สอบบัญชีที่ตรวจได้ | ✅ งานตลาดทุน |
+
+- **เซ็นรับรองงบโดยไม่ใช่ CPA:** จำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 60,000 บาท หรือทั้งจำทั้งปรับ 🔎 (มาตรา 37)
+
+## How Many Are There?
+
+> ยังไม่ได้หาข้อมูล แหล่งที่ควรเริ่ม: รายงานประจำปีของสภาวิชาชีพบัญชี แยกผู้ทำบัญชีกับ CPA
+
+## Education Pathway
 
 ```mermaid
 flowchart TD
-    A["ม.6 Graduate<br/>Any track<br/>(Math ability is key)"] --> B["Apply via TCAS<br/>คณะพาณิชยศาสตร์และการบัญชี"]
-    B --> C["4-Year Bachelor's<br/>บช.บ. (บัญชีบัณฑิต)<br/>B.Acc."]
-    C --> D{Choose Track}
-    D -->|Audit| E["CPA Path<br/>Pass CPA exam (สภาวิชาชีพบัญชี)<br/>+ 3 years audit experience"]
-    E --> F["ผู้สอบบัญชีรับอนุญาต<br/>Certified Public Accountant<br/>Sign audit opinions"]
-    D -->|Tax| G["Tax Consultant / ที่ปรึกษาภาษี<br/>Pass Tax Auditor exam (สรรพากร)"]
-    D -->|Corporate| H["Corporate Accountant<br/>Financial Controller → CFO"]
-    D -->|Management| I["Management Accountant<br/>CMA — Cost, Budget, Strategy"]
-    D -->|Forensic| J["Forensic Accountant<br/>Fraud investigation, litigation support"]
-    D -->|Finance| K["Financial Analyst / Investment<br/>Banking, securities, PE"]
-    F --> L["Big 4 / Regional Firm<br/>Partner Track"]
-    H --> M["CFO / ผู้จัดการฝ่ายการเงิน"]
+    M6["ม.6 หรือ ปวช."] --> V["ปวส. บัญชี"]
+    M6 --> B["บัญชีบัณฑิต 4 ปี"]
+    V --> BK["ผู้ทำบัญชี<br/>CPD ≥ 12 ชม./ปี"]
+    B --> BK
+    B --> TA{"สอบ TA<br/>กรมสรรพากร"}
+    TA -->|"ผ่าน"| TAL["ผู้สอบบัญชีภาษีอากร"]
+    B --> AU["ฝึกงานสอบบัญชี<br/>≥ 3 ปี และ ≥ 3,000 ชม."]
+    AU --> EX{"สอบ CPA<br/>สภาวิชาชีพบัญชี"}
+    EX -->|"สอบรายวิชาที่เหลือ"| EX
+    EX -->|"ครบทุกวิชา"| CPA["ผู้สอบบัญชีรับอนุญาต"]
+    CPA --> PT["หุ้นส่วนสำนักงาน"]
+    BK --> CF["Controller → CFO"]
+    CPA --> CF
 ```
-
-## The 5 Knowledge Domains
-
-### 📊 Core
-- [[01_Financial_Accounting|01 Financial Accounting]] — Double-entry, Thai Accounting Standards (TFRS), financial statements, IFRS alignment
-
-### 📋 Management
-- [[02_Managerial_Accounting|02 Managerial Accounting]] — Cost accounting, budgeting, variance analysis, break-even, CVP analysis
-
-### 🔍 Audit
-- [[03_Auditing_and_Assurance|03 Auditing & Assurance]] — CPA licensing, audit procedures, internal control, fraud detection, TASA standards
-
-### 💰 Tax
-- [[04_Taxation|04 Taxation]] — Revenue Code, VAT, corporate/personal income tax, withholding tax, tax planning, tax audit
-
-### 🔬 Specialized
-- [[05_Finance_and_Forensic_Accounting|05 Finance & Forensic Accounting]] — Financial analysis, corporate finance, investment, forensic investigation, accounting information systems
-
-### 🎓 Career Pathways
-- [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|University Guide & Career Paths]] — Top accounting faculties, CPA path, Big 4, salaries, career ladder
-
-## The Accounting Profession in Thailand
-
-### Regulatory Bodies
-
-| Organization | Thai Name | Role |
-|---|---|---|
-| **Federation of Accounting Professions (FAP)** | สภาวิชาชีพบัญชี | Licensing, standards (TFRS/TAS), ethics, continuing education |
-| **Revenue Department** | กรมสรรพากร | Tax law, tax auditor licensing |
-| **Securities and Exchange Commission (SEC)** | สำนักงาน ก.ล.ต. | Financial reporting for listed companies |
-| **Stock Exchange of Thailand (SET)** | ตลาดหลักทรัพย์แห่งประเทศไทย | Listing requirements, corporate governance |
-| **Comptroller General's Department** | กรมบัญชีกลาง | Government accounting standards |
-
-### Types of Accounting Licenses
-
-| License | Thai | Issued By | Requirements |
-|---|---|---|---|
-| **Certified Public Accountant (CPA)** | ผู้สอบบัญชีรับอนุญาต | สภาวิชาชีพบัญชี | B.Acc + CPA exam + 3 years audit experience |
-| **Registered Accountant** | ผู้ทำบัญชี | สภาวิชาชีพบัญชี | B.Acc + training |
-| **Tax Auditor** | ผู้สอบบัญชีภาษีอากร | กรมสรรพากร | CPA + Tax exam |
-| **Certified Internal Auditor (CIA)** | ผู้สอบบัญชีภายใน | IIA (international) | Exam + experience |
-| **Certified Management Accountant (CMA)** | นักบัญชีการจัดการ | IMA (international) | Exam + experience |
-
----
 
 ## Key Terminology
 
@@ -104,17 +115,34 @@ flowchart TD
 | สภาวิชาชีพบัญชี (FAP) | Federation of Accounting Professions | Regulatory body |
 | Big 4 | Big 4 Firms | PwC, Deloitte, EY, KPMG |
 | สรรพากร | Revenue Department | Tax authority |
-
----
+| ผู้สอบบัญชีภาษีอากร (TA) | Tax Auditor | ออกโดยกรมสรรพากร ไม่ต้องมี CPA |
+| ผส.1 | CPA trainee registration form | ยื่นก่อนเริ่มนับชั่วโมงฝึกงาน 🔎 |
 
 ## Reading Paths
 
-- **High school student exploring:** Start → [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|University Guide]] → CPA path
-- **Accounting student:** [[01_Financial_Accounting|Core]] → [[03_Auditing_and_Assurance|Audit]] → CPA exam
-- **Tax specialist:** [[04_Taxation|Tax]] → Tax Auditor exam
-- **Corporate track:** [[02_Managerial_Accounting|Management]] → [[05_Finance_and_Forensic_Accounting|Finance]]
-- **Parent/guidance counselor:** [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|University Guide]]
+### 🎓 For students and parents
+1. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|Career guide]] §2 and §6: faculties and the three statuses
+2. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_path|Career path]] §12: whether the work suits you
+
+### 🔄 For career-changers
+1. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|Career guide]] §1: the diploma route to bookkeeping
+2. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_path|Career path]] §10: settings
+
+### 📒 For working accountants
+1. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_guide|Career guide]] §6: TA or CPA
+2. [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_path|Career path]] §8: audit and corporate ladders
+
+## Study Notes (planned)
+
+> Status: planned — not yet written.
+
+- `01` Financial accounting: double entry, TFRS, financial statements
+- `02` Managerial accounting: cost, budget, variance, break-even
+- `03` Auditing and assurance
+- `04` Taxation: Revenue Code, VAT, corporate and personal income tax, withholding
+- `05` Finance, forensic accounting and accounting information systems
 
 ---
 
-> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Law]] (tax law, corporate law), [[03_MAKER/engineer/00_overview|Engineering]] (cost engineering), [[07_HEALER/psychologist/00_overview|Psychology]] (forensic accounting)
+> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer]] · [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · Auditor · Tax adviser · Financial analyst · Actuary
+> **Family tree:** [[13_SCRIBE_AND_RECORD_KEEPER/13_scribe-and-record-keeper|Scribe and Record Keeper]] · second parent in [[10_MERCHANT/10_merchant|Merchant]]

@@ -2,18 +2,138 @@
 title: "Software Engineer: Career Guide"
 tags:
   - software-engineering
-  - career
-  - stub
-status: stub
-created: 2026-12-03
+  - software-engineer
+  - university-guide
+  - career-change
+  - tcas
+  - portfolio
+  - thai-education
+source: "TCAS70; ICT มหิดล (TCAS รอบ 3 ปี 2570); role overview 01_Software_Engineer"
+created: 2026-12-20
+domain: "Career Guide"
+prerequisites: ["[[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software Engineer - Overview]]"]
 ---
 
 # Software Engineer: Career Guide
 
-> **Stub, to write in Phase 4.** This note will cover how to get in: degree, admission (TCAS), licensing or portfolio.
+> How to grow once you are in: [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path|Software engineer career path]]
 
-## Related
+> *ไม่มีใบอนุญาตให้สอบ จึงต้องมีหลักฐานให้ดู*
 
-- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path|Software engineering career paths]]
-- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/01_Software_Engineer/00_overview|Software Engineer role]]
-- [[13_scribe-and-record-keeper]]
+This is the practical guide: whether you need a degree, how admission works, what it costs, what to learn, and what stands in for a licence.
+
+> **⚠️ ข้อมูลที่ยังบาง:** เส้นทางเข้าในไทยเพิ่งเริ่มเขียน ค่าเทอมและรายชื่อหลักสูตรยังไม่ได้ค้น ข้อที่มี 🔎 เห็นจากสรุปผลค้นหาเท่านั้น
+
+---
+
+## Part A: The Doors In
+
+| ประตู | ใช้เวลา | ได้อะไร | ระวัง |
+|---|---|---|---|
+| **1. ปริญญาตรีตรงสาย** | 4 ปี | พื้นฐานแน่น ฝึกงาน เครือข่าย | ยังต้องมีผลงานของตัวเอง |
+| **2. ย้ายสาย / ปริญญาที่สอง** | แล้วแต่คน | ใช้ความรู้สายเดิมเป็นจุดต่าง | งานแรกหายากที่สุด |
+| **3. ฝึกเองหรือบูตแคมป์** | หลายเดือนถึงปีกว่า | ถูกและเร็ว | พื้นฐานขาดเป็นหย่อม ต้องเติมเอง |
+
+> 🎯 **คำแนะนำ:** ถ้าอยู่ ม.ปลายและชอบจริง เลือกประตู 1 ถ้ามีปริญญาแล้ว ไม่จำเป็นต้องเริ่มใหม่ ให้ทำผลงานที่แก้ปัญหาของ **สายเดิม** แล้วใช้มันสมัครงาน
+
+---
+
+### 1 | Who Can Become One
+
+- ไม่มีเงื่อนไขเรื่องวุฒิตามกฎหมาย แต่นายจ้างบางแห่ง โดยเฉพาะราชการและองค์กรใหญ่ ยังขอปริญญา
+- ไม่ต้องเก่งคณิตศาสตร์ระดับสูงสำหรับงานส่วนใหญ่ ยกเว้นสายข้อมูล กราฟิก และ AI
+- ภาษาอังกฤษอ่านได้ คือทักษะที่ประหยัดเวลาที่สุด
+
+---
+
+### 2 | Degrees
+
+| ปริญญา | เน้น | เหมาะกับ |
+|---|---|---|
+| **วิทยาการคอมพิวเตอร์ (CS)** | ทฤษฎี อัลกอริทึม ระบบ | อยากเข้าใจว่าทำไมมันทำงาน |
+| **วิศวกรรมคอมพิวเตอร์ (CE)** | ฮาร์ดแวร์ + ซอฟต์แวร์ | สนใจอุปกรณ์ เครือข่าย ฝังตัว |
+| **วิศวกรรมซอฟต์แวร์ (SE)** | กระบวนการ ออกแบบ ทดสอบ ทำงานเป็นทีม | รู้แล้วว่าอยากสร้างระบบ |
+| **เทคโนโลยีสารสนเทศ (IT / ICT)** | การใช้งานในองค์กร | สนใจธุรกิจและระบบงาน |
+
+ชื่อปริญญาไม่บอกคุณภาพ ให้ดูแผนการเรียน โครงงานจบ และที่ฝึกงานของรุ่นพี่
+
+> รายชื่อหลักสูตรในไทยยังไม่ได้รวบรวม คณะวิศวะที่มีสาขาคอมพิวเตอร์ดูได้จาก [[03_MAKER/engineer/00_guide|Engineer career guide]] §2
+
+---
+
+### 3 | The Admission Routes
+
+| รอบ (TCAS70 ปีการศึกษา 2570) | สมัครเมื่อไร 🔎 | ใช้อะไร | เหมาะกับใคร |
+|---|---|---|---|
+| **1 Portfolio** | เปิดตั้งแต่ปลายปี 2569 แต่ละมหาวิทยาลัยกำหนดเอง | แฟ้มผลงาน GPAX บางแห่งสัมภาษณ์ | คนที่มีผลงานตรงสาขา |
+| **2 Quota** | ราวเดือนมีนาคม แล้วแต่มหาวิทยาลัย | เงื่อนไขพื้นที่หรือโควตา บางแห่งใช้คะแนนสอบ | เด็กในพื้นที่ หรือมีคุณสมบัติพิเศษ |
+| **3 Admission** | 7–11 พ.ค. 2570 ที่ mytcas.com | TGAT / TPAT / A-Level ตามที่คณะกำหนด | คนที่คะแนนสอบดี |
+| **4 Direct Admission** | ปลาย พ.ค.–มิ.ย. แล้วแต่มหาวิทยาลัย | เกณฑ์ของแต่ละคณะ | ที่นั่งที่เหลือ |
+
+#### ตัวอย่างเกณฑ์จริงหนึ่งแห่ง
+
+คณะ ICT มหิดล รอบ 3 ปีการศึกษา 2570 🔎:
+
+| เกณฑ์ | ขั้นต่ำ |
+|---|---|
+| **GPAX** | 2.50 |
+| **TGAT** (แต่ละส่วน) | 25 |
+| **TPAT3** | 40 |
+| **A-Level คณิต 1** | 20 |
+| **A-Level ภาษาอังกฤษ** | 30 |
+| **สมัคร** | 7–11 พ.ค. 2570 |
+
+TGAT/TPAT ของ TCAS70 สอบเดือนมกราคม 2570 และสอบด้วยกระดาษทั้งหมด 🔎
+
+---
+
+### 4 | What It Costs
+
+| รายการ | ค่าใช้จ่าย |
+|---|---|
+| **ปริญญาตรี** | ยังไม่ได้หาข้อมูล |
+| **คอมพิวเตอร์** | เครื่องระดับกลางพอสำหรับงานส่วนใหญ่ |
+| **เครื่องมือ** | ภาษา ฐานข้อมูล และเอดิเตอร์หลักส่วนใหญ่ฟรี |
+| **เรียนเอง** | มีของฟรีพอถึงงานแรก จ่ายเมื่อต้องการคนตรวจงาน |
+
+---
+
+### 5 | What to Learn, in Order
+
+| ลำดับ | เรื่อง | พิสูจน์ด้วย |
+|---|---|---|
+| **1** | ภาษาเดียวให้คล่อง | โปรแกรมเล็กที่ตัวเองใช้จริง |
+| **2** | Git, command line | ประวัติ commit ที่อ่านรู้เรื่อง |
+| **3** | โครงสร้างข้อมูลและฐานข้อมูล | ออกแบบตารางเองได้ |
+| **4** | เว็บหรือ API หนึ่งตัว | คนอื่นเปิดใช้ได้ |
+| **5** | ทดสอบและ deploy | แก้แล้วไม่พัง และปล่อยเองได้ |
+| **6** | ทำงานกับโค้ดคนอื่น | แก้บั๊กในโปรเจกต์ที่ไม่ได้เริ่มเอง |
+
+เครื่องมือ AI ช่วยเขียนได้เร็วขึ้น แต่คนที่ตรวจไม่เป็นจะไม่รู้ว่าผิด ดู [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/01_Software_Engineer/00_overview|Software Engineer role]]
+
+---
+
+### 6 | Instead of a Licence: Evidence
+
+- **ผลงาน 1–2 ชิ้นที่ใช้งานได้จริง** ดีกว่าสิบชิ้นที่ทำตามบทเรียน
+- **README ที่บอกว่าทำไม** ตัดสินใจแบบนั้น และยังขาดอะไร
+- **ฝึกงาน** เป็นทางเข้าที่ตรงที่สุดของนักศึกษา
+- **ใบรับรอง** ช่วยในสายคลาวด์และความปลอดภัย แต่ไม่แทนผลงาน
+
+---
+
+### 7 | Checklist
+
+- [ ] มีของที่สร้างเองและคนอื่นใช้อยู่หนึ่งอย่าง
+- [ ] อธิบายการตัดสินใจในโค้ดของตัวเองได้โดยไม่เปิดดู
+- [ ] เคยให้คนอื่นรีวิวโค้ด และเคยรีวิวของคนอื่น
+- [ ] รู้ว่าอยากได้งานแบบไหน: บริษัทผลิตภัณฑ์ รับจ้างทำ องค์กร หรือสตาร์ตอัป
+
+---
+
+## Related Notes
+
+- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software Engineer - Overview]]: start here
+- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_path|Software engineer career path]]: the 19 roles
+- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/01_Software_Engineer/00_overview|Software Engineer role]]: the first job in detail
+- [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/source|Software engineer sources]]

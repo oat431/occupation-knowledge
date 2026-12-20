@@ -161,5 +161,5 @@ This is the practical guide: what the law requires, the four doors into a kitche
 - [[08_CARER_AND_SERVANT/chef/00_overview|Chef — Overview]] — the big picture
 - [[08_CARER_AND_SERVANT/chef/00_path|Chef — Career Path]] — how to grow
 - [[08_CARER_AND_SERVANT/chef/source|Chef — Sources]] — where every figure comes from
-- [[01_GROWER_AND_HERDER/agriculture/05_Food_Processing_and_Safety|Food Processing and Safety]] — the science behind the hygiene course
+- [[01_GROWER_AND_HERDER/agriculture/00_overview|Agriculture - Overview]]: where the ingredients come from
 - [[08_CARER_AND_SERVANT/08_carer-and-servant|Carer and Servant family tree]] — from household cook to brigade

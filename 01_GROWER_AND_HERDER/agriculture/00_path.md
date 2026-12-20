@@ -2,36 +2,25 @@
 title: "Agriculture: Career Path"
 tags:
   - agriculture
-  - university-guide
+  - agribusiness
   - career-paths
-  - TCAS
   - salary
-  - agritech
-source: "TCAS; University websites; Ministry of Agriculture; BCG Model"
-created: 2026-07-27
+  - smart-farming
+source: "โน้ตชุดเดิม ก.ค. 2569 (รายได้ยังไม่ได้ตรวจซ้ำ); 01_grower-and-herder"
+created: 2026-12-20
 domain: "Career Path"
 prerequisites: ["[[01_GROWER_AND_HERDER/agriculture/00_overview|Agriculture - Overview]]"]
 ---
+
 # Agriculture: Career Path
 
-> How to get in (university, admission, licensing): [[01_GROWER_AND_HERDER/agriculture/00_guide|Agriculture career guide]]
+> How to get in (faculties, admission, permits): [[01_GROWER_AND_HERDER/agriculture/00_guide|Agriculture career guide]]
 
-## Part B: Career Paths & Salaries
+## Part B: From First Job to Specialist, Director or Own Farm
 
-### 6 | Work Settings
+### 8 | The Whole Path
 
-| Path | Role | Starting Salary |
-|---|---|---|
-| **Agribusiness (Corporate)** | Procurement, QA, supply chain, sales, marketing | ฿20K–฿35K |
-| **Food Processing** | Food technologist, product developer, QC/QA | ฿20K–฿35K |
-| **Farm Management** | Farm manager, plantation manager, livestock supervisor | ฿18K–฿30K |
-| **Smart Farming / AgriTech** | AgriTech specialist, IoT technician, data analyst | ฿25K–฿45K |
-| **Government** | Agricultural extension officer, researcher, policy | ฿15K–฿25K (civil service) |
-| **NGO / Development** | Sustainable agriculture, rural development, fair trade | ฿20K–฿40K |
-| **Own Business** | Smart farmer entrepreneur, organic farm owner | Highly variable |
-| **International** | Trading, procurement, development (UN agencies, CGIAR) | ฿40K–฿150K+ |
-
-### 7 | Career Progression
+> 🎯 **สรุปในหนึ่งบรรทัด:** เรียน 4 ปีหรืออาชีวะ → งานแรกในฟาร์ม โรงงาน หรือสำนักงาน → เลือกหนึ่งในสี่สาย: เทคนิค บริหาร การค้า หรือของตัวเอง
 
 ```mermaid
 flowchart TD
@@ -47,7 +36,30 @@ flowchart TD
     G --> K["Scale: Export / Brand / Chain"]
 ```
 
-### 8 | Major Employers
+---
+
+### 9 | Pay (รายได้)
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
+
+| Path | Role | Starting Salary |
+|---|---|---|
+| **Agribusiness (Corporate)** | Procurement, QA, supply chain, sales, marketing | ฿20K–฿35K |
+| **Food Processing** | Food technologist, product developer, QC/QA | ฿20K–฿35K |
+| **Farm Management** | Farm manager, plantation manager, livestock supervisor | ฿18K–฿30K |
+| **Smart Farming / AgriTech** | AgriTech specialist, IoT technician, data analyst | ฿25K–฿45K |
+| **Government** | Agricultural extension officer, researcher, policy | ฿15K–฿25K (civil service) |
+| **NGO / Development** | Sustainable agriculture, rural development, fair trade | ฿20K–฿40K |
+| **Own Business** | Smart farmer entrepreneur, organic farm owner | Highly variable |
+| **International** | Trading, procurement, development (UN agencies, CGIAR) | ฿40K–฿150K+ |
+
+รายได้ของเกษตรกรไม่มีในตารางนี้ เพราะขึ้นกับพืช พื้นที่ ราคา และหนี้ ให้ดูสถิติของสำนักงานเศรษฐกิจการเกษตรก่อนทำแผน
+
+---
+
+### 10 | Work Settings & Specializations
+
+#### นายจ้างหลัก
 
 | Employer | Sector |
 |---|---|
@@ -62,9 +74,7 @@ flowchart TD
 | **World Food Programme / FAO** | International development |
 | **AgriTech Startups** | Ricult, FarmDee, Freshket |
 
-### 9 | The Next Generation Opportunity
-
-> Thailand's average farmer age is **58 years old**. The sector desperately needs young, educated, tech-savvy professionals. The BCG Model, carbon credits, organic market growth, and AgriTech revolution are creating opportunities that didn't exist 5 years ago.
+#### งานใหม่
 
 | Trend | Opportunity |
 |---|---|
@@ -76,17 +86,21 @@ flowchart TD
 | **E-commerce** | Direct-to-consumer farm sales via Shopee/Lazada/social media |
 | **Farm tourism** | Agritourism growing — farm stays, orchard tours, workshops |
 
-### 10 | Scholarships
+รายการนี้เป็นความเห็นในโน้ตเดิม ยังไม่มีตัวเลขรองรับ
 
-| Scholarship | Details |
-|---|---|
-| **ทุน ธ.ก.ส.** | BAAC scholarships for agricultural students |
-| **ทุนกระทรวงเกษตร** | Ministry of Agriculture — return to work in extension |
-| **ทุนบริษัทเอกชน** | CP, Thai Union, Mitr Phol — bonded scholarships |
-| **ทุน Fulbright / DAAD** | International graduate study |
-| **ทุน กยศ.** | Student loan fund |
+---
 
-### 11 | Summary: Is Modern Agriculture Right for You?
+### 11 | Working Abroad
+
+> ยังไม่ได้หาข้อมูล ทางที่ควรค้น: โครงการฝึกงานเกษตรในญี่ปุ่นและอิสราเอล, วีซ่าแรงงานเกษตรตามฤดูกาล, งานวิจัยใน CGIAR และ FAO ให้แยกงานใช้แรงงานกับงานวิชาชีพ เพราะสิทธิและความเสี่ยงต่างกันมาก
+
+---
+
+### 12 | Life in the Job — honest notes
+
+- งานในแปลงขึ้นกับอากาศและราคา ซึ่งคุมไม่ได้ทั้งคู่
+- งานบริษัทและโรงงานมั่นคงกว่า แต่หลายตำแหน่งอยู่ต่างจังหวัดและทำงานเป็นกะ
+- คำว่า "Smart Farmer" ฟังดูดี แต่เทคโนโลยีที่คืนทุนขึ้นกับขนาดพื้นที่ คิดตัวเลขก่อนซื้อ
 
 | ✅ You'll thrive if you... | ⚠️ Consider carefully if you... |
 |---|---|
@@ -98,14 +112,21 @@ flowchart TD
 | Care about environment and sustainability | Don't care about impact of food systems |
 | Are entrepreneurial | Need a rigid, predictable career path |
 
-> **Final thought:** Agriculture is no longer what your grandparents did. It's drones, data, international trade, climate science, and cutting-edge biology. Thailand is an agricultural superpower. The sector needs a new generation to lead it into the Bio-Circular-Green century. That could be you.
+---
+
+### 13 | Questions to Ask Someone in Agriculture
+
+1. ปีที่แย่ที่สุดเกิดอะไรขึ้น และผ่านมาได้อย่างไร
+2. ใครเป็นคนกำหนดราคาที่คุณขายได้
+3. ถ้าเริ่มใหม่จะปลูกหรือเลี้ยงอะไร
+4. เทคโนโลยีอะไรที่ซื้อมาแล้วคุ้มจริง
+5. อยากให้ลูกทำต่อไหม
 
 ---
 
-
 ## Related Notes
 
-- [[01_GROWER_AND_HERDER/agriculture/00_overview|Agriculture - Overview]] — Start here for the big picture
-- [[01_Agricultural_Science]] through [[05_Food_Processing_and_Safety]] — Domain knowledge
-- [[03_MAKER/engineer/00_overview|Engineering]] — Agri/Food engineering path
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]] — Agricultural education
+- [[01_GROWER_AND_HERDER/agriculture/00_overview|Agriculture - Overview]]: start here
+- [[01_GROWER_AND_HERDER/agriculture/00_guide|Agriculture career guide]]: faculties, admission, permits
+- [[01_GROWER_AND_HERDER/agriculture/source|Agriculture sources]]
+- [[10_thai-labour-market]]: the wider labour market

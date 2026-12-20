@@ -1,24 +1,64 @@
 ---
 title: "Teacher: Career Path"
 tags:
-  - teaching
-  - university-guide
+  - teacher
+  - education
   - career-paths
-  - TCAS
   - salary
-  - teacher-license
-source: "Teachers' Council (คุรุสภา); TCAS; University websites; OBEC"
-created: 2026-07-27
+  - civil-service
+  - working-abroad
+source: "สรุปข้อบังคับคุรุสภา พ.ศ. 2565; โน้ตชุดเดิม ก.ค. 2569 (รายได้ยังไม่ได้ตรวจซ้ำ)"
+created: 2026-12-20
 domain: "Career Path"
 prerequisites: ["[[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]]"]
 ---
+
 # Teacher: Career Path
 
-> How to get in (university, admission, licensing): [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Teacher career guide]]
+> How to get in (faculties, admission, licences): [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Teacher career guide]]
 
-## Part C: Career Paths & Salaries
+## Part B: From Student Teacher to Expert, Principal or Out of School
 
-### 9 | Work Settings
+### 8 | The Whole Path
+
+> 🎯 **สรุปในหนึ่งบรรทัด:** เรียนและฝึกสอนราว 4 ปี → P-License → สอบได้ B → ครูผู้ช่วย 2 ปี → คศ.1 → เลื่อนวิทยฐานะ หรือย้ายไปสายบริหาร
+
+```mermaid
+flowchart TD
+    A["Student Teacher<br/>นักศึกษาฝึกสอน<br/>ปีท้ายของหลักสูตร"] --> B["Assistant Teacher<br/>ครูผู้ช่วย<br/>2 years"]
+    B --> C["Teacher &#40;คศ.1&#41;<br/>ครู"]
+    C --> D["Senior Teacher &#40;คศ.2&#41;<br/>ครูชำนาญการ<br/>5+ years"]
+    D --> E["Expert Teacher &#40;คศ.3&#41;<br/>ครูชำนาญการพิเศษ<br/>Submit วิทยฐานะ portfolio"]
+    E --> F["Master Teacher &#40;คศ.4-5&#41;<br/>ครูเชี่ยวชาญ / เชี่ยวชาญพิเศษ"]
+    C --> G["School Administrator<br/>ผู้บริหารสถานศึกษา<br/>Master's + Admin License"]
+    G --> H["School Director<br/>ผู้อำนวยการโรงเรียน"]
+    C --> I["Alternative Paths:<br/>EdTech, Curriculum Design,<br/>University Lecturer,<br/>Education Consultant, NGO"]
+```
+
+> **วิทยฐานะ** คือบันไดของข้าราชการครู แยกจากใบอนุญาต: ใบอนุญาตบอกว่า **สอนได้** วิทยฐานะบอกว่า **อยู่ขั้นไหนและได้เงินเท่าไร** สองระบบมาเจอกันตรงที่วิทยฐานะชำนาญการขึ้นไปใช้ขอ A-License ได้
+
+---
+
+### 9 | Pay (รายได้)
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
+
+| วิทยฐานะ (Academic Standing) | Salary Range (Monthly) |
+|---|---|
+| **ครูผู้ช่วย (Assistant Teacher)** — first 2 years | ฿15,000–฿18,000 |
+| **คศ.1 (Practitioner Level)** | ฿18,000–฿35,000 |
+| **คศ.2 (Professional Level)** | ฿25,000–฿45,000 |
+| **คศ.3 (Senior Professional Level)** | ฿35,000–฿60,000 |
+| **คศ.4 (Expert Level)** | ฿45,000–฿75,000 |
+| **คศ.5 (Advisory Level)** | ฿60,000–฿90,000+ |
+
+ควรตรวจกับบัญชีเงินเดือนข้าราชการครูฉบับปัจจุบัน และเงินวิทยฐานะที่จ่ายแยก
+
+---
+
+### 10 | Work Settings & Specializations
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Setting | Role | Salary (Monthly) | Benefits |
 |---|---|---|---|
@@ -32,46 +72,15 @@ prerequisites: ["[[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]
 | **EdTech / Curriculum Developer** | Content developer | ฿30,000–฿80,000 | Growing sector; remote work possible |
 | **School Administrator** | ผู้อำนวยการโรงเรียน | ฿40,000–฿100,000+ | Requires administrative license + experience |
 
-### 10 | Government Teacher Salary Table (ข้าราชการครู)
+---
 
-| วิทยฐานะ (Academic Standing) | Salary Range (Monthly) |
-|---|---|
-| **ครูผู้ช่วย (Assistant Teacher)** — first 2 years | ฿15,000–฿18,000 |
-| **คศ.1 (Practitioner Level)** | ฿18,000–฿35,000 |
-| **คศ.2 (Professional Level)** | ฿25,000–฿45,000 |
-| **คศ.3 (Senior Professional Level)** | ฿35,000–฿60,000 |
-| **คศ.4 (Expert Level)** | ฿45,000–฿75,000 |
-| **คศ.5 (Advisory Level)** | ฿60,000–฿90,000+ |
+### 11 | Working Abroad
 
-> **วิทยฐานะ** is the Thai teacher career advancement system — each level requires portfolio submission, classroom observation, and professional development.
+> ยังไม่ได้เขียน เริ่มจากสามคำถาม: ประเทศนั้นรับปริญญาครูของไทยไหม ต้องมีใบอนุญาตท้องถิ่นไหม และโรงเรียนนานาชาติต้องการใบอะไร
 
-### 11 | Career Progression
+---
 
-```mermaid
-flowchart TD
-    A["Student Teacher<br/>นักศึกษาฝึกสอน<br/>Year 4-5"] --> B["Assistant Teacher<br/>ครูผู้ช่วย<br/>2 years"]
-    B --> C["Teacher &#40;คศ.1&#41;<br/>ครู<br/>Pass licensure exam"]
-    C --> D["Senior Teacher &#40;คศ.2&#41;<br/>ครูชำนาญการ<br/>5+ years"]
-    D --> E["Expert Teacher &#40;คศ.3&#41;<br/>ครูชำนาญการพิเศษ<br/>Submit วิทยฐานะ portfolio"]
-    E --> F["Master Teacher &#40;คศ.4-5&#41;<br/>ครูเชี่ยวชาญ / เชี่ยวชาญพิเศษ"]
-    C --> G["School Administrator<br/>ผู้บริหารสถานศึกษา<br/>Master's + Admin License"]
-    G --> H["School Director<br/>ผู้อำนวยการโรงเรียน"]
-    C --> I["Alternative Paths:<br/>EdTech, Curriculum Design,<br/>University Lecturer,<br/>Education Consultant, NGO"]
-```
-
-### 12 | Top Scholarships (ทุนการศึกษา)
-
-| Scholarship | Who Offers | Details |
-|---|---|---|
-| **ทุนครู** | Various (คุรุสภา, MOE, universities) | Free tuition + stipend; teach in underserved areas |
-| **ทุนผลิตครูโครงการพิเศษ** | MOE + Rajabhat Universities | Focus on rural teacher shortage |
-| **ทุนครูคืนถิ่น** | Provincial governments | Scholarship to study education; return to teach in home province |
-| **โครงการครูทายาท** | OBEC | Children of teachers get priority/scholarship |
-| **ทุน ก.พ.** | Government | Teaching in government schools |
-| **ทุน Fulbright** | US Government | Graduate study in USA (for experienced teachers) |
-| **ทุน กยศ. (Student Loan Fund)** | Government | Low-interest loan |
-
-### 13 | Summary: Is Teaching Right for You?
+### 12 | Life in the Job — honest notes
 
 | ✅ You'll thrive if you... | ⚠️ Consider carefully if you... |
 |---|---|
@@ -90,11 +99,19 @@ flowchart TD
 
 ---
 
+### 13 | Questions to Ask a Teacher
+
+1. สัปดาห์หนึ่งสอนกี่คาบ และงานที่ไม่ใช่การสอนกินเวลาเท่าไร
+2. ปีแรกยากที่สุดตรงไหน
+3. ย้ายโรงเรียนกลับบ้านใช้เวลากี่ปี
+4. เงินเดือนกับเงินวิทยฐานะรวมแล้วพออยู่ไหม
+5. อะไรทำให้ยังสอนอยู่
+
+---
 
 ## Related Notes
 
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]] — Start here for the big picture
-- [[01_Foundations_of_Education]] — The philosophy behind the practice
-- [[02_Curriculum_and_Instruction]] — What you'll actually do every day
-- [[07_HEALER/nurse/00_overview|Nursing]] — Another helping profession
-- [[07_HEALER/psychologist/00_overview|Psychology]] — Related field in educational psychology
+- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher - Overview]]: start here
+- [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Teacher career guide]]: faculties, admission, licences
+- [[12_PRIEST_AND_SCHOLAR/teacher/source|Teacher sources]]
+- [[10_thai-labour-market]]: the wider labour market

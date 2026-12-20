@@ -1,128 +1,144 @@
 ---
+title: "Psychologist: Overview"
 tags:
   - overview
+  - psychologist
   - psychology
-  - career
+  - clinical-psychology
   - mental-health
+  - career
+  - licence
   - thai-education
-source: "Psychology Profession Act B.E. 2560 (2017); Thai Psychology Council (สภานักจิตวิทยา)"
-created: 2026-07-27
-profession: "นักจิตวิทยา (Psychologist)"
-degree: "วท.บ. / ศศ.บ. จิตวิทยา → วท.ม. / ศศ.ม. จิตวิทยาคลินิก"
-duration: "4 ปี (ป.ตรี) + 2 ปี (ป.โท) รวม 6 ปี สำหรับ Clinical Track"
+source: "พ.ร.บ.การประกอบโรคศิลปะ (ฉบับที่ 4) พ.ศ. 2556; ประกาศสอบความรู้สาขาจิตวิทยาคลินิก 2564; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
+profession: "นักจิตวิทยา (Psychologist) / ผู้ประกอบโรคศิลปะ สาขาจิตวิทยาคลินิก (Clinical Psychologist)"
+degree: "ปริญญาตรีทางจิตวิทยา สายคลินิกต้องตรงเงื่อนไขของคณะกรรมการวิชาชีพสาขาจิตวิทยาคลินิก"
+duration: "4 ปี + ฝึกปฏิบัติและสอบใบอนุญาต (เฉพาะสายคลินิก)"
 ---
 
-# Psychology — วิชาชีพนักจิตวิทยา
+# Psychologist — นักจิตวิทยา
 
-> *"Psychology is the scientific study of mind and behavior. Psychologists don't just guess what people are thinking — we measure, test, observe, and apply decades of science."*
+> *คนส่วนใหญ่ฟังเพื่อจะตอบ อาชีพนี้ฟังเพื่อจะเข้าใจ แล้วค่อยวัดว่าเข้าใจถูกไหม*
 
-> *"นักจิตวิทยา คือ ผู้ประกอบวิชาชีพที่กระทำต่อมนุษย์เกี่ยวกับการศึกษา วิเคราะห์ วิจัย การทดสอบ การประเมิน การวินิจฉัยทางจิตวิทยา การบำบัดความผิดปกติทางจิต การให้คำปรึกษา และการฟื้นฟูสุขภาพจิต"* — พ.ร.บ. วิชาชีพนักจิตวิทยา พ.ศ. 2560
+> **Part of:** [[07_HEALER/07_healer|Healer]] — a **merge**. The main ancestor is the scholar's laboratory; the healer's clinic is the second parent.
 
 ## What Is This?
 
-This is a **career guidance knowledge base** for Thai students considering psychology as a profession. It covers what psychology is, what you'll learn, where you can study, how to get licensed, and what career paths exist.
+A career guidance knowledge base for anyone who wants to understand how a person becomes a psychologist in Thailand, and what happens after.
 
-Psychology in Thailand became a **regulated profession** with the **Psychology Profession Act B.E. 2560 (2017)** — พระราชบัญญัติวิชาชีพนักจิตวิทยา. Before this law, anyone could call themselves a "psychologist." Now, only licensed professionals can legally use the title and practice.
+- Want the whole route, clinical or not? → [[07_HEALER/psychologist/00_path|Psychologist career path]]: two tracks, pay, settings, working abroad
+- Want to get in? → [[07_HEALER/psychologist/00_guide|Psychologist career guide]]: programmes, admission, fees, the clinical licence
+- Where do the numbers come from? → [[07_HEALER/psychologist/source|Psychologist sources]]
 
-> **⚠️ Important distinction:** 
-> - **Psychologist (นักจิตวิทยา)** — studies mind and behavior; treats through psychotherapy and assessment. Not a medical doctor. Cannot prescribe medication.
-> - **Psychiatrist (จิตแพทย์)** — medical doctor (M.D.) who specialized in psychiatry. Can prescribe medication, order lab tests, admit patients.
-> - **Counselor (ผู้ให้คำปรึกษา)** — broader term; may or may not be licensed depending on context.
+> 💡 **คำว่า "นักจิตวิทยา" กว้างกว่าใบอนุญาต:** ที่ยืนยันได้ว่าต้องมีใบอนุญาตคือ **จิตวิทยาคลินิก** ซึ่งเป็นสาขาหนึ่งของการประกอบโรคศิลปะ สายองค์การ พัฒนาการ ชุมชน และงานวิจัย ไม่พบว่ามีใบอนุญาตเฉพาะ ก่อนเลือกหลักสูตรให้ถามว่า **จบแล้วสอบใบคลินิกได้ไหม**
+
+## What the Job Is
+
+The law defines clinical psychology (พ.ร.บ.การประกอบโรคศิลปะ ฉบับที่ 4 พ.ศ. 2556, มาตรา 4) as examining, diagnosing and treating mental disorders that come from a person's state of mind, personality, intelligence, emotion, behaviour, adjustment, stress or brain pathology. It also covers research, and promoting and assessing mental health, by methods and tests specific to clinical psychology.
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **สัมภาษณ์และสังเกต** | เก็บประวัติ ดูพฤติกรรม ฟังสิ่งที่ไม่ได้พูด | ได้เรื่องที่คนไข้คิดว่าเราอยากฟัง |
+| **ประเมินด้วยแบบทดสอบ** | เชาวน์ปัญญา บุคลิกภาพ ระบบประสาทการรู้คิด | ติดป้ายผิดไปทั้งชีวิต |
+| **สรุปและเขียนรายงาน** | แปลผลให้แพทย์ โรงเรียน หรือศาลใช้ได้ | คนอื่นตัดสินใจจากรายงานที่อ่านไม่ออก |
+| **บำบัด** | การบำบัดทางจิตวิทยาตามแผน | ค้างอยู่ที่เดิม หรือแย่ลง |
+| **ประเมินความเสี่ยงและส่งต่อ** | ความคิดทำร้ายตัวเองหรือผู้อื่น | อันตรายถึงชีวิต |
+
+## Who Is Who
+
+| | นักจิตวิทยาคลินิก | จิตแพทย์ | นักจิตวิทยาการปรึกษา | นักจิตวิทยาองค์การ |
+|---|---|---|---|---|
+| **พื้นฐาน** | จิตวิทยา | แพทย์ 6 ปี + เฉพาะทาง | จิตวิทยา มักเรียนโท | จิตวิทยา |
+| **สั่งยา** | ❌ | ✅ | ❌ | ❌ |
+| **งานหลัก** | ประเมิน ทดสอบ บำบัด | วินิจฉัย ยา และการบำบัด | การปรับตัว ความสัมพันธ์ การเติบโต | คนและระบบในที่ทำงาน |
+| **ใบอนุญาต** | ✅ โรคศิลปะ สาขาจิตวิทยาคลินิก | ✅ แพทยสภา + วุฒิบัตร | ไม่พบใบอนุญาตเฉพาะ | ไม่พบใบอนุญาตเฉพาะ |
+
+คำว่า "ผู้ให้คำปรึกษา" หรือ "โค้ช" ไม่ได้บอกว่าเรียนอะไรมา ให้ถามเสมอ
+
+## How the Branch Split Off
+
+1. **The question is old, the method is new.** Asking how the mind works belonged to philosophy and the scholar.
+2. **A laboratory made it a science.** The branch starts from Wilhelm Wundt's laboratory in Leipzig (1879). See [[12_PRIEST_AND_SCHOLAR/12_priest-and-scholar|Priest and Scholar]].
+3. **The scholar met the healer.** Testing and treating people in clinics joined the branch to medicine, and left the line between psychologist and psychiatrist to be argued over.
+4. **Thailand licensed one part of it.** The 2013 amendment (พ.ศ. 2556) lists clinical psychology by name as a branch of the healing arts, with its own professional committee. The rest of psychology stayed outside.
+
+This is jurisdiction at work: see [[11_professions-and-guilds]].
+
+## Who Sets the Rules?
+
+| Organisation | Role | Compulsory? |
+|---|---|---|
+| **คณะกรรมการวิชาชีพสาขาจิตวิทยาคลินิก** (มาตรา 14/5) | กำหนดเกณฑ์ จัดสอบ | ✅ สายคลินิก |
+| **กรมสนับสนุนบริการสุขภาพ (สบส.)** | หน่วยงานรัฐที่ดูแลการประกอบโรคศิลปะ | ✅ สายคลินิก |
+| **กรมสุขภาพจิต** | นายจ้างและแหล่งฝึก มีผู้แทนในคณะกรรมการ | ถ้าทำงานหรือฝึกที่นี่ |
+| **สมาคมนักจิตวิทยาคลินิกไทย** | สมาคมวิชาชีพ | สมัครใจ |
+| **สมาคมจิตวิทยาแห่งประเทศไทย** | สมาคมวิชาชีพ | สมัครใจ |
+
+- **โทษของการประกอบโรคศิลปะโดยไม่มีใบอนุญาต:** ยังไม่ได้อ่านมาตราบทลงโทษ ต้องตรวจ
+- **ร่างแก้ไข:** มีร่าง พ.ร.บ.การประกอบโรคศิลปะที่เสนอแก้มาตรา 33 (คุณสมบัติผู้ขอใบอนุญาต) เผยแพร่ พ.ค. 2569 🔎 ตรวจสถานะก่อนวางแผนเรียน
+
+## How Many Are There?
+
+บทความของ New Mandala ให้ตัวเลขนักจิตวิทยา 1,037 คน หรือราว 1.57 คนต่อประชากรแสนคน และมี 6 จังหวัดที่ไม่มีเลย 🔎 ไม่ทราบปีของข้อมูลและนิยามว่านับใครบ้าง
 
 ## Education Pathway
 
 ```mermaid
 flowchart TD
-    A[ม.6 Graduate<br/>สายวิทย์-คณิต or ศิลป์-คำนวณ] --> B[Apply via TCAS<br/>คณะจิตวิทยา / มนุษยศาสตร์ / สังคมศาสตร์]
-    B --> C["4-Year Bachelor's<br/>วท.บ. / ศศ.บ. จิตวิทยา<br/>B.Sc. / B.A. in Psychology"]
-    C --> D{Want to practice clinically?}
-    D -->|Yes| E["2-Year Master's<br/>วท.ม. จิตวิทยาคลินิก<br/>M.Sc. Clinical Psychology"]
-    D -->|No| F[Career Paths:<br/>HR, Research, Education<br/>I-O Psychology, Market Research]
-    E --> G[Supervised Clinical Hours<br/>1,000+ hours internship]
-    G --> H["Licensure Exam<br/>สภานักจิตวิทยา"]
-    H --> I{Pass?}
-    I -->|Yes| J["Licensed Psychologist<br/>นักจิตวิทยาที่ได้รับใบอนุญาต"]
-    I -->|No| K[Retake Exam]
-    K --> H
-    J --> L[Hospital / Clinic / Private Practice<br/>Government / Academic]
-    J --> M["Continuing Education<br/>ต่ออายุใบอนุญาต<br/>ทุก 5 ปี"]
-    F --> N[Further study / Certification<br/>options available]
+    M6["ม.6"] --> T["TCAS<br/>จิตวิทยา"]
+    T --> B["ปริญญาตรี 4 ปี"]
+    B --> D{"อยากทำงานคลินิกไหม"}
+    D -->|"ใช่"| C["วิชาเอกคลินิก +<br/>ฝึกปฏิบัติตามเกณฑ์"]
+    C --> EX{"สอบข้อเขียน ≥ 60%<br/>+ สัมภาษณ์"}
+    EX -->|"ไม่ผ่าน"| EX
+    EX -->|"ผ่าน"| L["ผู้ประกอบโรคศิลปะ<br/>สาขาจิตวิทยาคลินิก"]
+    L --> H["โรงพยาบาล คลินิก"]
+    D -->|"ไม่"| N["HR, UX, วิจัย,<br/>การศึกษา, NGO"]
+    B --> MS["ปริญญาโท<br/>คลินิก / การปรึกษา / องค์การ"]
+    MS --> L2["งานเฉพาะทาง<br/>ในสายของตัวเอง"]
 ```
-
-## The 7 Knowledge Domains
-
-### 🧠 Foundation Sciences
-- [[01_Foundations_of_Psychology|01 Foundations of Psychology]] — Biological, cognitive, developmental, social, personality psychology
-
-### 📏 Assessment
-- [[02_Psychological_Assessment_and_Diagnosis|02 Psychological Assessment & Diagnosis]] — Psychometrics, IQ tests, personality tests, DSM-5-TR / ICD-11 diagnosis
-
-### 🏥 Clinical Practice
-- [[03_Clinical_Psychology|03 Clinical Psychology]] — Psychopathology, psychotherapy (CBT, psychodynamic, humanistic), treatment modalities
-- [[04_Counseling_Psychology|04 Counseling Psychology]] — Life adjustment, career counseling, crisis intervention, family therapy
-
-### 🔬 Applied Specialties
-- [[05_Applied_Psychology_Specialties|05 Applied Psychology Specialties]] — I-O psychology, educational, health, forensic, community, sports, neuropsychology
-
-### 📊 Research & Ethics
-- [[06_Research_Methods_and_Ethics|06 Research Methods & Ethics]] — Experimental design, statistics, psychometrics, Thai Psychology Council Code of Ethics
-
-### 🎓 Career Pathways
-- [[07_HEALER/psychologist/00_guide|University Guide & Career Paths]] — Top psychology schools, TCAS, licensing process, salaries, career options
-
-## The Psychology Profession in Thailand
-
-### Regulatory Body
-
-| Organization | Thai Name | Role |
-|---|---|---|
-| **Thailand Psychology Council** | สภานักจิตวิทยา | Licensure exams, professional standards, curriculum accreditation, ethics enforcement |
-| **Department of Mental Health** | กรมสุขภาพจิต | Public mental health services, employs psychologists in government hospitals |
-| **Thai Psychological Association** | สมาคมจิตวิทยาแห่งประเทศไทย | Professional development, research, advocacy |
-
-### Legal Framework
-
-The profession is governed by the **Psychology Profession Act B.E. 2560 (2017)** — พระราชบัญญัติวิชาชีพนักจิตวิทยา พ.ศ. 2560.
-
-Key provisions:
-- Defines "psychologist" (นักจิตวิทยา) and scope of professional practice
-- Establishes the **Psychology Council (สภานักจิตวิทยา)** as the regulatory body
-- Sets license requirements: degree + exam + supervised practice
-- Defines professional conduct standards and disciplinary processes
-- Penalties for unlicensed practice
-
-### Types of Licensed Psychologists in Thailand
-
-| License Type | Thai | Scope |
-|---|---|---|
-| **Clinical Psychologist** | นักจิตวิทยาคลินิก | Assess, diagnose, and treat mental disorders |
-| **Counseling Psychologist** | นักจิตวิทยาการปรึกษา | Life adjustment, relationship, career counseling |
-| **Industrial-Organizational Psychologist** | นักจิตวิทยาอุตสาหกรรมและองค์การ | Workplace behavior, HR, organizational development |
-| **Developmental Psychologist** | นักจิตวิทยาพัฒนาการ | Human development across the lifespan |
-| **Community Psychologist** | นักจิตวิทยาชุมชน | Community mental health, prevention programs |
 
 ## Key Terminology
 
 | Thai | English | Notes |
 |---|---|---|
-| นักจิตวิทยา | Psychologist | Licensed professional per พ.ร.บ. 2560 |
-| นักจิตวิทยาคลินิก | Clinical Psychologist | Assesses and treats mental disorders |
+| นักจิตวิทยา | Psychologist | คำกว้าง ไม่ได้แปลว่ามีใบอนุญาต |
+| นักจิตวิทยาคลินิก | Clinical Psychologist | มีใบอนุญาตสาขาจิตวิทยาคลินิก |
 | นักจิตวิทยาการปรึกษา | Counseling Psychologist | Guidance and life adjustment focus |
 | จิตแพทย์ | Psychiatrist | Medical doctor specialized in psychiatry |
-| สภานักจิตวิทยา | Psychology Council | Regulatory body |
-| พ.ร.บ. วิชาชีพนักจิตวิทยา พ.ศ. 2560 | Psychology Profession Act B.E. 2560 | Governing law |
 | การประเมินทางจิตวิทยา | Psychological Assessment | Testing, interviewing, observation |
 | จิตบำบัด | Psychotherapy | Talk therapy; CBT, psychodynamic, etc. |
 | DSM-5-TR | Diagnostic and Statistical Manual | APA diagnostic classification |
 | ICD-11 | International Classification of Diseases | WHO system used globally |
+| โรคศิลปะ | Healing arts | ร่มกฎหมายที่จิตวิทยาคลินิกอยู่ใต้ |
+| แบบทดสอบทางจิตวิทยา | Psychological test | เครื่องมือหลักของสายคลินิก |
 
 ## Reading Paths
 
-- **High school student exploring:** Start here → [[07_HEALER/psychologist/00_guide|University Guide]] → [[01_Foundations_of_Psychology|What you'll study]]
-- **Undergrad considering clinical track:** [[03_Clinical_Psychology|Clinical Psych]] → [[02_Psychological_Assessment_and_Diagnosis|Assessment]] → [[06_Research_Methods_and_Ethics|Ethics]]
-- **Exploring non-clinical careers:** [[05_Applied_Psychology_Specialties|Applied Specialties]] → [[07_HEALER/psychologist/00_guide|Career Paths]]
-- **Parent/guidance counselor:** [[07_HEALER/psychologist/00_guide|University Guide]] → Return here for subject details
+### 🎓 For students and parents
+1. [[07_HEALER/psychologist/00_guide|Career guide]] §2 and §6: which programme leads to the licence
+2. [[07_HEALER/psychologist/00_path|Career path]] §8: the clinical and non-clinical tracks side by side
+
+### 🔄 For career-changers
+1. [[07_HEALER/psychologist/00_path|Career path]] §10: settings and specialties
+2. [[07_HEALER/psychologist/00_guide|Career guide]] §1: what the licence asks for
+
+### 🧠 For psychology graduates
+1. [[07_HEALER/psychologist/00_guide|Career guide]] §6: the exam
+2. [[07_HEALER/psychologist/00_path|Career path]] §11: working abroad
+
+## Study Notes (planned)
+
+> Status: planned — not yet written.
+
+- `01` Foundations: biological, cognitive, developmental, social and personality psychology
+- `02` Psychological assessment and diagnosis: psychometrics, DSM-5-TR, ICD-11
+- `03` Clinical psychology: psychopathology and psychotherapy
+- `04` Counselling psychology
+- `05` Applied specialties: organisational, educational, health, forensic, neuropsychology
+- `06` Research methods, statistics and ethics
 
 ---
 
-> **Related Careers:** [[07_HEALER/nurse/00_overview|Nursing]], [[../doctor/Medicine - Overview|Medicine]], [[Psychiatrist|Psychiatry]], [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]], [[../social-worker/Social Work - Overview|Social Work]]
+> **Related Careers:** [[07_HEALER/doctor/00_overview|Doctor]] (psychiatrist) · [[07_HEALER/nurse/00_overview|Nurse]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Social worker · Occupational therapist · UX researcher
+> **Family tree:** [[07_HEALER/07_healer|Healer]] · main ancestor in [[12_PRIEST_AND_SCHOLAR/12_priest-and-scholar|Priest and Scholar]]

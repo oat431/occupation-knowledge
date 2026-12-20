@@ -1,11 +1,13 @@
-# 🎬 3D Animator Career — Sources & References
+# 3D Animator Sources
 
-> Last Verified: 2026-09-22
-> All links below returned HTTP 200 at verification time.
+> **Purpose:** Every tool, course, book, programme link and pay figure behind the 3D animator notes, with how far each one was checked.
+> **How to use:** Links in the software, video, course, community and university tables returned HTTP 200 on 22 Sep 2026. 🔎 = seen only in a search summary, so open it before relying on it.
+
+> ⚠️ **จุดอ่อนหลักของชุดนี้:** แหล่งเรียนดีและตรวจลิงก์แล้ว แต่ข้อมูลอาชีพในไทย (รายได้ จำนวนงาน ค่าเทอม เกณฑ์รับ) แทบไม่มีแหล่งที่เชื่อได้
 
 ---
 
-## 🛠️ Software
+## Software
 
 | รายการ | ลิงก์ |
 |---|---|
@@ -13,7 +15,9 @@
 | Blender — system requirements | [blender.org/download/requirements](https://www.blender.org/download/requirements/) |
 | DaVinci Resolve (video edit) | [blackmagicdesign.com](https://www.blackmagicdesign.com/products/davinciresolve) |
 
-## ▶️ YouTube — spine
+---
+
+## Video Lessons
 
 | รายการ | ลิงก์ |
 |---|---|
@@ -32,7 +36,9 @@
 | CG Boost — channel | [@cgboost](https://www.youtube.com/@cgboost) |
 | Ducky 3D — channel | [@Ducky3D](https://www.youtube.com/@Ducky3D) |
 
-## 🎓 Structured courses & study material
+---
+
+## Structured Courses
 
 | รายการ | ลิงก์ |
 |---|---|
@@ -47,14 +53,31 @@
 | Blender Studio — open movies | [studio.blender.org](https://studio.blender.org) |
 | Blender Studio — films | [studio.blender.org/films](https://studio.blender.org/films/) |
 
-## 🌐 Communities
+---
+
+## Books
+
+| Book | Author | Note |
+|---|---|---|
+| The Animator's Survival Kit | Richard Williams | The core textbook |
+| Cartoon Animation | Preston Blair | Cheap beginner classic |
+| The Animator's Workbook | Tony White | Exercise-based |
+| The Illusion of Life | Frank Thomas & Ollie Johnston | The 12 Principles from the source |
+| Drawn to Life (2 vols) | Walt Stanchfield | Gesture + acting for animators |
+| Learning Blender (3rd ed.) | Oliver Villar | Optional software book |
+
+---
+
+## Communities
 
 | รายการ | ลิงก์ |
 |---|---|
 | r/blender | [reddit.com/r/blender](https://www.reddit.com/r/blender/) |
 | r/animation | [reddit.com/r/animation](https://www.reddit.com/r/animation/) |
 
-## 🇹🇭 Thai — universities & admission
+---
+
+## Schools & Admission
 
 | รายการ | ลิงก์ |
 |---|---|
@@ -66,22 +89,44 @@
 | สจล. (KMITL) | [kmitl.ac.th](https://www.kmitl.ac.th) |
 | Thai Blender playlist (⚠️ dated — v2.9, comfort reference only) | [playlist](https://www.youtube.com/playlist?list=PLT7FUgEYyNSIW4C9DCaHCNx1BB7HyHWpl) |
 
-## 📖 Books
-
-| Book                        | Author                        | Note                              |
-| --------------------------- | ----------------------------- | --------------------------------- |
-| The Animator's Survival Kit | Richard Williams              | The core textbook                 |
-| Cartoon Animation           | Preston Blair                 | Cheap beginner classic            |
-| The Animator's Workbook     | Tony White                    | Exercise-based                    |
-| The Illusion of Life        | Frank Thomas & Ollie Johnston | The 12 Principles from the source |
-| Drawn to Life (2 vols)      | Walt Stanchfield              | Gesture + acting for animators    |
-| Learning Blender (3rd ed.)  | Oliver Villar                 | Optional software book            |
+| Source | Description | URL |
+|---|---|---|
+| **TCAS (ทปอ.)** | ระบบสมัครกลาง และเกณฑ์ของแต่ละหลักสูตร | https://www.mytcas.com ✅ เปิดได้ (ก.ค. 2569) |
+| **สทศ. (NIETS)** | TGAT / TPAT / A-Level | https://www.niets.or.th ✅ เปิดได้ (ก.ค. 2569) |
+| **OnDemand: ปฏิทิน TCAS70** | ตารางสอบและรอบสมัคร | https://www.ondemand.in.th/tcas-calendar/ 🔎 |
+| **Dream Nest Hub: TCAS70** | 4 รอบ, รอบ Admission 7–11 พ.ค. 2570 | https://dreamnesthub.com/tcas/70 🔎 |
 
 ---
 
-## ⚠️ Verification notes
+## Pay
 
-- All URLs verified 2026-09-22 via HTTP status checks.
-- The Thai Blender playlist teaches v2.9 (2020); the main path uses English 5.x tutorials with Thai auto-translated subtitles instead.
-- Alan Becker's 12 Principles playlist verified as belonging to channel AlanBeckerTutorials.
-- Silpakorn Decorative Arts subdomain was unreachable at verification; the main university site is listed instead.
+| Source | Description | URL |
+|---|---|---|
+| **uiuxjobsboard.com** | Motion designer, Bangkok | https://uiuxjobsboard.com/salary/motion-designer/bangkok 🔎 |
+| **globalcostdata.com** | Animator, Thailand | https://globalcostdata.com/salary/thailand/animator/ 🔎 |
+| **worldsalaries.com** | 3D designer, Thailand | https://worldsalaries.com/average-3d-designer-salary-in-thailand/ 🔎 |
+
+---
+
+## History & Lineage
+
+| Source | Description | URL |
+|---|---|---|
+| **Performer and Artist family tree** | สายคนทำภาพ, Bauhaus 1919, หนังเสียง 1927 | โน้ต 09_performer-and-artist ใน vault นี้ |
+
+---
+
+## Last Verified
+
+| Item | Date | Verified By |
+|---|---|---|
+| ลิงก์ซอฟต์แวร์ บทเรียน หนังสือ มหาวิทยาลัย | 2026-09-22 | HTTP 200 (ไม่ได้ตรวจซ้ำในรอบนี้) |
+| รอบ TCAS70 | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| รายได้ | 2026-12-20 | สรุปผลค้นหาเท่านั้น แหล่งขัดกัน |
+| ค่าเทอม เกณฑ์รับ สถานะสตูดิโอ | — | ยังไม่ได้ตรวจ |
+
+### How to verify
+
+1. เปิดหน้าหลักสูตรของแต่ละมหาวิทยาลัย ดูเกณฑ์แฟ้มผลงานและค่าเทอม
+2. ดูประกาศงานของสตูดิโอในตารางว่าเปิดรับตำแหน่งอะไร เงินเท่าไร ใช้ซอฟต์แวร์อะไร
+3. ตรวจลิงก์ YouTube ซ้ำเมื่อ Blender ออกรุ่นใหญ่ใหม่

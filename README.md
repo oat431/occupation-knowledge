@@ -13,7 +13,7 @@ created: 2026-12-03
 
 An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
 
-> **Status:** migrated 2026-12-03: 1,159 notes. The original folders in the source vaults are removed in a later step.
+> **Status:** 15 occupations, each with the same four starting notes (since 2026-12-20). `software_engineer` is the one developed beyond them, with 19 role folders. Migrated from other vaults on 2026-12-03.
 
 ## Pre-flight: set up `~/knowledge_base`
 
@@ -89,8 +89,25 @@ NN_LINEAGE/
     ├── 00_overview.md        ← what the occupation is
     ├── 00_guide.md           ← how to get in
     ├── 00_path.md            ← how to grow inside it
-    └── ...                   ← numbered study notes, or role folders
+    ├── source.md             ← where every claim comes from, and what is still unchecked
+    └── ...                   ← later: numbered study notes, or role folders
 ```
+
+### Starting a new occupation
+
+Every occupation starts with those four notes and nothing else. Copy the set from `07_HEALER/doctor/`, which is the model.
+
+| Note | Sections |
+|---|---|
+| `00_overview.md` | What Is This · What the Job Is · Who Is Who · How the Branch Split Off · Who Sets the Rules · How Many Are There · Education Pathway · Key Terminology · Reading Paths · Study Notes (planned) |
+| `00_guide.md` | Part A, §1–7: who can enter, schools, admission, cost, the years, the licence or what replaces it, checklist |
+| `00_path.md` | Part B, §8–13: whole path, pay, settings, abroad, honest notes, questions to ask |
+| `source.md` | Law and licence first, then schools, pay, history, Last Verified, How to verify |
+
+Where an occupation has several doors or no licence, the guide's sections follow the doors instead (chef, police officer, soldier).
+
+- ✅ = page opened and read. 🔎 = seen only in a search summary. An unknown stays written as unknown.
+- Go deeper only after the four are solid. `software_engineer` shows how far that can go: role folders, then modules, then topic notes.
 
 ## Conventions
 
@@ -104,7 +121,7 @@ NN_LINEAGE/
 |---|---|---:|
 | `oralita_md/personal/work/` (01–12 + overview) | `00_OCCUPATION/` | 14 |
 | `oralita_md/personal/work/lineage-of-work/` | the 13 lineage folders | 13 |
-| `general-knowledge/career/` (8 occupation guides) | `<lineage>/<occupation>/` | 77 |
+| `general-knowledge/career/` (8 occupation guides) | `<lineage>/<occupation>/` | 77, cut back to the four starting notes each on 2026-12-20 |
 | `swe-knowledge/career-path/` (19 roles) | `13_SCRIBE_AND_RECORD_KEEPER/software_engineer/` | 1,055 |
 
 ## License

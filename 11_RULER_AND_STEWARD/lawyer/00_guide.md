@@ -1,31 +1,50 @@
 ---
 title: "Lawyer: Career Guide"
 tags:
+  - lawyer
   - law
   - university-guide
   - career-paths
-  - TCAS
-  - salary
-  - lawyer-license
-source: "Lawyers Council of Thailand; TCAS; University websites"
-created: 2026-07-27
+  - tcas
+  - licensing-exam
+  - thai-education
+source: "พ.ร.บ.ทนายความ พ.ศ. 2528 หมวด 4; Legardy (2566); iLaw; TCAS70; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
 domain: "Career Guide"
 prerequisites: ["[[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer - Overview]]"]
 ---
 
 # Lawyer: Career Guide
 
-> How to grow once you are in: [[11_RULER_AND_STEWARD/lawyer/00_path|Lawyer career path]]
+> What happens after the licence: [[11_RULER_AND_STEWARD/lawyer/00_path|Lawyer career path]]
 
-> *"Law is one of the few professions where your name, your reputation, and your word are your greatest assets."*
+> *เข้าเรียนง่ายกว่าหลายคณะ ด่านจริงอยู่หลังรับปริญญา*
 
-This is the practical guide: where to study law, how to get in, the licensing process, career tracks from courtroom to boardroom, and what you'll earn.
+This is the practical guide: who can apply, which faculties there are, how admission works, what it costs, and the two routes to the licence.
+
+> **⚠️ เกณฑ์เปลี่ยนทุกปี** กฎหมายตรวจเมื่อ 20 ธ.ค. 2569 ข้อที่มี 🔎 เห็นจากสรุปผลค้นหาเท่านั้น ค่าเรียนและน้ำหนักคะแนนมาจากโน้ตเดิมที่ยังไม่ได้ตรวจซ้ำ ก่อนสมัครให้เปิดหน้าทางการจาก [[11_RULER_AND_STEWARD/lawyer/source|แหล่งข้อมูล]]
 
 ---
 
-## Part A: University Guide
+## Part A: The Doors In
 
-### 1 | Admission Requirements
+| ขั้น | ทำอะไร | ใช้เวลา | ด่าน |
+|---|---|---|---|
+| **1. เข้าเรียน** | TCAS หรือมหาวิทยาลัยเปิด | ม.6 หรือทีหลังก็ได้ | รับทุกแผนการเรียน |
+| **2. เรียน** | นิติศาสตรบัณฑิต | 4 ปีโดยทั่วไป | อ่านและเขียนปริมาณมาก |
+| **3. สมาชิกเนติบัณฑิตยสภา** | สมัครหลังจบ | — | กฎหมายบังคับก่อนขอใบทนาย |
+| **4. ฝึกงานและสอบ** | ตั๋วรุ่น หรือตั๋วปี | ราว 1 ปี | ต้องมีสำนักงานและทนายผู้ควบคุม |
+| **5. ใบอนุญาต** | 2 ปี หรือตลอดชีพ | — | ต่ออายุให้ทันถ้าเลือกแบบ 2 ปี |
+
+> 🎯 **คำแนะนำ:** ถ้าอยากว่าความ ให้หา **สำนักงานที่จะรับฝึกงาน** ตั้งแต่ปีสาม ทนายผู้ควบคุมต้องมีใบอนุญาตมาแล้วอย่างน้อย 7 ปี
+
+---
+
+### 1 | Who Can Become One
+
+#### เข้าคณะ
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Requirement | Details |
 |---|---|
@@ -34,31 +53,16 @@ This is the practical guide: where to study law, how to get in, the licensing pr
 | **Key aptitude** | Reading comprehension, analytical writing, logical reasoning, memory |
 | **Language** | Strong Thai language skills essential; English increasingly important |
 
-> ✅ Law is one of the most accessible professions at entry — no math/science requirements, accepts all tracks.
+#### ขอใบอนุญาต (มาตรา 35)
 
-### 2 | TCAS Admission Rounds
+- สัญชาติไทย อายุไม่ต่ำกว่า 20 ปีบริบูรณ์
+- จบปริญญาตรีหรืออนุปริญญาทางนิติศาสตร์จากสถาบันที่รับรอง **และ** เป็นสมาชิกเนติบัณฑิตยสภา
+- ไม่มีความประพฤติเสื่อมเสีย ไม่เป็นบุคคลล้มละลาย
+- **ไม่เป็นข้าราชการที่มีเงินเดือนประจำ** ยกเว้นบางกรณีที่กฎหมายระบุ ให้อ่านตัวบท
 
-| Round | Period | Best For |
-|---|---|---|
-| **TCAS 1 — Portfolio** | Oct–Dec | Debate champions, essay winners, mock trial experience |
-| **TCAS 2 — Quota** | Jan–Mar | Regional quotas |
-| **TCAS 3 — Admission 1** | Mar–May | Central admission via TGAT + A-Level |
-| **TCAS 4 — Admission 2** | May–Jun | Direct admission |
-| **TCAS 5 — Direct** | Jun–Jul | Remaining seats |
+---
 
-### 3 | Exams Required for Law (TCAS 3)
-
-| Exam | Subject | Typical Weight |
-|---|---|---|
-| **TGAT** | Thai General Aptitude Test | 30–40% |
-| **A-Level Thai** | ภาษาไทย | 20–25% |
-| **A-Level English** | ภาษาอังกฤษ | 15–20% |
-| **A-Level Social Studies** | สังคมศึกษา | 15–20% |
-| **A-Level subject** | Varies by university (sometimes Math or second language) | 5–10% |
-
-> **No science/math requirement at most universities** — the emphasis is on language and analytical skills.
-
-### Law Programs in Thailand
+### 2 | Accredited Schools
 
 | University | Faculty | Location | Notable Features |
 |---|---|---|---|
@@ -71,26 +75,47 @@ This is the practical guide: where to study law, how to get in, the licensing pr
 | **Prince of Songkla University** | คณะนิติศาสตร์ | Hat Yai | Southern legal hub; Islamic law component (unique) |
 | **Sukhothai Thammathirat Open University** | สาขาวิชานิติศาสตร์ | Distance learning | Study while working; flexible |
 | **Assumption University (ABAC)** | คณะนิติศาสตร์ | Bangkok (private) | International focus; business law; English instruction available |
-| **Khon Kaen University** | คณะนิติศาสตร์ | Khon Kaen | - |
-| **Burapha University** | คณะนิติศาสตร์ | Chonburi | - |
-| **Naresuan University** | คณะนิติศาสตร์ | Phitsanulok | - |
-| **Ubon Ratchathani University** | คณะนิติศาสตร์ | Ubon Ratchathani | - |
-| **Mahasarakham University** | คณะนิติศาสตร์ | Maha Sarakham | - |
-| **Walailak University** | คณะนิติศาสตร์ | Nakhon Si Thammarat | - |
-| **Sripatum University** | คณะนิติศาสตร์ | Bangkok (private) | - |
-| **Bangkok University** | คณะนิติศาสตร์ | Bangkok (private) | - |
+| **Khon Kaen University** | คณะนิติศาสตร์ | Khon Kaen | — |
+| **Burapha University** | คณะนิติศาสตร์ | Chonburi | — |
+| **Naresuan University** | คณะนิติศาสตร์ | Phitsanulok | — |
+| **Ubon Ratchathani University** | คณะนิติศาสตร์ | Ubon Ratchathani | — |
+| **Mahasarakham University** | คณะนิติศาสตร์ | Maha Sarakham | — |
+| **Walailak University** | คณะนิติศาสตร์ | Nakhon Si Thammarat | — |
+| **Sripatum University** | คณะนิติศาสตร์ | Bangkok (private) | — |
+| **Bangkok University** | คณะนิติศาสตร์ | Bangkok (private) | — |
 
-### 5 | Special Considerations
+คำบรรยายจุดเด่นเป็นความเห็นของโน้ตเดิม ไม่ใช่การจัดอันดับที่มีแหล่งอ้างอิง
 
-| Consideration | Why It Matters |
-|---|---|
-| **Thammasat tradition** | "จิตวิญญาณธรรมศาสตร์" — law for the people; public interest law; progressive tradition |
-| **Ramkhamhaeng access** | No entrance exam (open admission); but high dropout rate — self-discipline essential |
-| **ABAC / International** | English-medium; good for corporate/international career; higher tuition |
-| **PSU Pattani** | Unique Islamic law dimension; southern conflict resolution context |
-| **Location matters** | Studying in Bangkok = access to courts, law firms, internships, and networking |
+**มหาวิทยาลัยเปิด** (รามคำแหง, มสธ.) เป็นทางเข้าสำหรับคนทำงานและคนเรียนปริญญาที่สอง ไม่มีด่านคัดเลือกตอนเข้า แต่ต้องพาตัวเองเรียนให้จบ
 
-### 6 | Tuition & Costs
+---
+
+### 3 | The Admission Routes
+
+| รอบ (TCAS70 ปีการศึกษา 2570) | สมัครเมื่อไร 🔎 | ใช้อะไร | เหมาะกับใคร |
+|---|---|---|---|
+| **1 Portfolio** | เปิดตั้งแต่ปลายปี 2569 แต่ละมหาวิทยาลัยกำหนดเอง | แฟ้มผลงาน GPAX บางแห่งสัมภาษณ์ | คนที่มีผลงานตรงสาขา |
+| **2 Quota** | ราวเดือนมีนาคม แล้วแต่มหาวิทยาลัย | เงื่อนไขพื้นที่หรือโควตา บางแห่งใช้คะแนนสอบ | เด็กในพื้นที่ หรือมีคุณสมบัติพิเศษ |
+| **3 Admission** | 7–11 พ.ค. 2570 ที่ mytcas.com | TGAT / TPAT / A-Level ตามที่คณะกำหนด | คนที่คะแนนสอบดี |
+| **4 Direct Admission** | ปลาย พ.ค.–มิ.ย. แล้วแต่มหาวิทยาลัย | เกณฑ์ของแต่ละคณะ | ที่นั่งที่เหลือ |
+
+**น้ำหนักคะแนนรอบ 3 (จากโน้ตเดิม):**
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
+
+| Exam | Subject | Typical Weight |
+|---|---|---|
+| **TGAT** | Thai General Aptitude Test | 30–40% |
+| **A-Level Thai** | ภาษาไทย | 20–25% |
+| **A-Level English** | ภาษาอังกฤษ | 15–20% |
+| **A-Level Social Studies** | สังคมศึกษา | 15–20% |
+| **A-Level subject** | Varies by university (sometimes Math or second language) | 5–10% |
+
+---
+
+### 4 | What It Costs
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Type | Tuition per Year (Approx.) |
 |---|---|
@@ -100,47 +125,75 @@ This is the practical guide: where to study law, how to get in, the licensing pr
 | **Private University** | ฿80,000–฿200,000 |
 | **Additional** | Books, Bar Association training fees: ~฿15,000–฿30,000/year |
 
+#### ทุน
+
+| Scholarship | Sponsor | Details |
+|---|---|---|
+| **ทุนเนติบัณฑิตยสภา** | Thai Bar Association | For barrister-at-law studies |
+| **ทุน ก.พ.** | Government | For legal officers; study abroad |
+| **ทุนมหาวิทยาลัย** | Individual universities | Merit-based |
+| **ทุน Fulbright** | US Government | LL.M. in USA |
+| **ทุน Chevening** | UK Government | LL.M. in UK |
+| **ทุน DAAD** | German Government | Study in Germany |
+| **ทุน กยศ.** | Government | Low-interest student loan |
+
 ---
 
-## Part B: Licensing & Professional Development
+### 5 | The Degree Years
 
-### 7 | Lawyer Licensing Process (ทนายความ)
-
-| Step | Details |
+| ช่วง | เรียนอะไร |
 |---|---|
-| **1. LL.B. degree** | น.บ. from accredited university |
-| **2. Apply to Lawyers Council** | Register as trainee |
-| **3. Training course** | สำนักฝึกอบรมวิชาว่าความ — 120+ hours (substantive law, procedure, ethics, practice skills) |
-| **4. Pass exam** | Written and/or oral examination by Lawyers Council |
-| **5. Registration** | Register as lawyer (ทนายความ) — receive license |
-| **6. License renewal** | Every 5 years; CPD (Continuing Professional Development) |
+| **ต้น** | หลักกฎหมายทั่วไป นิติกรรมสัญญา อาญาภาคทั่วไป |
+| **กลาง** | หนี้ ละเมิด ทรัพย์ ครอบครัว มรดก อาญาภาคความผิด รัฐธรรมนูญ ปกครอง |
+| **ปลาย** | วิธีพิจารณาความ พยานหลักฐาน วิชาเลือก ว่าความจำลอง |
 
-### 8 | Thai Bar Association (เนติบัณฑิตยสภา)
+ลำดับโดยทั่วไป แต่ละหลักสูตรจัดต่างกัน
+
+---
+
+### 6 | The Licence (สภาทนายความ)
+
+มาตรา 38 ให้สองทาง: ผ่านการฝึกอบรม หรือฝึกหัดในสำนักงานไม่น้อยกว่า 1 ปี อดีตผู้พิพากษาและอัยการได้รับยกเว้น รายละเอียดการสอบด้านล่างมาจากบทความของทนายผู้ประกอบวิชาชีพ (ธ.ค. 2566)
+
+| | ตั๋วรุ่น | ตั๋วปี |
+|---|---|---|
+| **เริ่มด้วย** | สอบภาคทฤษฎี | ฝึกงานในสำนักงาน 1 ปี |
+| **ฝึกงาน** | 6 เดือน | 1 ปีเต็ม |
+| **สอบ** | ภาคปฏิบัติ แล้วสอบปากเปล่า | ข้อเขียน (ปรนัยและแบบฟอร์มศาล) แล้วสอบปากเปล่า |
+| **เปิดรอบ** | ราวปีละ 2 รุ่น | เมื่อฝึกครบปี |
+| **ทนายผู้ควบคุม** | มีใบอนุญาต ≥ 7 ปี | มีใบอนุญาต ≥ 7 ปี |
+| **เหมาะกับ** | คนที่ยังไม่มีสำนักงานตอนเรียนจบ | คนที่มีสำนักงานรับแล้ว |
+
+#### อายุใบอนุญาต (มาตรา 39–42)
+
+- เลือกแบบ **2 ปี** หรือ **ตลอดชีพ** ตามค่าธรรมเนียม
+- แบบ 2 ปี ต่อภายใน 90 วันก่อนหมดอายุ
+- ต่อช้าได้ไม่เกิน 60 วัน เสียเพิ่ม 20%
+- ต้องมีสำนักงานที่จดทะเบียนเพียงแห่งเดียว
+
+---
+
+### 7 | After the Licence, and a Checklist
+
+#### เนติบัณฑิต
+
+ไม่จำเป็นต้องสอบได้เพื่อเป็นทนาย แต่สายผู้พิพากษาและอัยการใช้เป็นคุณสมบัติ ข้อมูลในตารางนี้มาจากโน้ตเดิม ยังไม่ได้ตรวจซ้ำ
 
 | Program | Duration | Purpose |
 |---|---|---|
 | **Barrister-at-Law (เนติบัณฑิตไทย)** | 1 year (part-time) | Advanced legal education — "เนติฯ" — prestigious; required for prosecutor/judge tracks |
-| **Curriculum** | Civil & Commercial, Criminal, Civil Procedure, Criminal Procedure, Constitutional & Administrative, Bankruptcy, Tax, International Law, Legal English |
-| **Exam** | Written + oral per subject; ~50% pass rate |
+| **Curriculum** | Civil & Commercial, Criminal, Civil Procedure, Criminal Procedure, Constitutional & Administrative, Bankruptcy, Tax, International Law, Legal English | — |
+| **Exam** | Written + oral per subject; ~50% pass rate | — |
 
-> **เนติบัณฑิต is NOT required to practice as a lawyer**, but it is highly valued and **REQUIRED to become a judge or prosecutor**.
-
-### 9 | Judges & Prosecutors — How to Enter
-
-| Path | Thai | Selection Process |
-|---|---|---|
-| **Judge** (ผู้พิพากษา) | Judicial Commission | 1. LL.B. + เนติบัณฑิต + 2 years legal experience; 2. Open competitive exam (written + oral); 3. 1 year training as ผู้ช่วยผู้พิพากษา; 4. Appointment |
-| **Prosecutor** (อัยการ) | OAG | 1. LL.B. + เนติบัณฑิต; 2. Open competitive exam; 3. 1 year training as อัยการผู้ช่วย; 4. Appointment |
-| **Administrative Court Judge** | Administrative Court | Similar to regular judge + public law specialization |
-| **Constitutional Court Judge** | Constitutional Court | Appointed (not exam-based) |
-
-> **Judge and prosecutor exams are among the most competitive in Thailand** — hundreds apply, dozens pass.
+- [ ] รู้ว่าอยากไปสายไหนในสี่สาย: ทนาย ผู้พิพากษา อัยการ นิติกร
+- [ ] เคยไปนั่งฟังการพิจารณาคดีจริงในศาล
+- [ ] มีสำนักงานที่จะรับฝึกงาน หรือรู้ว่าจะเข้าตั๋วรุ่นรอบไหน
+- [ ] ดูประกาศรับสมัครของสภาทนายความรอบล่าสุดแล้ว
 
 ---
 
 ## Related Notes
 
-- [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer - Overview]] — Start here for the big picture
-- [[01_Foundations_of_Law]] — The legal system and core concepts
-- [[02_Civil_and_Commercial_Law]] through [[06_Legal_Procedure_and_Litigation]] — Substantive law domains
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]] — Law lecturer career
+- [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer - Overview]]: start here
+- [[11_RULER_AND_STEWARD/lawyer/00_path|Lawyer career path]]: tracks, pay, judge and prosecutor
+- [[11_RULER_AND_STEWARD/lawyer/source|Lawyer sources]]

@@ -1,11 +1,39 @@
 # Psychologist Sources
 
-> **Purpose:** Central reference for all source links used in the Psychologist career guidance notes.
-> **How to use:** Verify links periodically. Update this file when sources change.
+> **Purpose:** Every law, licence rule, programme link and pay figure behind the psychologist notes, with how far each one was checked.
+> **How to use:** ✅ = opened and read. 🔎 = seen only in a search summary, so open it before relying on it. A link with no mark has not been checked.
+
+> ⚠️ **จุดอ่อนหลักของชุดนี้:** รู้แน่ว่าใครจัดสอบและสอบอย่างไร แต่ยังไม่ได้อ่านเกณฑ์วุฒิและจำนวนเดือนฝึก ค่าเรียน เงินเดือน และน้ำหนักคะแนนมาจากโน้ตเดิม (27 ก.ค. 2569) ที่ไม่ได้อ้างแหล่ง
 
 ---
 
-## University Program Links
+## Law & Licence (โรคศิลปะ สาขาจิตวิทยาคลินิก)
+
+| Source | Description | URL |
+|---|---|---|
+| **พ.ร.บ.การประกอบโรคศิลปะ (ฉบับที่ 4) พ.ศ. 2556** (ราชกิจจานุเบกษา เล่ม 130 ตอนที่ 13 ก) | นิยามจิตวิทยาคลินิก (ม.4), รายชื่อ 7 สาขา (ม.5), คณะกรรมการวิชาชีพ (ม.14/5) อ่านเฉพาะส่วนต้น | https://hss.moph.go.th/fileupload_doc_slider/2016-11-14-25-16-192407.pdf ✅ |
+| **ประกาศสอบความรู้ ปี 2564 รอบ 2** | ข้อเขียนส่วนละ 60% แล้วสัมภาษณ์ | https://mrd.hss.moph.go.th ✅ (ไฟล์ประกาศสอบ 64 รอบ 2) |
+| **มาตรฐานการประกอบโรคศิลปะสาขาจิตวิทยาคลินิก (2569)** | ขอบเขตงานและเกณฑ์ ควรอ่านเป็นอันดับแรก | https://mrd.hss.moph.go.th/mrd1_hss/wp-content/uploads/2026/03/มาตรฐานการประกอบโรคศิลปะสาขาจิตวิทยาคลินิก.pdf |
+| **หลักสูตรฝึกปฏิบัติ กรมสุขภาพจิต** | การฝึกก่อนสอบ | https://tftcp.com/attachments/article/662/0668.pdf 🔎 |
+| **ประกาศคณะกรรมการวิชาชีพสาขาจิตวิทยาคลินิก** | คุณสมบัติผู้ขอขึ้นทะเบียน | https://thaiclinicpsy.org/attachments/article/561/tcpa_561.pdf 🔎 |
+| **ร่าง พ.ร.บ.การประกอบโรคศิลปะ (พ.ค. 2569)** | เสนอแก้มาตรา 33 | https://www.hfocus.org/sites/default/files/files_upload/2026-05-15-15_32_05_rang-ph.r.b.karprakxborkhsilpa_0.pdf 🔎 |
+
+> ⚠️ โน้ตเดิมอ้าง "พ.ร.บ.วิชาชีพนักจิตวิทยา พ.ศ. 2560", "สภานักจิตวิทยา" และใบอนุญาต 5 ประเภท **ค้นแล้วไม่พบหลักฐานว่ามีอยู่** จึงตัดออก เช่นเดียวกับเงื่อนไขปริญญาโทและ 1,000 ชั่วโมง
+
+---
+
+## Admission (TCAS)
+
+| Source | Description | URL |
+|---|---|---|
+| **TCAS (ทปอ.)** | ระบบสมัครกลาง และเกณฑ์ของแต่ละหลักสูตร | https://www.mytcas.com ✅ เปิดได้ (ก.ค. 2569) |
+| **สทศ. (NIETS)** | TGAT / TPAT / A-Level | https://www.niets.or.th ✅ เปิดได้ (ก.ค. 2569) |
+| **OnDemand: ปฏิทิน TCAS70** | ตารางสอบและรอบสมัคร | https://www.ondemand.in.th/tcas-calendar/ 🔎 |
+| **Dream Nest Hub: TCAS70** | 4 รอบ, รอบ Admission 7–11 พ.ค. 2570 | https://dreamnesthub.com/tcas/70 🔎 |
+
+---
+
+## Schools
 
 | University | Faculty / Program | URL |
 |---|---|---|
@@ -23,39 +51,11 @@
 | มหาวิทยาลัยรามคำแหง (Ramkhamhaeng) | คณะศึกษาศาสตร์ สาขาจิตวิทยา | https://www.ru.ac.th |
 | มหาวิทยาลัยสุโขทัยธรรมาธิราช (STOU) | คณะศึกษาศาสตร์ สาขาจิตวิทยา | https://www.stou.ac.th |
 
----
-
-## TCAS & Admission
-
-| Resource | Description | URL |
-|---|---|---|
-| MyTCAS | ระบบ TCAS หลัก – ค้นหาสาขา/สมัคร | https://www.mytcas.com |
-| NIETS | สถาบันทดสอบทางการศึกษาแห่งชาติ – GAT/PAT/ONET | https://www.niets.or.th |
-| ทปอ. (CUPT) | ที่ประชุมอธิการบดี – กำหนดการ TCAS | https://www.cupt.org |
-
-**TCAS Rounds for Psychology (typical):**
-- **รอบ 1 Portfolio:** แฟ้มสะสมผลงาน, เกรด, กิจกรรม
-- **รอบ 2 Quota:** โควตาตามพื้นที่/โรงเรียน
-- **รอบ 3 Admission:** GAT, PAT1, PAT2, O-NET (น้ำหนักขึ้นกับมหาวิทยาลัย)
-- **รอบ 4 Direct Admission:** รับตรง (บางมหาวิทยาลัย)
-- **รอบ 5 Admission (รับตรงอิสระ):** รับตรงรอบสุดท้าย
+ยังไม่ได้ตรวจทีละลิงก์ หลายรายการชี้ไปหน้าแรกของมหาวิทยาลัย ไม่ใช่หน้าหลักสูตร
 
 ---
 
-## Professional Licensing
-
-| Resource | Description | URL |
-|---|---|---|
-| สภาวิชาชีพจิตวิทยา (Psychology Council) | ใบอนุญาตประกอบวิชาชีพจิตวิทยา | https://www.psychology.or.th |
-| พระราชบัญญัติวิชาชีพจิตวิทยา พ.ศ. 2560 | กฎหมายว่าด้วยวิชาชีพจิตวิทยา | ค้นหาที่ https://www.ratchakitcha.soc.go.th |
-| กรมสุขภาพจิต (DMH) | กระทรวงสาธารณสุข – หน่วยงานที่เกี่ยวข้อง | https://www.dmh.go.th |
-
-> **Note:** จิตวิทยา ≠ จิตเวช (Psychiatry) จิตเวชอยู่ใต้แพทยสภา ไม่ใช่สภาวิชาชีพจิตวิทยา
-> **Licensing Law:** พระราชบัญญัติวิชาชีพจิตวิทยา พ.ศ. 2560 (Psychology Profession Act B.E. 2560 / 2017)
-
----
-
-## Career & Salary Data
+## Career & Pay
 
 | Resource | Description | URL |
 |---|---|---|
@@ -64,6 +64,7 @@
 | LinkedIn | แนวโน้มอาชีพ/เงินเดือน | https://www.linkedin.com |
 | JobsDB Thailand | หางานจิตวิทยา/HR | https://th.jobsdb.com |
 | สำนักงานสถิติแห่งชาติ (NSO) | ข้อมูลแรงงาน/เงินเดือนเฉลี่ย | https://www.nso.go.th |
+| New Mandala | 1,037 คน, 1.57 ต่อแสนคน (ไม่ทราบปี) 🔎 | https://www.newmandala.org/mental-health-as-public-health-in-thailand/ |
 
 ---
 
@@ -90,11 +91,27 @@
 
 ---
 
+## History & Lineage
+
+| Source | Description | URL |
+|---|---|---|
+| **Healer family tree** | ห้องทดลองของ Wundt, Leipzig 1879 | โน้ต 07_healer ใน vault นี้ |
+
+---
+
 ## Last Verified
 
-| Field | Detail |
-|---|---|
-| **Date** | 2026-07-27 |
-| **Verified by** | Automated (Hermes Agent) |
-| **Status** | Draft – URLs should be manually verified for accuracy |
-| **Next review due** | 2027-01-27 |
+| Item | Date | Verified By |
+|---|---|---|
+| นิยามและคณะกรรมการวิชาชีพ | 2026-12-20 | อ่าน พ.ร.บ. ฉบับที่ 4 จากราชกิจจานุเบกษา |
+| รูปแบบข้อสอบ | 2026-12-20 | อ่านประกาศปี 2564 อาจเปลี่ยนแล้ว |
+| คุณสมบัติและการฝึก | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| รอบ TCAS70 | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| ค่าเรียน เงินเดือน ทุน ต่างประเทศ | — | ยังไม่ได้ตรวจ |
+
+### How to verify
+
+1. เปิด https://mrd.hss.moph.go.th หาเอกสารสาขาจิตวิทยาคลินิก: คุณสมบัติ ประกาศสอบ การต่ออายุ
+2. ถามคณะว่าหลักสูตรมีสิทธิสอบหรือไม่
+3. ดูเกณฑ์คะแนนใน https://www.mytcas.com
+4. ตรวจสถานะร่าง พ.ร.บ.การประกอบโรคศิลปะฉบับใหม่

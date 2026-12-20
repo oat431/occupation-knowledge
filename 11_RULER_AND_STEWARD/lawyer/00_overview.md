@@ -1,96 +1,49 @@
 ---
+title: "Lawyer: Overview"
 tags:
   - overview
+  - lawyer
   - law
   - legal-profession
   - career
+  - licence
   - thai-education
-source: "Lawyer Act B.E. 2528 (1985); Lawyers Council of Thailand; Thai Bar Association"
-created: 2026-07-27
-profession: "นักกฎหมาย (Legal Professional)"
-degree: "น.บ. (นิติศาสตรบัณฑิต) — Bachelor of Laws (LL.B.)"
-duration: "3-4 ปี (3-4 years)"
+source: "พ.ร.บ.ทนายความ พ.ศ. 2528 หมวด 4; Legardy (2566); iLaw; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
+profession: "ทนายความ (Lawyer) และนักกฎหมายสายอื่น: ผู้พิพากษา อัยการ นิติกร"
+degree: "นิติศาสตรบัณฑิต (น.บ. / LL.B.)"
+duration: "4 ปี + ฝึกงานและสอบใบอนุญาตทนายความ ราว 1 ปี"
 ---
 
-# Law — วิชาชีพนักกฎหมาย
+# Lawyer — ทนายความ
 
-> *"The law is reason, free from passion."* — Aristotle
+> *ลูกความเล่าว่าเกิดอะไรขึ้น งานของทนายคือหาว่าเรื่องนั้นพิสูจน์ได้แค่ไหน*
 
-> *"ทนายความ คือ ผู้ที่ได้รับใบอนุญาตให้ว่าความต่างหากจากคู่ความหรือผู้ที่เกี่ยวข้องในคดี ต้องได้รับใบอนุญาตจากสภาทนายความ และปฏิบัติตามพระราชบัญญัติทนายความ พ.ศ. 2528"* — พระราชบัญญัติทนายความ
+> **Part of:** [[11_RULER_AND_STEWARD/11_ruler-and-steward|Ruler and Steward]] — the **judging side** of rule. The judge sat in for the king; the lawyer learned to speak in front of the judge.
 
 ## What Is This?
 
-This is a **career guidance knowledge base** for Thai students considering law as a profession. It covers what the legal profession is, what you'll learn, how to get licensed, where you can study, and what career paths exist — from courtroom litigator to corporate counsel to judge.
+A career guidance knowledge base for anyone who wants to understand how a person becomes a lawyer in Thailand, and what happens after.
 
-The legal profession in Thailand is regulated by the **Lawyer Act B.E. 2528 (1985)** — พระราชบัญญัติทนายความ, administered by the **Lawyers Council of Thailand (สภาทนายความในพระบรมราชูปถัมภ์)**.
+- Want the whole route, and the tracks that leave it for the bench or a company? → [[11_RULER_AND_STEWARD/lawyer/00_path|Lawyer career path]]: ladder, pay, settings
+- Want to get in? → [[11_RULER_AND_STEWARD/lawyer/00_guide|Lawyer career guide]]: faculties, admission, fees, the two routes to the licence
+- Where do the numbers come from? → [[11_RULER_AND_STEWARD/lawyer/source|Lawyer sources]]
 
-> ⚠️ **"Lawyer" ≠ "Judge" ≠ "Prosecutor"** — These are different career tracks with different licensing and selection processes.
+> 💡 **จบนิติศาสตร์ยังไม่ใช่ทนาย:** ทนายความต้องมีใบอนุญาตจากสภาทนายความ ส่วนผู้พิพากษาและอัยการเป็นข้าราชการที่เข้าทางสอบคัดเลือก คนละเส้นทางกัน และงานนิติกรในบริษัทไม่ต้องมีใบ ตราบใดที่ไม่ว่าความหรือเขียนคำฟ้องให้คนอื่น
 
-## Education & Licensing Pathways
+## What the Job Is
 
-```mermaid
-flowchart TD
-    A[ม.6 Graduate<br/>Any track] --> B[Apply via TCAS<br/>คณะนิติศาสตร์]
-    B --> C["LL.B. &#40;น.บ.&#41;<br/>3-4 Years"]
-    C --> D{Choose Path}
-    D -->|Lawyer| E["Apply to Lawyers Council<br/>+ Pass training course<br/>สำนักฝึกอบรมวิชาว่าความ"]
-    E --> F["Registered Lawyer<br/>ทนายความ<br/>Get license"]
-    F --> G["Practice Law<br/>Litigation / Corporate / Government"]
-    D -->|Prosecutor| H["Pass อัยการผู้ช่วย exam<br/>Open exam by OAG"]
-    H --> I["Assistant Prosecutor<br/>อัยการผู้ช่วย<br/>1 year probation"]
-    I --> J["Public Prosecutor<br/>อัยการ"]
-    D -->|Judge| K["Pass ผู้ช่วยผู้พิพากษา exam<br/>Open exam by OJC"]
-    K --> L["Judge Advocate<br/>ผู้ช่วยผู้พิพากษา<br/>1 year training"]
-    L --> M["Judge<br/>ผู้พิพากษา"]
-    D -->|In-House| N["Legal Officer / นิติกร<br/>No license required<br/>&#40;for corporate work&#41;"]
-    F --> O["เนติบัณฑิต &#40;Barrister-at-Law&#41;<br/>Thai Bar Association<br/>1 year program"]
-    G --> O
-    O --> P["Advanced Practice<br/>Specialization, partnership"]
-```
+มาตรา 33 ของ พ.ร.บ.ทนายความ พ.ศ. 2528 สงวนงานไว้สองอย่าง: **ว่าความในศาล** และ **แต่งเอกสารในคดี** เช่น คำฟ้อง คำให้การ คำอุทธรณ์ ให้ผู้อื่น นอกนั้นเป็นงานที่คนไม่มีใบทำได้
 
-## The 6 Knowledge Domains
-
-### 🏛️ Foundations
-- [[01_Foundations_of_Law|01 Foundations of Law]] — Legal philosophy, Thai legal history, sources of law, court system, legal research and writing
-
-### 👥 Private Law
-- [[02_Civil_and_Commercial_Law|02 Civil & Commercial Law]] — Civil Code (persons, property, obligations, contracts, torts, family, succession), Commercial Code, consumer protection
-
-### ⚖️ Public Law & Crime
-- [[03_Criminal_Law|03 Criminal Law]] — Penal Code, criminal responsibility, defenses, specific offenses (property, person, state), juvenile justice
-- [[04_Constitutional_and_Administrative_Law|04 Constitutional & Administrative Law]] — Constitution, fundamental rights, administrative procedure, judicial review
-
-### 🌏 Modern Practice
-- [[05_International_and_Business_Law|05 International & Business Law]] — International law, trade, IP, tax, labor, corporate law, M&A, ASEAN legal framework
-
-### 📋 Procedure
-- [[06_Legal_Procedure_and_Litigation|06 Legal Procedure & Litigation]] — Civil procedure, criminal procedure, evidence, trial advocacy, ADR
-
-### 🎓 Career Pathways
-- [[11_RULER_AND_STEWARD/lawyer/00_guide|University Guide & Career Paths]] — Top law faculties, licensing, career tracks (lawyer, judge, prosecutor, in-house), salaries
-
-## The Legal Profession in Thailand
-
-### Professional Bodies
-
-| Organization | Thai Name | Role |
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
 |---|---|---|
-| **Lawyers Council of Thailand** | สภาทนายความในพระบรมราชูปถัมภ์ | License lawyers, ethics, training, discipline |
-| **Thai Bar Association** | เนติบัณฑิตยสภา | Advanced legal education (Barrister-at-Law), legal research |
-| **Office of the Judiciary** | สำนักงานศาลยุติธรรม | Administration of courts of justice |
-| **Office of the Attorney General** | สำนักงานอัยการสูงสุด | Public prosecution |
-| **Office of the Ombudsman** | สำนักงานผู้ตรวจการแผ่นดิน | Administrative justice |
+| **สอบข้อเท็จจริง** | ฟังลูกความ ขอเอกสาร หาพยาน | แพ้เพราะเรื่องที่ลูกความไม่ได้บอก |
+| **หาข้อกฎหมาย** | ตัวบท คำพิพากษาฎีกา | ฟ้องผิดฐาน |
+| **ดูอายุความและกำหนดเวลา** | นับวันฟ้อง ยื่นคำให้การ อุทธรณ์ | คดีจบก่อนเริ่ม |
+| **ร่าง** | คำฟ้อง สัญญา หนังสือทวงถาม | ช่องโหว่ที่อีกฝ่ายใช้ได้ |
+| **ว่าความหรือเจรจา** | ถามพยาน แถลง ไกล่เกลี่ย | ลูกความเสียสิทธิ |
 
-### Legal Framework for the Profession
-
-| Law | Year | Purpose |
-|---|---|---|
-| **พ.ร.บ. ทนายความ พ.ศ. 2528** | 1985 | Regulates lawyers — licensing, ethics, discipline |
-| **พ.ร.บ. ระเบียบข้าราชการฝ่ายตุลาการ** | — | Regulates judges |
-| **พ.ร.บ. ระเบียบข้าราชการฝ่ายอัยการ** | — | Regulates prosecutors |
-| **ข้อบังคับสภาทนายความ** | — | Lawyers Council regulations |
-
-### Who Can Practice Law in Thailand?
+## Who Is Who
 
 | Role | Thai | License From | Core Work |
 |---|---|---|---|
@@ -98,34 +51,97 @@ flowchart TD
 | **Public Prosecutor** | อัยการ | OAG (civil service) | Prosecute criminal cases on behalf of state |
 | **Judge** | ผู้พิพากษา | Judicial Commission | Adjudicate cases; deliver judgments |
 | **Legal Officer / In-House Counsel** | นิติกร | No license required | Corporate legal work (not court representation) |
-| **Notary** | ทนายความผู้รับรองเอกสาร | Lawyers Council (additional) | Certify documents |
+| **Notary** | ทนายความผู้รับรองเอกสาร | สภาทนายความ (ต้องอบรมเพิ่ม 🔎) | Certify documents |
 
----
+คำที่สับสนบ่อย: **เนติบัณฑิต** คือผู้สอบผ่านหลักสูตรของสำนักอบรมเนติบัณฑิตยสภา ไม่ใช่ใบอนุญาตว่าความ ส่วนทนายความต้อง **เป็นสมาชิก** เนติบัณฑิตยสภาด้วย (มาตรา 35)
+
+## How the Branch Split Off
+
+1. **The judge came first.** A judge is the king's substitute: someone who decides in the ruler's name. Written law such as Hammurabi's (18th century BCE) told the substitute what to decide.
+2. **Law became a subject to learn.** In England it became a learned profession with its own inns, reports and fees, and the bench was filled from the bar.
+3. **The bench became independent.** The Act of Settlement (1701) protected judges' tenure. Courts that do not answer to the ruler are what give a lawyer's argument its force.
+4. **Thailand regulates the advocate separately.** The 1985 Act (พ.ศ. 2528) put the licence with สภาทนายความ, while judges and prosecutors stayed state officials.
+
+ประวัติของทนายในไทยก่อน พ.ศ. 2528 ยังไม่ได้ค้น See [[11_professions-and-guilds]].
+
+## Who Sets the Rules?
+
+| Organisation | Role | Compulsory? |
+|---|---|---|
+| **สภาทนายความ** | ฝึกอบรม สอบ ออกและต่อใบอนุญาต คุมมรรยาท | ✅ ถ้าว่าความ |
+| **เนติบัณฑิตยสภา** | สมาชิกภาพที่ทนายต้องมี และหลักสูตรเนติบัณฑิต | ✅ สมาชิกภาพ |
+| **คณะกรรมการตุลาการศาลยุติธรรม (ก.ต.)** | คัดเลือกและดูแลผู้พิพากษา | ✅ สายผู้พิพากษา |
+| **สำนักงานอัยการสูงสุด** | คัดเลือกและดูแลอัยการ | ✅ สายอัยการ |
+
+- **ว่าความโดยไม่มีใบอนุญาต:** ต้องห้ามตามมาตรา 33 อัตราโทษยังไม่ได้ตรวจกับตัวบท
+
+## How Many Are There?
+
+> ยังไม่ได้หาข้อมูล แหล่งที่ควรเริ่ม: รายงานประจำปีของสภาทนายความ
+
+## Education Pathway
+
+```mermaid
+flowchart TD
+    M6["ม.6 ทุกแผนการเรียน"] --> T["TCAS หรือมหาวิทยาลัยเปิด"]
+    T --> B["นิติศาสตรบัณฑิต"]
+    B --> D{"เลือกสาย"}
+    D -->|"ทนาย: ตั๋วรุ่น"| R1["สอบทฤษฎี"]
+    R1 --> R2["ฝึกงาน 6 เดือน"]
+    R2 --> R3["สอบปฏิบัติ + ปากเปล่า"]
+    D -->|"ทนาย: ตั๋วปี"| O1["ฝึกงานในสำนักงาน 1 ปี"]
+    O1 --> O2["สอบ + ปากเปล่า"]
+    R3 --> L["ใบอนุญาตทนายความ<br/>2 ปี หรือตลอดชีพ"]
+    O2 --> L
+    D -->|"ผู้พิพากษา / อัยการ"| N["เนติบัณฑิต +<br/>ประสบการณ์วิชาชีพ"]
+    N --> X["สอบผู้ช่วยผู้พิพากษา /<br/>อัยการผู้ช่วย"]
+    D -->|"นิติกร"| C["บริษัท หน่วยงานรัฐ"]
+    L --> N
+```
 
 ## Key Terminology
 
 | Thai | English | Notes |
 |---|---|---|
-| นิติศาสตรบัณฑิต (น.บ.) | Bachelor of Laws (LL.B.) | 3-4 year degree |
+| นิติศาสตรบัณฑิต (น.บ.) | Bachelor of Laws (LL.B.) | ปริญญาตรีทางกฎหมาย |
 | ทนายความ | Lawyer / Attorney | Licensed by Lawyers Council |
 | อัยการ | Public Prosecutor | State attorney — civil service |
 | ผู้พิพากษา | Judge | Judicial officer — civil service |
 | สภาทนายความ | Lawyers Council | Regulatory body |
 | เนติบัณฑิต | Barrister-at-Law | Advanced qualification from Thai Bar |
-| ใบอนุญาตว่าความ | Law License | Issued by Lawyers Council |
+| ใบอนุญาตว่าความ | Law License | อายุ 2 ปี หรือตลอดชีพ |
 | นิติกร | Legal Officer | In-house counsel |
 | คดีแพ่ง / คดีอาญา | Civil Case / Criminal Case | Two major case types |
 | สำนักงานอัยการสูงสุด (OAG) | Office of the Attorney General | Prosecution service |
-
----
+| ตั๋วรุ่น / ตั๋วปี | Batch route / office-year route | สองทางสู่ใบอนุญาตทนายความ |
+| อายุความ | Limitation period | พ้นแล้วอีกฝ่ายยกขึ้นต่อสู้ได้ |
 
 ## Reading Paths
 
-- **High school student exploring:** Start here → [[11_RULER_AND_STEWARD/lawyer/00_guide|University Guide]] → choose your track
-- **Law student:** All domain notes → decide: litigator, corporate, or government
-- **Career changer to law:** [[01_Foundations_of_Law|Foundations]] → [[11_RULER_AND_STEWARD/lawyer/00_guide|Pathways]]
-- **Parent/guidance counselor:** [[11_RULER_AND_STEWARD/lawyer/00_guide|University Guide]] → Return here
+### 🎓 For students and parents
+1. [[11_RULER_AND_STEWARD/lawyer/00_guide|Career guide]] §2 and §6: faculties, and what comes after the degree
+2. [[11_RULER_AND_STEWARD/lawyer/00_path|Career path]] §8 and §10: four careers behind one degree
+
+### 🔄 For career-changers
+1. [[11_RULER_AND_STEWARD/lawyer/00_guide|Career guide]] §2: open universities and second degrees
+2. [[11_RULER_AND_STEWARD/lawyer/00_guide|Career guide]] §6: which route fits someone with a job
+
+### ⚖️ For law graduates
+1. [[11_RULER_AND_STEWARD/lawyer/00_guide|Career guide]] §6: batch or office year
+2. [[11_RULER_AND_STEWARD/lawyer/00_path|Career path]] §8: the judge and prosecutor exams
+
+## Study Notes (planned)
+
+> Status: planned — not yet written.
+
+- `01` Foundations of law: sources of law, the Thai court system, legal research and writing
+- `02` Civil and commercial law
+- `03` Criminal law
+- `04` Constitutional and administrative law
+- `05` International and business law
+- `06` Legal procedure, evidence and litigation
 
 ---
 
-> **Related Careers:** [[Judge / Prosecutor|Judicial Careers]], [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]] (law lecturer), [[Diplomat|Diplomatic Service]]
+> **Related Careers:** [[06_WARRIOR_AND_GUARD/police_officer/00_overview|Police officer]] · [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_overview|Accountant]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Judge · Prosecutor · Diplomat · Compliance officer
+> **Family tree:** [[11_RULER_AND_STEWARD/11_ruler-and-steward|Ruler and Steward]]

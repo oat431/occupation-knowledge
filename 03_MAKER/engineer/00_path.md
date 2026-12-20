@@ -1,24 +1,53 @@
 ---
 title: "Engineer: Career Path"
 tags:
+  - engineer
   - engineering
-  - university-guide
   - career-paths
-  - TCAS
   - salary
-  - engineer-license
-source: "Council of Engineers (สภาวิศวกร); TCAS; University websites; EEC"
-created: 2026-07-27
+  - eec
+  - working-abroad
+source: "สไลด์คณะอนุกรรมการสภาวิศวกร 2565; International Engineering Alliance; โน้ตชุดเดิม ก.ค. 2569 (รายได้ยังไม่ได้ตรวจซ้ำ)"
+created: 2026-12-20
 domain: "Career Path"
 prerequisites: ["[[03_MAKER/engineer/00_overview|Engineer - Overview]]"]
 ---
+
 # Engineer: Career Path
 
-> How to get in (university, admission, licensing): [[03_MAKER/engineer/00_guide|Engineer career guide]]
+> How to get in (faculties, admission, licence): [[03_MAKER/engineer/00_guide|Engineer career guide]]
 
-## Part C: Career Paths & Salaries
+## Part B: From Graduate to Specialist, Manager or Founder
 
-### 10 | Work Settings & Salaries by Field
+### 8 | The Whole Path
+
+> 🎯 **สรุปในหนึ่งบรรทัด:** เรียน 4 ปี → ภาคีวิศวกร → ทำงานและเก็บผลงาน ≥ 3 ปี → สามัญวิศวกร → เลือกสายเทคนิค สายบริหาร หรือเปิดบริษัท
+
+```mermaid
+flowchart TD
+    A["Graduate Engineer<br/>วิศวกรจบใหม่<br/>0-2 years"] --> B["Engineer / Senior Engineer<br/>วิศวกร / วิศวกรอาวุโส<br/>3-7 years"]
+    B --> C["Project Manager / Team Lead<br/>ผู้จัดการโครงการ<br/>7-12 years"]
+    C --> D["Engineering Manager / Director<br/>ผู้จัดการฝ่ายวิศวกรรม<br/>12+ years"]
+    D --> E["VP Engineering / CTO<br/>ผู้บริหารระดับสูง"]
+    B --> F["Technical Specialist Track<br/>สามัญวิศวกร → วุฒิวิศวกร"]
+    F --> G["Principal Engineer / Expert<br/>ผู้เชี่ยวชาญ"]
+    C --> H["Entrepreneur Track<br/>Start own engineering firm<br/>or consultancy"]
+    B --> I["Graduate Studies → R and D<br/>or Academia"]
+```
+
+| อายุโดยประมาณ | ขั้น | สิ่งที่เปลี่ยน |
+|---|---|---|
+| **22** | จบ ขอภาคี | เริ่มทำงานภายใต้คนที่เซ็น |
+| **25–26** | ขอสามัญได้เร็วสุด | เริ่มเซ็นเอง และเริ่มรับผิดเอง |
+| **30 ขึ้นไป** | หัวหน้าโครงการ หรือผู้เชี่ยวชาญ | ต้องเลือกว่าจะดูแลคนหรือดูแลระบบ |
+
+คิดจากเรียนจบตรงเวลาและได้งานควบคุมทันที
+
+---
+
+### 9 | Pay (รายได้)
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Discipline | Entry (Monthly) | Mid-Career (5-10 yr) | Senior (15+ yr) |
 |---|---|---|---|
@@ -33,7 +62,11 @@ prerequisites: ["[[03_MAKER/engineer/00_overview|Engineer - Overview]]"]
 
 > **Oil & gas premium:** +30–50% above base. **Software/tech premium:** +20–40% above base during boom cycles.
 
-### 11 | Top Paying Industries for Engineers (Thailand)
+---
+
+### 10 | Work Settings & Specializations
+
+#### อุตสาหกรรมที่จ่ายดี
 
 | Industry | Why High Pay |
 |---|---|
@@ -44,23 +77,9 @@ prerequisites: ["[[03_MAKER/engineer/00_overview|Engineer - Overview]]"]
 | **Multinational Manufacturing** | Foreign-owned; expat salary structures |
 | **Consulting (MBB)** | Management/strategy consulting for engineers |
 
-### 12 | Career Progression
+#### EEC (เขตพัฒนาพิเศษภาคตะวันออก)
 
-```mermaid
-flowchart TD
-    A["Graduate Engineer<br/>วิศวกรจบใหม่<br/>0-2 years"] --> B["Engineer / Senior Engineer<br/>วิศวกร / วิศวกรอาวุโส<br/>3-7 years"]
-    B --> C["Project Manager / Team Lead<br/>ผู้จัดการโครงการ<br/>7-12 years"]
-    C --> D["Engineering Manager / Director<br/>ผู้จัดการฝ่ายวิศวกรรม<br/>12+ years"]
-    D --> E["VP Engineering / CTO<br/>ผู้บริหารระดับสูง"]
-    B --> F["Technical Specialist Track<br/>สามัญวิศวกร → วุฒิวิศวกร"]
-    F --> G["Principal Engineer / Expert<br/>ผู้เชี่ยวชาญ"]
-    C --> H["Entrepreneur Track<br/>Start own engineering firm<br/>or consultancy"]
-    B --> I["Graduate Studies → R and D<br/>or Academia"]
-```
-
-### 13 | EEC (Eastern Economic Corridor) — The Hot Zone
-
-> **EEC = Thailand's biggest infrastructure and industrial development zone.** Chonburi, Rayong, Chachoengsao.
+ชลบุรี ระยอง ฉะเชิงเทรา สถานะของแต่ละโครงการยังไม่ได้ตรวจซ้ำ
 
 | Project | Engineering Demand |
 |---|---|
@@ -71,35 +90,26 @@ flowchart TD
 | **Smart Cities** (EECd, EECi, EECa) | Computer, Electrical, Environmental |
 | **EV Manufacturing** | Mechanical, Electrical, Industrial, Chemical |
 
-> **If you're an engineer in Thailand, the EEC is where the action is.**
+---
 
-### 14 | International Career Pathways
+### 11 | Working Abroad
+
+> ⚠️ **Washington Accord:** สภาวิศวกรไทยเป็นสมาชิก **ชั่วคราว (provisional)** ตั้งแต่ปี 2019 ไม่ใช่สมาชิกเต็ม 🔎 อย่านับว่าปริญญาไทยได้รับการยอมรับอัตโนมัติ ให้ถามหน่วยงานของประเทศปลายทาง
+
+> ⚠️ **ตัวเลขในหัวข้อนี้ยังไม่ได้ตรวจซ้ำ** ยกมาจากโน้ตชุดเดิม (27 ก.ค. 2569) ซึ่งไม่ได้อ้างแหล่งที่มา ใช้เป็นจุดเริ่มค้นต่อเท่านั้น
 
 | Destination | Requirements | Salary Range |
 |---|---|---|
 | **Singapore** | Recognized degree + experience | SGD 3,500–8,000/mo (฿95K–฿220K) |
 | **Japan** | Japanese language (N3+) + engineering skills | ¥4M–8M/yr (฿0.9M–฿1.8M) |
 | **Middle East** | Experience (5+ years) + license | Tax-free; ฿100K–฿300K+/mo |
-| **USA / Canada** | ABET-accredited or Washington Accord degree + PE/FE exam | $70K–$150K/yr (฿2.5M–฿5.2M) |
+| **USA / Canada** | Degree evaluation + FE/PE exam | $70K–$150K/yr (฿2.5M–฿5.2M) |
 | **Europe** | Recognized degree + local language often needed | €45K–€90K/yr (฿1.7M–฿3.4M) |
-| **Australia** | Washington Accord degree + Engineers Australia assessment | AUD 80K–$150K/yr (฿1.8M–฿3.5M) |
+| **Australia** | Engineers Australia assessment | AUD 80K–$150K/yr (฿1.8M–฿3.5M) |
 
-> **Thailand is a Washington Accord signatory** — B.Eng. degrees from accredited programs are recognized in 20+ countries.
+---
 
-### 15 | Scholarships
-
-| Scholarship | Sponsor | Details |
-|---|---|---|
-| **ทุน ก.พ. วิศวกรรม** | Government | Study abroad + return service |
-| **ทุน EGAT / PTT / SCG** | State enterprises/corporate | Full scholarship + guaranteed job |
-| **ทุน ODOS (One District One Scholarship)** | Government | Engineering + return to home province |
-| **ทุนมหาวิทยาลัย** | Individual universities | Merit-based; TA/RA at graduate level |
-| **ทุน Fulbright** | US Government | Master's/Ph.D. in USA |
-| **ทุน DAAD** | German Government | Study in Germany (strong engineering) |
-| **ทุน MEXT** | Japanese Government | Study in Japan |
-| **ทุน กยศ.** | Government | Low-interest student loan |
-
-### 16 | Summary: Is Engineering Right for You?
+### 12 | Life in the Job — honest notes
 
 | ✅ You'll thrive if you... | ⚠️ Consider carefully if you... |
 |---|---|
@@ -113,14 +123,21 @@ flowchart TD
 | Want a respected, well-paying, stable career | Are only in it for the money — the study is hard |
 | Embrace lifelong learning (tech changes fast) | Think graduation = done learning |
 
-> **Final thought:** Engineering is difficult. The math is real. The physics is real. But the satisfaction of designing something that works, that stands, that powers, that moves — and knowing your signature means it's safe — that's real too. If you have the aptitude and the work ethic, few careers are more rewarding.
+---
+
+### 13 | Questions to Ask an Engineer
+
+1. งานจริงใช้วิชาที่เรียนกี่เปอร์เซ็นต์
+2. ถือใบระดับไหน และใบนั้นเปลี่ยนงานหรือเงินเดือนไหม
+3. เคยปฏิเสธเซ็นแบบไหม เพราะอะไร
+4. อยู่หน้างานกี่วันต่อสัปดาห์
+5. ถ้าเลือกสาขาใหม่ได้ จะเลือกอะไร
 
 ---
 
-
 ## Related Notes
 
-- [[03_MAKER/engineer/00_overview|Engineer - Overview]] — Start here for the big picture
-- [[01_Engineering_Foundations]] — What you'll study in Year 1–2
-- [[02_Civil_Engineering]] through [[06_Emerging_Engineering_Fields]] — Choose your discipline
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]] — Engineering teaching careers
+- [[03_MAKER/engineer/00_overview|Engineer - Overview]]: start here
+- [[03_MAKER/engineer/00_guide|Engineer career guide]]: faculties, admission, licence
+- [[03_MAKER/engineer/source|Engineer sources]]
+- [[10_thai-labour-market]]: the wider labour market

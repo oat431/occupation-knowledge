@@ -1,118 +1,112 @@
 ---
+title: "Engineer: Overview"
 tags:
   - overview
+  - engineer
   - engineering
   - career
+  - licence
   - thai-education
-source: "Engineer Act B.E. 2542 (1999); Council of Engineers Thailand (สภาวิศวกร)"
-created: 2026-07-27
-profession: "วิศวกร (Engineer)"
-degree: "วศ.บ. (วิศวกรรมศาสตรบัณฑิต) — Bachelor of Engineering (B.Eng.)"
-duration: "4 ปี (4 years)"
+source: "พ.ร.บ.วิศวกร พ.ศ. 2542; สไลด์คณะอนุกรรมการสภาวิศวกร 2565; กฎกระทรวงวิศวกรรมควบคุม พ.ศ. 2565; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
+profession: "วิศวกร / ผู้ประกอบวิชาชีพวิศวกรรมควบคุม (Engineer)"
+degree: "วิศวกรรมศาสตรบัณฑิต (วศ.บ. / B.Eng.) ที่สภาวิศวกรรับรอง"
+duration: "4 ปี + ใบภาคีวิศวกร แล้วทำงานควบคุมอย่างน้อย 3 ปีจึงขอสามัญวิศวกร"
 ---
 
-# Engineering — วิชาชีพวิศวกร
+# Engineer — วิศวกร
 
-> *"Scientists study the world as it is; engineers create the world that has never been."* — Theodore von Kármán
+> *ช่างทำให้มันเดิน วิศวกรเซ็นว่ามันจะไม่พัง*
 
-> *"วิศวกร คือ ผู้ประกอบวิชาชีพที่ใช้ความรู้ทางวิทยาศาสตร์และคณิตศาสตร์ในการออกแบบ สร้าง ควบคุม และบำรุงรักษาระบบ โครงสร้าง และเครื่องจักร เพื่อประโยชน์ต่อสังคมอย่างปลอดภัยและยั่งยืน"* — พ.ร.บ. วิศวกร พ.ศ. 2542
+> **Part of:** [[03_MAKER/03_maker|Maker]] — the **status climb**: the smith who learned to calculate. Civil engineering has other parents, in [[04_BUILDER/04_builder|Builder]] and [[06_WARRIOR_AND_GUARD/06_warrior-and-guard|Warrior and Guard]].
 
 ## What Is This?
 
-This is a **career guidance knowledge base** for Thai students considering engineering as a profession. It covers what engineering is, the major disciplines, what you'll learn, where you can study, how to get licensed, and what career paths exist.
+A career guidance knowledge base for anyone who wants to understand how a person becomes an engineer in Thailand, and what happens after.
 
-Engineering in Thailand is a **regulated profession** under the **Engineer Act B.E. 2542 (1999)** — พระราชบัญญัติวิศวกร. The **Council of Engineers Thailand (สภาวิศวกร)** issues engineering licenses and enforces professional standards.
+- Want the whole route from graduate to วุฒิวิศวกร? → [[03_MAKER/engineer/00_path|Engineer career path]]: ladder, pay by field, EEC, working abroad
+- Want to get in? → [[03_MAKER/engineer/00_guide|Engineer career guide]]: faculties, admission, fees, the licence levels
+- Where do the numbers come from? → [[03_MAKER/engineer/source|Engineer sources]]
 
-> **⚡ Engineering is one of Thailand's most sought-after degrees** — strong industry demand, high salaries, and the backbone of Thailand 4.0 and EEC (Eastern Economic Corridor) development.
+> 💡 **เรียนวิศวะไม่เท่ากับมีใบวิศวกร:** งาน "วิศวกรรมควบคุม" ต้องมีใบอนุญาตของสาขานั้น ส่วนงานนอกรายการควบคุม เช่น ซอฟต์แวร์ ทำได้โดยไม่ต้องมีใบ คำถามแรกจึงคือ **งานที่อยากทำต้องเซ็นแบบหรือเปล่า**
+
+## What the Job Is
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **ตั้งโจทย์** | รับความต้องการ แปลงเป็นข้อกำหนด | สร้างสิ่งที่ถูกต้องแต่ไม่มีใครใช้ |
+| **คำนวณและออกแบบ** | แรง ไฟ ความร้อน การไหล ต้นทุน | พัง ไฟไหม้ หรือแพงเกินจำเป็น |
+| **ตรวจและเซ็น** | รับรองแบบตามกฎหมาย | ความรับผิดตกที่คนเซ็น |
+| **คุมงาน** | ดูให้หน้างานตรงกับแบบ | แบบถูก แต่ของจริงผิด |
+| **เดินระบบและซ่อมบำรุง** | ทดสอบ วัดผล แก้ | หยุดผลิต หรืออุบัติเหตุ |
+
+ช่างสร้างและซ่อม วิศวกร **ออกแบบและรับรอง** เส้นแบ่งนี้คือหัวใจของอาชีพ
+
+## Who Is Who
+
+### ระดับใบอนุญาต (พ.ร.บ.วิศวกร มาตรา 46)
+
+| ระดับ | คือใคร | ขอบเขต (ตัวอย่างงานอาคาร) |
+|---|---|---|
+| **ภาคีวิศวกร** | จบปริญญาที่รับรอง ยื่นขอและผ่านการประเมิน 🔎 | ออกแบบไม่เกิน 4 ชั้น คุมงานไม่เกิน 8 ชั้น ออกแบบอาคารสาธารณะไม่ได้ |
+| **สามัญวิศวกร** | ภาคีที่ทำงานควบคุม ≥ 3 ปี และผ่านการประเมิน | ออกแบบและคุมงานได้ทุกขนาด |
+| **วุฒิวิศวกร** | ระดับสูงสุด | ทุกอย่างของสามัญ + งานให้คำปรึกษา |
+| **ภาคีวิศวกรพิเศษ** | ได้รับอนุญาตเป็นกรณีเฉพาะ | ตามที่ใบอนุญาตระบุ |
+
+### วิศวกรกับคนข้างเคียง
+
+| | วิศวกร | ช่างเทคนิค | สถาปนิก | นักวิทยาศาสตร์ |
+|---|---|---|---|---|
+| **คำถามหลัก** | จะทำให้ปลอดภัยในงบเท่านี้ได้อย่างไร | ทำให้มันเดินวันนี้ได้อย่างไร | คนจะอยู่กับมันอย่างไร | ทำไมมันเป็นแบบนี้ |
+| **กำกับโดย** | สภาวิศวกร (งานควบคุม) | — | สภาสถาปนิก | — |
+
+## How the Branch Split Off
+
+1. **The smith.** The mechanical engineer descends from the blacksmith: one craft family both designed and built.
+2. **Steam needed theory.** Carnot's work on the steam engine (1824) is the turn: calculation began to matter beside hand skill.
+3. **A professional body.** The Institution of Mechanical Engineers was founded in Birmingham on 27 January 1847, with George Stephenson as first president. The engineer designs and certifies; the machinist builds and repairs.
+4. **In Thai one word still covers the family.** **ช่าง** means craftsman, technician and mechanic at once.
+5. **Thailand licensed it.** The Engineer Act of 1999 (พ.ศ. 2542) took over from a licensing committee set up under a 1962 Act (พ.ศ. 2505), and created สภาวิศวกร.
+
+See [[11_professions-and-guilds]] for the general pattern: who is allowed to sign.
+
+## Who Sets the Rules?
+
+| Organisation | Role | Compulsory? |
+|---|---|---|
+| **สภาวิศวกร** | ออก พักใช้ และเพิกถอนใบอนุญาต รับรองปริญญา คุมจรรยาบรรณ | ✅ งานควบคุม |
+| **วสท. (EIT)** | มาตรฐานและโค้ดทางวิศวกรรม อบรม | สมัครใจ |
+| **TABEE** | รับรองหลักสูตรตามกรอบสากล เป็นหน่วยของสภาวิศวกร 🔎 | ขึ้นกับหลักสูตร |
+
+**สาขาควบคุม** 🔎 (กฎกระทรวง พ.ศ. 2565 ใช้ตั้งแต่ 2 ม.ค. 2566): โยธา เหมืองแร่ เครื่องกล ไฟฟ้า อุตสาหการ สิ่งแวดล้อม เคมี แต่ละสาขาควบคุมเฉพาะงานที่กฎกระทรวงระบุ
+
+- **ทำงานควบคุมโดยไม่มีใบอนุญาต:** จำคุกไม่เกิน 3 ปี หรือปรับไม่เกิน 60,000 บาท หรือทั้งจำทั้งปรับ (มาตรา 45, 71)
+- **แสดงตัวว่าเป็นผู้มีใบโดยไม่มีสิทธิ:** จำคุกไม่เกิน 1 ปี หรือปรับไม่เกิน 20,000 บาท หรือทั้งจำทั้งปรับ (มาตรา 47, 72)
+- **ถูกเพิกถอนใบอนุญาต:** ขอใหม่ได้เมื่อพ้น 5 ปี (มาตรา 65)
+
+## How Many Are There?
+
+> ยังไม่ได้หาข้อมูล แหล่งที่ควรเริ่ม: สถิติสมาชิกและผู้ถือใบอนุญาตของสภาวิศวกร แยกตามสาขาและระดับ
 
 ## Education Pathway
 
 ```mermaid
 flowchart TD
-    A[ม.6 Graduate<br/>สายวิทย์-คณิต] --> B[Apply via TCAS<br/>คณะวิศวกรรมศาสตร์]
-    B --> C["4-Year B.Eng. Program<br/>วศ.บ.<br/>&#40;Some fields 4-5 years&#41;"]
-    C --> D["Graduate<br/>+ Practical Experience"]
-    D --> E{License Path}
-    E -->|Associate| F["ภาคีวิศวกร<br/>Associate Engineer<br/>B.Eng. degree = automatic"]
-    E -->|Professional| G["สอบใบอนุญาต<br/>+ 3 years experience"]
-    G --> H["สามัญวิศวกร<br/>Professional Engineer<br/>Can sign off on designs"]
-    H --> I["วุฒิวิศวกร<br/>Senior Engineer<br/>Top tier license"]
-    F --> J[Career in Industry<br/>Private sector / Government<br/>Construction, Manufacturing, Tech]
-    H --> J
-    I --> J
-    C --> K["Master's / Ph.D.<br/>วศ.ม. / วศ.ด.<br/>Research, Academia, R and D"]
-    K --> J
+    M6["ม.6 สายวิทย์-คณิต"] --> T["TCAS<br/>วิศวกรรมศาสตร์"]
+    T --> B["วศ.บ. 4 ปี"]
+    B --> Q{"งานที่ทำเป็น<br/>วิศวกรรมควบคุมไหม"}
+    Q -->|"ไม่"| F["ซอฟต์แวร์ ผลิตภัณฑ์<br/>วิเคราะห์ ขาย"]
+    Q -->|"ใช่"| P["ยื่นขอและประเมิน<br/>ภาคีวิศวกร"]
+    P --> W["ทำงานควบคุม ≥ 3 ปี<br/>เก็บผลงาน"]
+    W --> S{"สัมภาษณ์"}
+    S -->|"≥ 70"| SP["สามัญวิศวกร"]
+    S -->|"50–69"| X["อบรมหรือทำรายงานเพิ่ม"]
+    S -->|"< 50"| Y["สอบข้อเขียน"]
+    X --> SP
+    Y --> SP
+    SP --> V["วุฒิวิศวกร"]
+    B --> MS["โท / เอก<br/>วิจัย อาจารย์"]
 ```
-
-## The 7 Knowledge Domains
-
-### 🧮 Foundations
-- [[01_Engineering_Foundations|01 Engineering Foundations]] — Engineering math, physics, mechanics, materials, drawing/CAD, programming, thermodynamics, fluid mechanics
-
-### 🏗️ Civil & Structural
-- [[02_Civil_Engineering|02 Civil Engineering]] — Structural analysis, geotechnical, transportation, water resources, construction management, surveying
-
-### ⚙️ Mechanical & Industrial
-- [[03_Mechanical_and_Industrial_Engineering|03 Mechanical & Industrial Engineering]] — Machine design, thermodynamics, manufacturing, quality control, supply chain, automation
-
-### ⚡ Electrical & Computer
-- [[04_Electrical_and_Computer_Engineering|04 Electrical & Computer Engineering]] — Circuits, electronics, power systems, telecommunications, embedded systems, software engineering
-
-### 🧪 Chemical & Environmental
-- [[05_Chemical_and_Environmental_Engineering|05 Chemical & Environmental Engineering]] — Process design, petrochemicals, materials, water/waste treatment, air pollution control
-
-### 🚀 Emerging Fields
-- [[06_Emerging_Engineering_Fields|06 Emerging Engineering Fields]] — AI/Robotics, aerospace, biomedical, renewable energy, nanotechnology, mechatronics, data engineering
-
-### 🎓 Career Pathways
-- [[03_MAKER/engineer/00_guide|University Guide & Career Paths]] — Top engineering faculties, TCAS, licensing levels, salaries by field, EEC opportunities, international careers
-
-## The Engineering Profession in Thailand
-
-### Regulatory Body
-
-| Organization | Thai Name | Role |
-|---|---|---|
-| **Council of Engineers Thailand** | สภาวิศวกร | Licensure, professional standards, ethics enforcement, continuing education |
-| **Engineering Institute of Thailand (EIT)** | วิศวกรรมสถานแห่งประเทศไทย (วสท.) | Professional development, standards, codes, conferences |
-
-### Legal Framework
-
-The profession is governed by the **Engineer Act B.E. 2542 (1999)** — พระราชบัญญัติวิศวกร พ.ศ. 2542.
-
-Key provisions:
-- Defines "engineering profession" and scope of practice
-- Establishes **สภาวิศวกร (Council of Engineers)**
-- Creates **3 license levels** — ภาคีวิศวกร, สามัญวิศวกร, วุฒิวิศวกร
-- Defines professional conduct and disciplinary processes
-- Penalties for unlicensed practice in controlled fields
-- **Controlled engineering fields** (must be licensed): civil, electrical (power), mechanical (HVAC, elevators), industrial, mining, environmental
-
-### Engineering License Levels
-
-| Level | Thai | Requirements | Can... |
-|---|---|---|---|
-| **Associate Engineer** | ภาคีวิศวกร | B.Eng. degree (accredited program) | Work under supervision of higher-level engineer |
-| **Professional Engineer** | สามัญวิศวกร | Associate + pass exam + ≥ 3 years experience | Independently practice; sign off on engineering designs |
-| **Senior Engineer** | วุฒิวิศวกร | Professional + ≥ 5 additional years + advanced exam/portfolio | Lead major projects; expert witness; mentor |
-
-### Common Fields & License Requirements
-
-| Field | Thai | License Required? | Primary Industries |
-|---|---|---|---|
-| **Civil** | โยธา | ✅ YES — all structural work | Construction, infrastructure, real estate |
-| **Electrical (Power)** | ไฟฟ้ากำลัง | ✅ YES — building electrical systems | Power generation, building systems |
-| **Mechanical (HVAC/Elevator)** | เครื่องกล | ✅ YES — HVAC, elevators | Building services, factories |
-| **Industrial** | อุตสาหการ | ✅ YES — factory systems | Manufacturing, automotive |
-| **Mining** | เหมืองแร่ | ✅ YES | Mining, quarrying |
-| **Environmental** | สิ่งแวดล้อม | ✅ YES — EIA, waste systems | Environmental consulting |
-| **Chemical** | เคมี | Partial | Petrochemical, food, pharma |
-| **Computer / Software** | คอมพิวเตอร์ | Not yet required | Tech, telecom, startups |
-| **Telecom** | โทรคมนาคม | Partial | Telecom networks |
-| **Aerospace** | อากาศยาน | Specialized | Aviation, defense |
-| **Biomedical** | ชีวการแพทย์ | Specialized | Medical devices, hospitals |
-
----
 
 ## Key Terminology
 
@@ -121,23 +115,42 @@ Key provisions:
 | วิศวกร | Engineer | Licensed professional |
 | วิศวกรรมศาสตรบัณฑิต (วศ.บ.) | Bachelor of Engineering (B.Eng.) | 4-year degree |
 | สภาวิศวกร | Council of Engineers Thailand | Regulatory body |
-| ภาคีวิศวกร | Associate Engineer | Entry license (B.Eng. = auto) |
+| ภาคีวิศวกร | Associate Engineer | ใบแรก ต้องยื่นขอ ไม่ได้มากับปริญญา |
 | สามัญวิศวกร | Professional Engineer | Can sign designs independently |
 | วุฒิวิศวกร | Senior Engineer | Top-tier expert license |
-| ใบอนุญาตประกอบวิชาชีพวิศวกรรม | Engineering License | 5-year renewal |
+| ใบอนุญาตประกอบวิชาชีพวิศวกรรม | Engineering License | อายุใบ 3 หรือ 5 ปี แหล่งข้อมูลไม่ตรงกัน 🔎 |
 | วสท. (EIT) | Engineering Institute of Thailand | Professional body |
 | วิศวกรรมควบคุม (Controlled Engineering) | Controlled Engineering Fields | Must be licensed to practice |
 | Engineering Drawing / CAD | การเขียนแบบวิศวกรรม | Core skill for all engineers |
-
----
+| เซ็นแบบ | Sign and certify drawings | สิทธิที่มาพร้อมความรับผิด |
+| PDU | Professional development unit | หน่วยอบรมที่ใช้ประกอบการเลื่อนระดับ |
 
 ## Reading Paths
 
-- **High school student exploring:** Start here → [[03_MAKER/engineer/00_guide|University Guide]] → Pick a discipline
-- **Undecided engineering student:** [[01_Engineering_Foundations|Foundations]] → Browse disciplines (02–06)
-- **Practicing engineer:** License level table above → Graduate studies
-- **Parent/guidance counselor:** [[03_MAKER/engineer/00_guide|University Guide]] → Return here
+### 🎓 For students and parents
+1. [[03_MAKER/engineer/00_guide|Career guide]] §2 and §6: which field, and whether it needs a licence
+2. [[03_MAKER/engineer/00_path|Career path]] §9: pay by field
+
+### 🔄 For career-changers
+1. [[03_MAKER/engineer/00_path|Career path]] §10: industries and the EEC
+2. [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]]: the branch with no licence
+
+### 🛠️ For working engineers
+1. [[03_MAKER/engineer/00_guide|Career guide]] §6: from ภาคี to สามัญ
+2. [[03_MAKER/engineer/00_path|Career path]] §11: working abroad, and the Washington Accord status
+
+## Study Notes (planned)
+
+> Status: planned — not yet written. Like software engineer, each field can grow into its own folder.
+
+- `01` Engineering foundations: mathematics, mechanics, materials, thermodynamics, drawing and CAD
+- `02` Civil engineering
+- `03` Mechanical and industrial engineering
+- `04` Electrical and computer engineering
+- `05` Chemical and environmental engineering
+- `06` Emerging fields: robotics, biomedical, aerospace, renewable energy
 
 ---
 
-> **Related Careers:** [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teaching]] (STEM), [[../architect/Architecture - Overview|Architecture]], [[Technician|ช่างเทคนิค]]
+> **Related Careers:** [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Architect · Technician · Surveyor · Industrial designer
+> **Family tree:** [[03_MAKER/03_maker|Maker]] · seam with [[04_BUILDER/04_builder|Builder]]

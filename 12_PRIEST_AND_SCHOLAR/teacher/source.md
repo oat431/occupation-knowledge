@@ -1,15 +1,37 @@
 # Teacher Sources
 
-> **Purpose:** Central reference for all source links used in the Teacher career guidance notes.
-> **How to use:** Verify links periodically. Update this file when sources change.
+> **Purpose:** Every law, licence rule, school link and pay figure behind the teacher notes, with how far each one was checked.
+> **How to use:** ✅ = opened and read. 🔎 = seen only in a search summary, so open it before relying on it. A link with no mark has not been checked.
+
+> ⚠️ **จุดอ่อนหลักของชุดนี้:** เรื่องใบอนุญาตอ่านจากเอกสารสรุปของคุรุสภา ไม่ใช่ตัวข้อบังคับ ส่วนค่าเรียน เงินเดือน และน้ำหนักคะแนนมาจากโน้ตเดิม (27 ก.ค. 2569) ที่ไม่ได้อ้างแหล่ง
 
 ---
 
-## University Program Links
+## Law & Licence (คุรุสภา)
 
-> **Note:** Some university websites may only be accessible from within Thailand. Links marked ✅ were verified accessible; others may need verification from a Thai IP.
+| Source | Description | URL |
+|---|---|---|
+| **สรุปข้อบังคับคุรุสภาว่าด้วยใบอนุญาตประกอบวิชาชีพ พ.ศ. 2565** (สำเนาบนเว็บ ศธจ.) | P 2 ปี / B 5 ปี / A 7 ปี, คุณสมบัติ, ข้อยกเว้นตามปีที่เข้าเรียน, ค่าธรรมเนียม, ประกาศ 15 ธ.ค. 2565 ใช้ 15 มี.ค. 2566 | https://ccopeo.moe.go.th/wp-content/uploads/2023/03/สรุปสาระสำคัญ-ข้อบังคับคุรุสภาว่าด้วยใบอ.pdf ✅ |
+| **คุรุสภา** | ใบอนุญาต รายชื่อปริญญาที่รับรอง ประกาศสอบ | https://www.ksp.or.th (เปิดได้ ก.ค. 2569) |
 
-### Verified Accessible
+> ⚠️ โน้ตเดิมเขียนว่ามีใบ A (5 ปี) และใบ B ชั่วคราว (2 ปี) **ไม่ถูกต้อง** ระบบปัจจุบันคือ P 2 / B 5 / A 7 ปี · เงื่อนไขต่ออายุ "100 ชั่วโมง" และเกณฑ์ผ่าน 60% ในโน้ตเดิมไม่พบแหล่งยืนยัน
+
+---
+
+## Admission (TCAS)
+
+| Source | Description | URL |
+|---|---|---|
+| **TCAS (ทปอ.)** | ระบบสมัครกลาง และเกณฑ์ของแต่ละหลักสูตร | https://www.mytcas.com ✅ เปิดได้ (ก.ค. 2569) |
+| **สทศ. (NIETS)** | TGAT / TPAT / A-Level | https://www.niets.or.th ✅ เปิดได้ (ก.ค. 2569) |
+| **OnDemand: ปฏิทิน TCAS70** | ตารางสอบและรอบสมัคร | https://www.ondemand.in.th/tcas-calendar/ 🔎 |
+| **Dream Nest Hub: TCAS70** | 4 รอบ, รอบ Admission 7–11 พ.ค. 2570 | https://dreamnesthub.com/tcas/70 🔎 |
+
+---
+
+## Schools
+
+### เปิดได้เมื่อ ก.ค. 2569
 
 | University | Faculty | URL |
 |---|---|---|
@@ -18,7 +40,7 @@
 | **Srinakharinwirot University** | คณะศึกษาศาสตร์ | https://www.edu.swu.ac.th ✅ |
 | **Rajabhat Universities** | วิทยาลัย/คณะครุศาสตร์ (40+ campuses) | https://www.rajabhat.ac.th ✅ |
 
-### Needs Verification (may require Thai IP)
+### ยังไม่ได้ตรวจ
 
 | University | Faculty | URL |
 |---|---|---|
@@ -36,50 +58,7 @@
 
 ---
 
-## TCAS & Admission
-
-| Source | Description | URL |
-|---|---|---|
-| **TCAS Official** | Thai University Central Admission System | https://www.mytcas.com ✅ |
-| **NIETS** | National Institute of Educational Testing Service (TGAT/TPAT/A-Level) | https://www.niets.or.th ✅ |
-| **TCAS Education Search** | Search for education programs on TCAS | https://www.mytcas.com (search "ครุศาสตร์" or "ศึกษาศาสตร์") |
-
-### TCAS Exam Weights (as of 2025)
-
-> **⚠️ Verify annually** — weights may change each admission cycle.
-
-| Exam | Typical Weight | Source |
-|---|---|---|
-| **TGAT** (ทั่วไป) | 20–30% | NIETS |
-| **TPAT 5** (ครุศาสตร์/ศึกษาศาสตร์ — Teaching Aptitude) | 20–30% | NIETS |
-| **A-Level Thai** | 10–15% | NIETS |
-| **A-Level English** | 10–15% | NIETS |
-| **A-Level Social Studies** | 5–10% | NIETS |
-
-**Note:** Exact weights vary by university. Check each university's TCAS announcement. Some programs may require additional subject-specific exams.
-
----
-
-## Professional Licensing
-
-| Source | Description | URL |
-|---|---|---|
-| **คุรุสภา (KSP)** | Teachers' Council of Thailand — licensing, standards, CPD | https://www.ksp.or.th ✅ |
-| **KSP License Verification** | Verify teacher license status | https://www.ksp.or.th (ตรวจสอบใบอนุญาต) |
-| **KSP Professional Standards** | Teaching professional standards | https://www.ksp.or.th (มาตรฐานวิชาชีพ) |
-
-### Licensing Requirements (verify against KSP)
-
-| Requirement | Details | Source |
-|---|---|---|
-| **Degree** | B.Ed. or equivalent from TCT-accredited program | KSP accreditation list |
-| **Professional Experience** | 1 year supervised teaching practice (internship) | KSP regulations |
-| **Professional Exam** | KSP professional competency assessment | KSP exam announcement |
-| **License Renewal** | Every 5 years, 100 CPD hours (หน่วยพัฒนาวิชาชีพ) | KSP regulations |
-
----
-
-## Career & Salary Data
+## Career & Pay
 
 | Source | Description | URL |
 |---|---|---|
@@ -115,17 +94,27 @@
 
 ---
 
+## History & Lineage
+
+| Source | Description | URL |
+|---|---|---|
+| **Priest and Scholar family tree** | École normale 1794, Lexington 1839, กระทรวงธรรมการ 2435, กระทรวงศึกษาธิการ 2484 | โน้ต 12_priest-and-scholar ใน vault นี้ |
+
+---
+
 ## Last Verified
 
 | Item | Date | Verified By |
 |---|---|---|
-| KSP website | 2026-07-27 | System check |
-| TCAS website | 2026-07-27 | System check |
-| NIETS website | 2026-07-27 | System check |
-| University URLs | 2026-07-27 | Partial (see ✅ marks) |
-| Salary data | Unverified | — |
-| Scholarship links | Unverified | — |
+| ระบบ P / B / A-License | 2026-12-20 | อ่านเอกสารสรุปของคุรุสภา |
+| รอบ TCAS70 | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| ลิงก์มหาวิทยาลัย | 2026-07-27 | เปิดได้บางส่วน |
+| พ.ร.บ. 2542, 2546, 2547 | — | ยังไม่ได้อ่านตัวบท |
+| ค่าเรียน เงินเดือน ทุน | — | ยังไม่ได้ตรวจ |
 
----
+### How to verify
 
-> **How to verify:** Open each link in your browser from Thailand. If a link is broken, search for the university name + "คณะครุศาสตร์" or "คณะศึกษาศาสตร์" on Google to find the current URL.
+1. เปิด https://www.ksp.or.th ดูรายชื่อปริญญาที่รับรอง ประกาศทดสอบ และเงื่อนไขต่ออายุ
+2. ดูเกณฑ์คะแนนของคณะใน https://www.mytcas.com
+3. ดูบัญชีเงินเดือนและวิทยฐานะที่เว็บ ก.ค.ศ.
+4. ดูประกาศสอบบรรจุครูผู้ช่วยรอบล่าสุดว่าวิชาเอกไหนมีอัตรา

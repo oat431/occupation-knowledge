@@ -30,7 +30,20 @@ A career guidance knowledge base for anyone thinking about professional cooking 
 - Already in a kitchen? → [[08_CARER_AND_SERVANT/chef/00_path|Chef career path]]: the ladder, pay, work settings, and working abroad
 - Where do the numbers come from? → [[08_CARER_AND_SERVANT/chef/source|Chef sources]]
 
-## Cook or Chef?
+## What the Job Is
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **วางเมนู** | จานที่ครัวทำไหวและลูกค้ายอมจ่าย | ของเหลือ ครัวตัน |
+| **สั่งและรับของ** | คุณภาพ ราคา ปริมาณ | ต้นทุนบานก่อนเปิดร้าน |
+| **เตรียม (mise en place)** | หั่น ต้ม หมัก แบ่งส่วน | พังตอนออเดอร์เข้าพร้อมกัน |
+| **ปรุงและส่งจาน** | รสเดิมทุกจาน ตามเวลา | ลูกค้าไม่กลับมา |
+| **ความสะอาดและอุณหภูมิ** | เก็บ ล้าง แยกดิบสุก | คนกินป่วย |
+| **คุมคนและต้นทุน** | ตารางงาน สอนงาน food cost | ทีมลาออก ร้านขาดทุน |
+
+สามขั้นแรกเกิดก่อนลูกค้าคนแรกเดินเข้าร้าน
+
+## Who Is Who: Cook or Chef?
 
 Thai uses **พ่อครัว / แม่ครัว** for the person who cooks and **เชฟ** for the person who runs the kitchen, though job ads mix them freely. The international job classification draws the same line: ISCO-08 puts **Chefs (3434)** with associate professionals and **Cooks (5120)** with service workers.
 
@@ -41,6 +54,15 @@ Thai uses **พ่อครัว / แม่ครัว** for the person who c
 | **Measured by** | รสชาติ ความเร็ว ความสม่ำเสมอ | food cost, ทีมที่ไม่ลาออก, ลูกค้ากลับมา |
 
 The distinction matters abroad. The UK lists chefs and cooks as separate visa occupations and treats them differently (see [[08_CARER_AND_SERVANT/chef/00_path|the career path]]).
+
+## How the Branch Split Off
+
+1. **The household cook.** Cooking was one task in the servant's bundle. Wealthy Roman households kept cooks among their slaves, and the collection known as *Apicius* assumes a kitchen with a staff.
+2. **The kitchen went public.** In the 19th century the restaurant and the grand hotel moved cooking out of the private house.
+3. **The brigade.** Auguste Escoffier, working with César Ritz at the Savoy in London in the 1890s, organised the kitchen into stations under a chef de cuisine. *Le Guide Culinaire* (1903) wrote the method down.
+4. **The title climbed, the law did not.** A chef is a cook who answers for the whole kitchen. No licence protects the word.
+
+Full story: [[08_CARER_AND_SERVANT/08_carer-and-servant|Carer and Servant]]. For occupations that did win a register, see [[11_professions-and-guilds]].
 
 ## Who Sets the Rules?
 
@@ -127,7 +149,7 @@ flowchart TD
 
 - `01` Kitchen foundations: knife work, heat, stocks and sauces, mise en place
 - `02` Thai cuisine: curry pastes, balance of flavours, regional kitchens, desserts
-- `03` Food safety: temperature control, cross-contamination, HACCP (start from [[01_GROWER_AND_HERDER/agriculture/05_Food_Processing_and_Safety|Food Processing and Safety]])
+- `03` Food safety: temperature control, cross-contamination, HACCP (shared ground with [[01_GROWER_AND_HERDER/agriculture/00_overview|Agriculture]])
 - `04` Kitchen management: food cost, menu engineering, rota, waste
 - `05` Opening a restaurant: permits, location, cash flow
 

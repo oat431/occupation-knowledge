@@ -34,7 +34,27 @@ A soldier is **an official of the state's armed force**: trained to use weapons,
 
 The legal frame: **พ.ร.บ. รับราชการทหาร พ.ศ. 2497** (conscription duty of Thai men), **พ.ร.บ. ระเบียบข้าราชการทหาร พ.ศ. 2521** (military civil service), **พ.ร.บ. ยศทหาร พ.ศ. 2475** (ranks), ระเบียบกระทรวงกลาโหมว่าด้วยการแต่งตั้งยศและการเลื่อนยศ พ.ศ. 2551.
 
-## Structure: who the soldier works for
+## What the Job Is
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **ฝึก** | ร่างกาย อาวุธ วินัย ทำซ้ำจนเป็นอัตโนมัติ | ตัดสินใจช้าในเวลาที่ไม่มีเวลา |
+| **เตรียมพร้อม** | ดูแลยุทโธปกรณ์ เวรยาม ซ้อมแผน | ของใช้ไม่ได้ในวันที่ต้องใช้ |
+| **ปฏิบัติการ** | ชายแดน ความมั่นคง ช่วยภัยพิบัติ | ชีวิตของคนข้าง ๆ |
+| **นำคน** | สั่ง สอน ดูแลความเป็นอยู่ | หน่วยไม่เชื่อใจกัน |
+| **งานในที่ตั้ง** | ธุรการ ส่งกำลังบำรุง ซ่อม | หน่วยหยุดทั้งหน่วย |
+
+ส่วนใหญ่ของอาชีพคือการเตรียมพร้อม ไม่ใช่การรบ
+
+## How the Branch Split Off
+
+1. **A wage for fighting.** The word *soldier* is usually traced to *solidus*, the coin of late Roman pay. Augustus kept a standing army with a chain of command and a promise of retirement.
+2. **Gunpowder.** Cannon appeared at Crécy in 1346, and infantry with firearms slowly pushed out the armoured knight.
+3. **The nation as reservoir.** On 16 August 1793 the French levée en masse conscripted men aged 18 to 25. Napoleon added a staff and a career officer corps.
+4. **Other trades left.** Police, firefighters and the military engineer became branches of their own.
+5. **In Thailand** the Military Service Act of 1954 (พ.ศ. 2497) still frames conscription.
+
+## Who Sets the Rules?
 
 | Organization | Thai Name | Role |
 |---|---|---|
@@ -46,7 +66,7 @@ The legal frame: **พ.ร.บ. รับราชการทหาร พ.ศ.
 
 **โครงสร้างกองทัพบก (ตามเครื่องหมายสังกัดทางการ):** กองทัพภาค 1–4 (ทภ.) → มณฑลทหารบก (มบ.) / จังหวัดทหารบก → กองพล (พล.) → กรม (เช่น กรมทหารราบที่ 1 = ร.1) → กองพัน (ร.1/2). หน่วยเฉพาะ: หน่วยบัญชาการรักษาดินแดน (นรด.), ศูนย์สงครามพิเศษ (ศสพ.), โรงเรียนเสนาธิการทหารบก, วิทยาลัยการทัพบก.
 
-## Ranks: three forces, one ladder (ยศทหาร)
+## Who Is Who: three forces, one ladder (ยศทหาร)
 
 ยศตาม พ.ร.บ. ยศทหาร พ.ศ. 2475 — เทียบชั้นกันทั้งสามเหล่าทัพ:
 
@@ -149,5 +169,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[06_WARRIOR_AND_GUARD/police_officer/00_overview|Police officer]] (the civilian twin), military engineer → [[04_BUILDER|builder]] seam, [[07_HEALER/nurse/00_overview|nursing]] (ทหารแพทย์ seam)
+> **Related Careers:** [[06_WARRIOR_AND_GUARD/police_officer/00_overview|Police officer]] (the civilian twin), military engineer → [[04_BUILDER/04_builder|builder]] seam, [[07_HEALER/nurse/00_overview|nursing]] (ทหารแพทย์ seam)
 > **Family tree:** [[06_WARRIOR_AND_GUARD/06_warrior-and-guard|Warrior and Guard]] — from hoplite to conscript to professional

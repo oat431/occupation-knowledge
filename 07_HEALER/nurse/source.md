@@ -1,15 +1,39 @@
-# Nursing Sources
+# Nurse Sources
 
-> **Purpose:** Central reference for all source links used in the Nursing career guidance notes.
-> **How to use:** Verify links periodically. Update this file when sources change.
+> **Purpose:** Every law, school link, exam rule and pay figure behind the nurse notes, with how far each one was checked.
+> **How to use:** ✅ = opened and read. 🔎 = seen only in a search summary, so open it before relying on it. A link with no mark has not been checked.
+
+> ⚠️ **จุดอ่อนหลักของชุดนี้:** ตัวบทกฎหมายอ่านแล้ว แต่ค่าเรียน เงินเดือน น้ำหนักคะแนน และอัตราสอบผ่านมาจากโน้ตเดิม (27 ก.ค. 2569) ที่ไม่ได้อ้างแหล่ง
 
 ---
 
-## University Program Links
+## Law & Licence (สภาการพยาบาล)
 
-> **Note:** Some university websites may only be accessible from within Thailand. Links marked ✅ were verified accessible; others may need verification from a Thai IP.
+| Source | Description | URL |
+|---|---|---|
+| **พ.ร.บ.วิชาชีพการพยาบาลและการผดุงครรภ์ พ.ศ. 2528 (ฉบับปรับปรุง)** (สำเนาบนเว็บวุฒิสภา อ่านถึงมาตรา 41) | นิยาม (ม.4), สภาการพยาบาล (ม.6–8), สมาชิก (ม.11), ข้อห้าม (ม.27), ประเภท ชั้น และอายุใบอนุญาต 5 ปี (ม.29), คุณสมบัติและการสอบ (ม.30), โทษทางวิชาชีพ (ม.41) | https://www.senate.go.th/assets/portals/122/fileups/438/files/พระราชบัญญัติวิชาชีพการพยาบาลและการผดุงครรภ์%20พ.ศ.%202528%20(ฉบับปรับปรุงล่าสุด).pdf ✅ |
+| **มาตรา 46 (โทษ)** | จำคุกไม่เกิน 2 ปี ปรับไม่เกิน 20,000 บาท | ตัวบทฉบับเดียวกัน ส่วนที่ยังไม่ได้อ่าน 🔎 |
+| **สภาการพยาบาล** | การสอบ การขึ้นทะเบียน การต่ออายุ 50 หน่วย | https://www.tnmc.or.th 🔎 |
+| **วารสารพยาบาลทหารบก** | การสอบ 8 วิชา ผ่านวิชาละ 60% | https://he02.tci-thaijo.org 🔎 |
 
-### Verified Accessible
+> ⚠️ โน้ตเดิมเขียนว่ากฎหมายคือ พ.ศ. 2540 แก้ไข 2550 **ไม่ถูกต้อง** ตัวหลักคือ พ.ศ. 2528 ส่วนปี 2540 เป็นฉบับแก้ไข (ฉบับที่ 2) เลขมาตราที่โน้ตเดิมอ้างก็ไม่ตรงกับตัวบท
+
+---
+
+## Admission (TCAS)
+
+| Source | Description | URL |
+|---|---|---|
+| **TCAS (ทปอ.)** | ระบบสมัครกลาง และเกณฑ์ของแต่ละหลักสูตร | https://www.mytcas.com ✅ เปิดได้ (ก.ค. 2569) |
+| **สทศ. (NIETS)** | TGAT / TPAT / A-Level | https://www.niets.or.th ✅ เปิดได้ (ก.ค. 2569) |
+| **OnDemand: ปฏิทิน TCAS70** | ตารางสอบและรอบสมัคร | https://www.ondemand.in.th/tcas-calendar/ 🔎 |
+| **Dream Nest Hub: TCAS70** | 4 รอบ, รอบ Admission 7–11 พ.ค. 2570 | https://dreamnesthub.com/tcas/70 🔎 |
+
+---
+
+## Schools
+
+### เปิดได้เมื่อ ก.ค. 2569
 
 | University | Faculty | URL |
 |---|---|---|
@@ -21,7 +45,7 @@
 | **Suranaree University of Technology** | สำนักวิชาพยาบาลศาสตร์ | https://nurse.sut.ac.th ✅ |
 | **Walailak University** | คณะพยาบาลศาสตร์ | https://nurse.wu.ac.th ✅ |
 
-### Needs Verification (may require Thai IP)
+### ยังไม่ได้ตรวจ
 
 | University | Faculty | URL |
 |---|---|---|
@@ -37,50 +61,7 @@
 
 ---
 
-## TCAS & Admission
-
-| Source | Description | URL |
-|---|---|---|
-| **TCAS Official** | Thai University Central Admission System | https://www.mytcas.com ✅ |
-| **NIETS** | National Institute of Educational Testing Service (TGAT/TPAT/A-Level) | https://www.niets.or.th ✅ |
-| **TCAS Nursing Search** | Search for nursing programs on TCAS | https://www.mytcas.com (search "พยาบาล") |
-
-### TCAS Exam Weights (as of 2025)
-
-> **⚠️ Verify annually** — weights may change each admission cycle.
-
-| Exam | Typical Weight | Source |
-|---|---|---|
-| **TGAT** (ทั่วไป) | 20–30% | NIETS |
-| **TPAT 1** (แพทย์) | 20–30% | NIETS |
-| **A-Level Biology** | 10–15% | NIETS |
-| **A-Level Chemistry** | 10–15% | NIETS |
-| **A-Level English** | 10–15% | NIETS |
-| **A-Level Math 1** | 5–10% | NIETS |
-
-**Note:** Exact weights vary by university. Check each university's TCAS announcement.
-
----
-
-## Professional Licensing
-
-| Source | Description | URL |
-|---|---|---|
-| **Thailand Nursing and Midwifery Council** | สภาการพยาบาล — licensing, exam, standards | https://www.tnmc.or.th ✅ |
-| **TNMC License Verification** | Verify nurse license status | https://www.tnmc.or.th (สมาชิก > ตรวจสอบรายชื่อ) |
-| **TNMC Exam Schedule** | Nursing licensure exam dates | https://www.tnmc.or.th (การสอบขึ้นทะเบียนฯ) |
-
-### Licensing Requirements (verify against TNMC)
-
-| Requirement | Details | Source |
-|---|---|---|
-| **Degree** | B.N.S. from TNMC-accredited program | TNMC accreditation list |
-| **Exam** | 8 subjects (4 general + 4 specialty) | TNMC exam announcement |
-| **License renewal** | Every 5 years, 50 CNE credits | TNMC regulations |
-
----
-
-## Career & Salary Data
+## Career & Pay
 
 | Source | Description | URL |
 |---|---|---|
@@ -113,17 +94,27 @@
 
 ---
 
+## History & Lineage
+
+| Source | Description | URL |
+|---|---|---|
+| **Healer family tree** | Nightingale 1860, Society of Trained Masseuses 1894, ศิริราช 2431 | โน้ต 07_healer ใน vault นี้ |
+
+---
+
 ## Last Verified
 
 | Item | Date | Verified By |
 |---|---|---|
-| TNMC website | 2026-07-27 | System check |
-| TCAS website | 2026-07-27 | System check |
-| NIETS website | 2026-07-27 | System check |
-| University URLs | 2026-07-27 | Partial (see ✅ marks) |
-| Salary data | Unverified | — |
-| Scholarship links | Unverified | — |
+| พ.ร.บ. 2528 มาตรา 1–41 | 2026-12-20 | อ่านสำเนาบนเว็บวุฒิสภา ไม่ได้เทียบราชกิจจานุเบกษา |
+| โทษ, 8 วิชา, 50 หน่วย | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| รอบ TCAS70 | 2026-12-20 | สรุปผลค้นหาเท่านั้น |
+| ลิงก์มหาวิทยาลัย | 2026-07-27 | เปิดได้บางส่วน |
+| ค่าเรียน เงินเดือน ทุน ต่างประเทศ | — | ยังไม่ได้ตรวจ |
 
----
+### How to verify
 
-> **How to verify:** Open each link in your browser from Thailand. If a link is broken, search for the university name + "คณะพยาบาลศาสตร์" on Google to find the current URL.
+1. เปิด https://www.tnmc.or.th ดูรายชื่อสถาบันที่รับรอง ประกาศสอบ และข้อบังคับการต่ออายุ
+2. ดูเกณฑ์คะแนนของคณะใน https://www.mytcas.com
+3. ดูค่าเทอมที่เว็บคณะโดยตรง
+4. หาเงินเดือนจากประกาศรับสมัครจริงของโรงพยาบาล ไม่ใช่ค่าเฉลี่ยจากเว็บรวม

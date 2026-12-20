@@ -1,111 +1,107 @@
 ---
+title: "Teacher: Overview"
 tags:
   - overview
+  - teacher
   - teaching
   - education
   - career
+  - licence
   - thai-education
-source: "Teachers' Council of Thailand Act B.E. 2546 (2003); Teachers and Educational Personnel Council Act; Ministry of Education Core Curriculum B.E. 2551"
-created: 2026-07-27
+source: "ข้อบังคับคุรุสภาว่าด้วยใบอนุญาตประกอบวิชาชีพ พ.ศ. 2565 (สรุปของคุรุสภา); พ.ร.บ.สภาครูและบุคลากรทางการศึกษา พ.ศ. 2546; โน้ตชุดเดิม ก.ค. 2569"
+created: 2026-12-20
 profession: "ครู (Teacher)"
-degree: "ค.บ. (ครุศาสตรบัณฑิต) / กศ.บ. (การศึกษาบัณฑิต) — Bachelor of Education (B.Ed.)"
-duration: "4-5 ปี (4-5 years, including teaching practicum)"
+degree: "ค.บ. / ศษ.บ. / กศ.บ. ที่คุรุสภารับรอง มีการปฏิบัติการสอนไม่น้อยกว่า 1 ปี"
+duration: "ปริญญาตรีทางการศึกษา (4 ปีในหลักสูตรปัจจุบัน 🔎) + ทดสอบสมรรถนะเพื่อรับใบอนุญาต"
 ---
 
-# Teaching — วิชาชีพครู
+# Teacher — ครู
 
-> *"A teacher affects eternity; he can never tell where his influence stops."* — Henry Adams
+> *เตรียมสอนหนึ่งคาบ แต่ต้องพร้อมสำหรับเด็กสี่สิบคนที่เข้าใจไม่พร้อมกัน*
 
-> *"ครู คือ ผู้ที่อบรมสั่งสอน ถ่ายทอดความรู้ และเป็นแบบอย่างที่ดีแก่ศิษย์ วิชาชีพครูเป็นวิชาชีพชั้นสูงที่ต้องได้รับใบอนุญาตประกอบวิชาชีพจากคุรุสภา"* — พ.ร.บ. สภาครูและบุคลากรทางการศึกษา พ.ศ. 2546
+> **Part of:** [[12_PRIEST_AND_SCHOLAR/12_priest-and-scholar|Priest and Scholar]] — the **transmission line**, the branch that hands knowledge to the young. The professor and the scientist are its siblings.
 
 ## What Is This?
 
-This is a **career guidance knowledge base** for Thai students considering teaching as a profession. It covers what teaching is, what you'll learn, how to get licensed, where you can study, and what career paths exist — whether in government schools, private schools, international schools, or alternative education.
+A career guidance knowledge base for anyone who wants to understand how a person becomes a teacher in Thailand, and what happens after.
 
-Teaching in Thailand is a **regulated profession** under the **Teachers and Educational Personnel Council Act B.E. 2546 (2003)** — พระราชบัญญัติสภาครูและบุคลากรทางการศึกษา. All teachers in licensed schools must hold a **Professional Teaching License (ใบอนุญาตประกอบวิชาชีพครู)** issued by the **Teachers' Council of Thailand (คุรุสภา)**.
+- Want the whole route from student teacher to expert teacher or principal? → [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Teacher career path]]: timeline, pay scale, settings
+- Want to get in? → [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Teacher career guide]]: faculties, admission, fees, the three licences
+- Where do the numbers come from? → [[12_PRIEST_AND_SCHOLAR/teacher/source|Teacher sources]]
+
+> 💡 **คำว่า "ใบประกอบ" มีสามใบแล้ว:** P (ปฏิบัติการสอน 2 ปี), B (ชั้นต้น 5 ปี) และ A (ชั้นสูง 7 ปี) เวลาใครบอกว่า "มีใบประกอบแล้ว" ให้ถามว่าใบไหน
+
+## What the Job Is
+
+| ขั้น | งาน | พลาดแล้วเกิดอะไร |
+|---|---|---|
+| **รู้จักเด็ก** | ดูว่าใครรู้อะไรมาแล้ว ใครมีเรื่องที่บ้าน | สอนให้เด็กที่ไม่มีอยู่จริง |
+| **ออกแบบ** | แปลงหลักสูตรแกนกลางเป็นคาบเรียน | สอนจบเล่ม แต่เด็กทำไม่ได้ |
+| **สอนและคุมห้อง** | อธิบาย ถาม ปรับกลางคาบ | เสียทั้งคาบให้ความวุ่นวาย |
+| **วัดผล** | ตรวจงาน ให้ฟีดแบ็ก ตัดเกรด | เด็กไม่รู้ว่าต้องแก้อะไร |
+| **งานรอบห้องเรียน** | เอกสาร โครงการ เวร ผู้ปกครอง | กินเวลาที่ควรใช้เตรียมสอน |
+
+ครูรับผิดชอบว่า **เด็กเรียนรู้จริงหรือไม่** ไม่ใช่แค่ว่าสอนครบหรือไม่
+
+## Who Is Who
+
+| เรียกว่า | คือใคร | ใบอนุญาต |
+|---|---|---|
+| **นักศึกษาฝึกสอน** | ปีที่ปฏิบัติการสอน | ❌ ฝึกภายใต้การดูแล |
+| **ครูอัตราจ้าง** | สัญญาจ้างรายปีของโรงเรียน | ต้องมีสิทธิสอนจากคุรุสภา |
+| **ครูผู้ช่วย** | ข้าราชการครูช่วงเริ่มต้น | ✅ |
+| **ครู คศ.1 → คศ.5** | ข้าราชการครูตามวิทยฐานะ | ✅ |
+| **ผู้บริหารสถานศึกษา** | ผู้อำนวยการ รองผู้อำนวยการ | ✅ ใบครู + ใบผู้บริหาร |
+| **ศึกษานิเทศก์** | พัฒนาครูและหลักสูตรของเขตพื้นที่ | ✅ ใบครู + ใบศึกษานิเทศก์ |
+| **ติวเตอร์** | สอนพิเศษ | ไม่ใช่วิชาชีพควบคุมตัวเดียวกัน |
+
+## How the Branch Split Off
+
+1. **The temple kept the school.** In Mesopotamia the scribal school sat beside the temple. In Siam monks taught boys to read and write, and the term **โรงเรียนวัด** keeps that memory.
+2. **The state needed teachers.** The École normale opened in Paris on 30 October 1794 to train teachers for state schools. The first US state-supported normal school opened at Lexington, Massachusetts, in 1839.
+3. **Mass schooling made a salaried job.** The branch split into primary teacher, secondary subject teacher and special educator.
+4. **Siam built a ministry.** The กระทรวงธรรมการ was set up on 1 April 1892 with religion and education in one department. It has been the กระทรวงศึกษาธิการ since 1941.
+5. **A council and a licence.** The 2003 Act (พ.ศ. 2546) gave คุรุสภา the licensing job. The 2022 regulation (พ.ศ. 2565) split the licence into P, B and A.
+
+The climb is real but incomplete: the teacher has a licence and a career ladder, but rarely the autonomy or pay of the professor. See [[11_professions-and-guilds]].
+
+## Who Sets the Rules?
+
+| Organisation | Role | Compulsory? |
+|---|---|---|
+| **คุรุสภา** | รับรองปริญญา ทดสอบสมรรถนะ ออกและต่อใบอนุญาต คุมจรรยาบรรณ | ✅ บังคับ |
+| **กระทรวงศึกษาธิการ / สพฐ.** | นโยบาย หลักสูตร นายจ้างของโรงเรียนรัฐส่วนใหญ่ | ✅ ถ้าสอนโรงเรียนรัฐ |
+| **ก.ค.ศ.** | บรรจุ วิทยฐานะ และวินัยของข้าราชการครู | ✅ ถ้ารับราชการ |
+
+| กฎหมาย | เรื่อง |
+|---|---|
+| **พ.ร.บ.การศึกษาแห่งชาติ พ.ศ. 2542** | กรอบใหญ่ของระบบการศึกษา |
+| **พ.ร.บ.สภาครูและบุคลากรทางการศึกษา พ.ศ. 2546** | คุรุสภา ใบอนุญาต มาตรฐานวิชาชีพ |
+| **พ.ร.บ.ระเบียบข้าราชการครูฯ พ.ศ. 2547** | ตำแหน่ง วิทยฐานะ วินัย |
+| **ข้อบังคับคุรุสภาว่าด้วยใบอนุญาตฯ พ.ศ. 2565** | P / B / A-License ใช้ตั้งแต่ 15 มี.ค. 2566 |
+
+- **โทษของการสอนโดยไม่มีใบอนุญาต:** ยังไม่ได้อ่านตัวบท พ.ร.บ. 2546 ต้องตรวจ
+
+## How Many Are There?
+
+> ยังไม่ได้หาข้อมูล แหล่งที่ควรเริ่ม: สถิติของ สพฐ. และคุรุสภา
 
 ## Education Pathway
 
 ```mermaid
 flowchart TD
-    A[ม.6 Graduate<br/>Any track] --> B[Apply via TCAS<br/>คณะครุศาสตร์ / ศึกษาศาสตร์]
-    B --> C["4-5 Year B.Ed. Program<br/>ค.บ. / กศ.บ.<br/>Includes 1 year practicum"]
-    C --> D["Graduate + Pass<br/>Teacher Licensure Exam<br/>คุรุสภา"]
-    D --> E{Pass?}
-    E -->|Yes| F["Professional Teaching License<br/>ใบอนุญาตประกอบวิชาชีพครู<br/>5-year validity"]
-    E -->|No| G["Provisional License<br/>ใบอนุญาตชั่วคราว<br/>Must pass within 2 years"]
-    G --> E
-    F --> H[Teaching Career<br/>Government / Private / International School]
-    H --> I["License Renewal<br/>ต่ออายุทุก 5 ปี<br/>CPD: Professional Development"]
-    F --> J["Graduate Degree<br/>ค.ม. / กศ.ม. / Ph.D."]
-    J --> K[Administrator / Academic / Specialist]
+    M6["ม.6 ทุกแผนการเรียน"] --> T["TCAS<br/>ครุศาสตร์ / ศึกษาศาสตร์"]
+    T --> B["ปริญญาทางการศึกษา<br/>ปฏิบัติการสอน ≥ 1 ปี"]
+    B --> P["P-License<br/>2 ปี"]
+    B --> EX{"ทดสอบสมรรถนะ<br/>ของคุรุสภา"}
+    P --> EX
+    EX -->|"ไม่ผ่าน"| EX
+    EX -->|"ผ่าน"| BL["B-License<br/>5 ปี"]
+    BL --> W["ครูรัฐ เอกชน นานาชาติ"]
+    W --> Q{"ประเมินคุณภาพ<br/>หรือวิทยฐานะชำนาญการขึ้นไป"}
+    Q -->|"ผ่าน"| AL["A-License<br/>7 ปี"]
+    W --> AD["ใบผู้บริหาร /<br/>ใบศึกษานิเทศก์"]
 ```
-
-## The 6 Knowledge Domains
-
-### 🏛️ Foundations
-- [[01_Foundations_of_Education|01 Foundations of Education]] — Philosophy, sociology, history of education; Thai education system; educational psychology
-
-### 📋 Curriculum & Instruction
-- [[02_Curriculum_and_Instruction|02 Curriculum & Instruction]] — Thai core curriculum, lesson planning, teaching methods, learning theories, instructional design
-
-### 🧠 Learner Development
-- [[03_Developmental_and_Learning_Psychology|03 Developmental & Learning Psychology]] — Child/adolescent development, learning theories, motivation, individual differences
-
-### 🎯 Classroom Practice
-- [[04_Classroom_Management_and_Assessment|04 Classroom Management & Assessment]] — Classroom environment, discipline, formative/summative assessment, rubrics, grading
-
-### 💻 Innovation
-- [[05_Educational_Technology_and_Innovation|05 Educational Technology & Innovation]] — EdTech, digital learning, media creation, AI in education, STEM/STEAM
-
-### 🌈 Inclusion
-- [[06_Special_Education_and_Inclusive_Practices|06 Special Education & Inclusive Practices]] — Learning disabilities, gifted education, inclusive classrooms, IEPs
-
-### 🎓 Career Pathways
-- [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|University Guide & Career Paths]] — Top education faculties, TCAS, licensing, salaries, career advancement
-
-## The Teaching Profession in Thailand
-
-### Regulatory Body
-
-| Organization | Thai Name | Role |
-|---|---|---|
-| **Teachers' Council of Thailand** | คุรุสภา | Professional licensing, standards, ethics, CPD |
-| **Ministry of Education** | กระทรวงศึกษาธิการ | Policy, curriculum, government schools |
-| **OBEC** (Office of the Basic Education Commission) | สพฐ. (สำนักงานคณะกรรมการการศึกษาขั้นพื้นฐาน) | Manages public basic education schools |
-| **OHEC** (Office of the Higher Education Commission) | สกอ. | University-level education |
-| **ONEC** (Office of National Education Commission) | สกศ. | Education policy and planning |
-
-### Legal Framework
-
-| Law | Key Points |
-|---|---|
-| **พ.ร.บ. การศึกษาแห่งชาติ พ.ศ. 2542 (National Education Act B.E. 2542)** | Foundation law — 12 years free education, learner-centered approach, education reform |
-| **พ.ร.บ. สภาครูและบุคลากรทางการศึกษา พ.ศ. 2546 (Teachers Council Act B.E. 2546)** | Establishes คุรุสภา; licensing, professional standards |
-| **พ.ร.บ. ระเบียบข้าราชการครูและบุคลากรทางการศึกษา พ.ศ. 2547** | Teacher civil service regulations |
-| **Basic Education Core Curriculum B.E. 2551 (2008, revised 2560)** | หลักสูตรแกนกลางการศึกษาขั้นพื้นฐาน — the national curriculum |
-
-### Types of Teaching Licenses
-
-| License Type | Thai | Valid For |
-|---|---|---|
-| **Professional License (License A)** | ใบอนุญาตประกอบวิชาชีพครู | 5 years, renewable with CPD |
-| **Provisional License (License B)** | ใบอนุญาตปฏิบัติการสอนชั่วคราว | 2 years, non-renewable — must pass exam |
-| **Administrative License** | ใบอนุญาตผู้บริหารสถานศึกษา | School directors |
-| **Educational Supervisor License** | ใบอนุญาตศึกษานิเทศก์ | Curriculum supervisors |
-
-### Professional Standards (มาตรฐานวิชาชีพครู)
-
-Issued by คุรุสภา, three domains:
-
-| Domain | Standards |
-|---|---|
-| **มาตรฐานความรู้ (Knowledge)** | 11 areas: language, philosophy, curriculum, psychology, measurement, classroom management, research, innovation, teacher professionalism |
-| **มาตรฐานประสบการณ์วิชาชีพ (Experience)** | Teaching practicum: ≥ 1 year supervised teaching |
-| **มาตรฐานการปฏิบัติงาน (Performance)** | 12 practice standards covering planning, teaching, assessment, professional development |
-| **มาตรฐานการปฏิบัติตน (Conduct)** | จรรยาบรรณวิชาชีพครู — 5 categories of professional ethics |
-
----
 
 ## Key Terminology
 
@@ -113,24 +109,43 @@ Issued by คุรุสภา, three domains:
 |---|---|---|
 | ครู | Teacher | Licensed professional educator |
 | คุรุสภา | Teachers' Council of Thailand | Licensing and regulatory body |
-| ครุศาสตรบัณฑิต (ค.บ.) | Bachelor of Education (B.Ed.) | 4-5 year degree |
-| ศึกษาศาสตรบัณฑิต (กศ.บ.) | Bachelor of Education (B.Ed.) | Alternative name |
-| ใบอนุญาตประกอบวิชาชีพครู | Professional Teaching License | 5-year renewable license |
-| การฝึกประสบการณ์วิชาชีพครู | Teaching Practicum | 1-year supervised student teaching |
+| ครุศาสตรบัณฑิต (ค.บ.) | Bachelor of Education (B.Ed.) | ชื่อปริญญาของคณะครุศาสตร์ |
+| ศึกษาศาสตรบัณฑิต (ศษ.บ.) / การศึกษาบัณฑิต (กศ.บ.) | Bachelor of Education (B.Ed.) | ชื่ออื่นของปริญญาเดียวกัน |
+| ใบอนุญาตประกอบวิชาชีพครู | Professional Teaching License | 2, 5 หรือ 7 ปี แล้วแต่ระดับ |
+| การฝึกประสบการณ์วิชาชีพครู | Teaching Practicum | ไม่น้อยกว่า 1 ปี |
 | หลักสูตรแกนกลาง | Core Curriculum | National curriculum B.E. 2551 |
 | จรรยาบรรณวิชาชีพครู | Teacher's Code of Ethics | Enforceable by คุรุสภา |
-| การพัฒนาตนเองทางวิชาชีพ (CPD) | Continuing Professional Development | Required for license renewal |
+| การพัฒนาตนเองทางวิชาชีพ (CPD) | Continuing Professional Development | เงื่อนไขการต่ออายุต้องดูประกาศคุรุสภา |
 | วิทยฐานะ | Academic Standing | Career advancement ranks |
-
----
+| P / B / A-License | Teaching, basic and advanced licence | ระบบตั้งแต่ 15 มี.ค. 2566 |
+| ครูคืนถิ่น | Return-home teacher programme | ทุนเรียนแล้วกลับไปสอนที่ภูมิลำเนา |
 
 ## Reading Paths
 
-- **High school student exploring:** Start here → [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|University Guide]] → [[01_Foundations_of_Education|What you'll study]]
-- **Student teacher (นักศึกษาครู):** [[02_Curriculum_and_Instruction|Curriculum]] → [[04_Classroom_Management_and_Assessment|Classroom Practice]]
-- **Practicing teacher advancing:** [[05_Educational_Technology_and_Innovation|Innovation]] → Graduate degrees
-- **Parent/guidance counselor:** [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|University Guide]] → Return here
+### 🎓 For students and parents
+1. [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Career guide]] §3 and §6: which door, and which licence you leave with
+2. [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Career path]] §9 and §12: pay and the work around the classroom
+
+### 🔄 For career-changers
+1. [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Career guide]] §1: what a non-education degree still lacks
+2. [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Career path]] §10: settings other than a state school
+
+### 🍎 For working teachers
+1. [[12_PRIEST_AND_SCHOLAR/teacher/00_guide|Career guide]] §7: renewing, and moving from B to A
+2. [[12_PRIEST_AND_SCHOLAR/teacher/00_path|Career path]] §8: วิทยฐานะ and the administrator route
+
+## Study Notes (planned)
+
+> Status: planned — not yet written.
+
+- `01` Foundations of education: philosophy, history, the Thai system
+- `02` Curriculum and instruction: the core curriculum, lesson planning, teaching methods
+- `03` Developmental and learning psychology
+- `04` Classroom management and assessment
+- `05` Educational technology and innovation
+- `06` Special education and inclusive practice
 
 ---
 
-> **Related Careers:** [[07_HEALER/nurse/00_overview|Nursing]], [[07_HEALER/psychologist/00_overview|Psychologist]], [[11_RULER_AND_STEWARD/lawyer/00_overview|Law]]
+> **Related Careers:** [[07_HEALER/psychologist/00_overview|Psychologist]] · [[07_HEALER/nurse/00_overview|Nurse]] · [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer]] · Professor · Instructional designer · Librarian
+> **Family tree:** [[12_PRIEST_AND_SCHOLAR/12_priest-and-scholar|Priest and Scholar]]
