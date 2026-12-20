@@ -73,6 +73,8 @@ flowchart LR
 
 The physician's branch is the one that went to school. Europe's first and most important medieval medical school, the Schola Medica Salernitana in Salerno, was founded in the 9th century and began in the dispensary of a monastery: a merge with the priest and scholar line. From there the learned physician became a university graduate, and specialization did the rest: one branch per organ, age group, and method.
 
+> The modern occupation folder: **[[07_HEALER/doctor/00_overview|doctor]]** — the whole path from medical school through the intern year, bonded service and residency, with pay and working abroad.
+
 New tools grew new branches. On 8 November 1895 Wilhelm Röntgen discovered X-rays, and medical imaging was born. For its first three decades there was no standard line between the technician who took the images and the physician who read them; by the 1930s the branch had split into the **radiographer** (a technologist) and the **radiologist** (a physician).
 
 The laboratory split the same way. Pathologists trained assistants to run their tests, and in 1928 the American Society of Clinical Pathologists set up a registry to certify them; the **medical technologist** runs and signs the test, the **pathologist** (a physician) diagnoses from it. In Thailand the technologist gained a separate licensing council under the Medical Technology Profession Act of 2004 (พ.ศ. 2547).
@@ -157,7 +159,7 @@ The habitat tells the history. The community pharmacist still works in retail (G
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families. Branches with a detailed entry guide include the [[07_HEALER/medical_technologist/00_guide|medical technologist guide]] and the [[07_HEALER/physical_therapist/00_guide|physical therapist guide]].
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. Branches with a detailed entry guide include the [[07_HEALER/doctor/00_guide|doctor guide]], the [[07_HEALER/medical_technologist/00_guide|medical technologist guide]] and the [[07_HEALER/physical_therapist/00_guide|physical therapist guide]].
 
 For centuries this family had two doors, and the door decided the status: physicians entered through the university, while surgeons and apothecaries entered through apprenticeship to a guild. The status climbs in this tree are largely the story of the apprenticeship doors being rebuilt as university doors, ending in today's licensing examinations, which control entry to every branch.
 
