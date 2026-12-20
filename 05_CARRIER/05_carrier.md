@@ -88,6 +88,8 @@ The Wright brothers flew at Kitty Hawk on **17 December 1903**, and the pilot wa
 
 Licensing is the status climb. A modern airline pilot holds type ratings, instrument qualifications, and recurrent simulator checks; the job is closer to a licensed engineer than to the barnstormer. The newest branch is the **drone pilot**, a remote operator licensed under a different regime, which is the old carrier's work with the body removed from the vehicle.
 
+> The modern occupation folder: **[[05_CARRIER/pilot/00_overview|pilot]]** — the four doors in Thailand, the Class 1 medical, licences, real costs and Pay to Fly, pay, duty limits, and working abroad.
+
 ### 3.5 The logistics manager: the carrier who thinks
 
 Containerisation is the hinge. On **26 April 1956** **Malcom McLean** loaded 58 trailer vans onto the refitted tanker **Ideal X** and sailed from Newark to Houston. The box made cargo handling cheap, killed the longshoreman's job, and moved the port's value from labour to land, cranes, and information. Once cargo could be tracked as a unit, the carrier could sell coordination rather than motion: the **logistics manager** plans routes, inventories, and schedules across road, rail, sea, and air.
@@ -144,7 +146,7 @@ The habitat is unusually tidy: almost the whole family sits in one ISIC section,
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The pilot branch is written up in detail: [[05_CARRIER/pilot/00_guide|pilot guide]] and [[05_CARRIER/pilot/00_path|pilot path]].
 
 The historical door was **apprenticeship aboard or beside the vehicle**: a boy went to sea, a porter learned the market, a messenger learned the route. The modern door is a **licence**: a driving licence, a pilot's licence, a certificate of competency for a ship's officer. The constant is that the carrier is trusted with someone else's property in motion, so entry always includes a test of responsibility as well as skill.
 
