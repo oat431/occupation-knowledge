@@ -152,5 +152,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Architect · Technician · Surveyor · Industrial designer
+> **Related Careers:** [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · [[02_HUNTER_FISHER_AND_GATHERER/geologist/00_overview|Geologist]] · Architect · Technician · Surveyor · Industrial designer
 > **Family tree:** [[03_MAKER/03_maker|Maker]] · seam with [[04_BUILDER/04_builder|Builder]]

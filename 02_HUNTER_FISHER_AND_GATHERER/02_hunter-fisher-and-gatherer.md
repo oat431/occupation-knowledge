@@ -84,6 +84,8 @@ Mining is foraging turned downward. Neolithic flint mines such as Grimes Graves 
 
 The status climb came through the school. The Freiberg Mining Academy, founded in 1765 in Saxony, was the world's first mining academy, teaching mining as a science rather than a craft, and it produced the mining engineer, geologist, and surveyor as distinct professions. The safety lamp, invented by Humphry Davy in 1815, marks the other side of the climb: the state began to regulate the mine, and the engineer became the person who could satisfy the inspector.
 
+> The modern occupation folder: **[[02_HUNTER_FISHER_AND_GATHERER/geologist/00_overview|geologist]]** — programmes, the five licence types, pay and the job market, and working abroad.
+
 ### 3.5 The forester: the first sustainability profession
 
 Forestry began as the management of a lord's woods: woodward, gamekeeper, and woodcutter in one. Its scientific turn came in the German states, where Georg Ludwig Hartig (1764-1837) and Heinrich Cotta turned the estate practice into a body of theory, and Hartig's 1791 work on forest taxation defined sustainability as a yield that leaves future generations at least as well off. That is the ancestor of every corporate sustainability report written today.
@@ -144,7 +146,7 @@ The habitat table shows the family's history in one column. The extractive branc
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The branch with a detailed entry guide is the [[02_HUNTER_FISHER_AND_GATHERER/geologist/00_guide|geologist guide]].
 
 The oldest door was the family and the boat: a fisher learned the tide and the net from a parent, and a hunter learned the ground from the men who walked it. The modern doors are schools and academies. Freiberg (1765) created the mining engineer by teaching the science; the forestry schools of the 19th century did the same for the forester; the ranger and warden academies of the 20th century turned the enforcement role into a trained career. The constant is that the entry test is local knowledge: a fisheries scientist who cannot read a stock and a ranger who cannot read a track are both useless, whatever their certificate says.
 
