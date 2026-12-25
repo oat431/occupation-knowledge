@@ -13,7 +13,7 @@ created: 2026-12-03
 
 An Obsidian vault about what people do for a living: why humans work, where each kind of job came from, how you get into an occupation, and how you grow once you are in it.
 
-> **Status:** 18 occupations, each with the same four starting notes (since 2026-12-20). `software_engineer` is the one developed beyond them, with 19 role folders. Migrated from other vaults on 2026-12-03.
+> **Status:** 19 occupations, each with the same four starting notes (since 2026-12-20). `software_engineer` is the one developed beyond them, with 19 role folders. Migrated from other vaults on 2026-12-03.
 
 ## Pre-flight: set up `~/knowledge_base`
 
@@ -74,7 +74,7 @@ Ordered from work on **things**, through work on **people**, to work on **data**
 | 08 | `08_CARER_AND_SERVANT/` | people | chef (nurse links from 07) |
 | 09 | `09_PERFORMER_AND_ARTIST/` | people | 3d_animator |
 | 10 | `10_MERCHANT/` | people and data | trader (accountant links from 13) |
-| 11 | `11_RULER_AND_STEWARD/` | people and data | lawyer |
+| 11 | `11_RULER_AND_STEWARD/` | people and data | lawyer, economist |
 | 12 | `12_PRIEST_AND_SCHOLAR/` | data | teacher |
 | 13 | `13_SCRIBE_AND_RECORD_KEEPER/` | data | accountant, software_engineer |
 

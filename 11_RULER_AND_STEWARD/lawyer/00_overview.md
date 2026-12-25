@@ -143,5 +143,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[06_WARRIOR_AND_GUARD/police_officer/00_overview|Police officer]] · [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_overview|Accountant]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Judge · Prosecutor · Diplomat · Compliance officer
+> **Related Careers:** [[06_WARRIOR_AND_GUARD/police_officer/00_overview|Police officer]] · [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_overview|Accountant]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · [[11_RULER_AND_STEWARD/economist/00_overview|Economist]] · Judge · Prosecutor · Diplomat · Compliance officer
 > **Family tree:** [[11_RULER_AND_STEWARD/11_ruler-and-steward|Ruler and Steward]]

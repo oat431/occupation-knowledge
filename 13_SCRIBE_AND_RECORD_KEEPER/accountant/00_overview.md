@@ -144,5 +144,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer]] · [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · Auditor · Tax adviser · Financial analyst · Actuary
+> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Lawyer]] · [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · [[11_RULER_AND_STEWARD/economist/00_overview|Economist]] · Auditor · Tax adviser · Financial analyst · Actuary
 > **Family tree:** [[13_SCRIBE_AND_RECORD_KEEPER/13_scribe-and-record-keeper|Scribe and Record Keeper]] · second parent in [[10_MERCHANT/10_merchant|Merchant]]

@@ -73,6 +73,8 @@ China supplied the family's greatest reform. The imperial examination system, wi
 
 Europe copied the idea slowly. The Northcote-Trevelyan report, published in February 1854, recommended that entry to the British civil service be by merit, enforced through examination; its authors knew the Chinese precedent. The Civil Service Commission followed in 1855, and the senior British civil service acquired the nickname "mandarins" from the resemblance. The 20th-century welfare state then multiplied the ministries, and the civil servant became a policy professional, at home with files, committees, and legislation.
 
+> The modern occupation folder for the adviser beside the civil servant: **[[11_RULER_AND_STEWARD/economist/00_overview|economist]]** — the state title เศรษฐกร, the central bank, what economics graduates really do, and working abroad.
+
 ### 3.3 The diplomat: the ruler's voice abroad
 
 The envoy is as old as the border, but the resident ambassador is an Italian invention of the 15th century, when the city-states began keeping permanent representatives at each other's courts. Before that, diplomacy was a mission: send a man, get an answer, bring him home.
@@ -132,7 +134,7 @@ The habitat splits the family in a way the tree does not. The judge and the dipl
 
 ## 7. Seams with other trees
 
-- **Priest and scholar (12):** divine kingship, and the examination as a test of sacred texts ([[12_priest-and-scholar]]).
+- **Priest and scholar (12):** divine kingship, and the examination as a test of sacred texts ([[12_priest-and-scholar]]); the economist is the scholar who advises the steward.
 - **Warrior and guard (06):** the officer as governor, and the police as the state's everyday force.
 - **Scribe and record-keeper (13):** bureaucracy is the scribe working for the steward ([[13_scribe-and-record-keeper]]).
 - **Merchant (10):** the chartered company, the tax farm, and the regulation of markets.
@@ -140,7 +142,7 @@ The habitat splits the family in a way the tree does not. The judge and the dipl
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. Two branches have a detailed entry guide: the [[11_RULER_AND_STEWARD/lawyer/00_guide|lawyer guide]] and the [[11_RULER_AND_STEWARD/economist/00_guide|economist guide]].
 
 The door has changed three times. Birth was the first door: office belonged to the family that held it. Purchase was the second: venal office made the steward's post a piece of property. Examination was the third, and it is the one that stuck: China's test, then the British commission, then the degree and the competitive exam that still gate the civil service, the bar, the foreign service, and, more loosely, the executive trainee scheme. The manager is the exception: he still enters by apprenticeship, a business degree, or a track record, which is why management remains the least credentialled branch of a family built on credentials.
 

@@ -155,5 +155,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_overview|Accountant]] · [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · Investment consultant · Fund manager · Investment analyst · Risk manager · Quantitative analyst
+> **Related Careers:** [[13_SCRIBE_AND_RECORD_KEEPER/accountant/00_overview|Accountant]] · [[13_SCRIBE_AND_RECORD_KEEPER/software_engineer/00_overview|Software engineer]] · [[11_RULER_AND_STEWARD/economist/00_overview|Economist]] · Investment consultant · Fund manager · Investment analyst · Risk manager · Quantitative analyst
 > **Family tree:** [[10_MERCHANT/10_merchant|Merchant]]
