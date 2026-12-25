@@ -74,6 +74,8 @@ The medieval world folded the court architect, the Greek master builder, and the
 
 The institutional climb began in France. In **1671** Jean-Baptiste Colbert founded the **Académie royale d'architecture**, the first royal academy devoted to architecture. The Revolution closed it, and in **1819** its successor opened as the **École des Beaux-Arts**, which trained architects through the studio and the Prix de Rome. The **RIBA** followed in **1834** (royal charter **1837**), but statutory registration waited for the **Architects (Registration) Act 1931**: before it, anyone could call themselves an architect.
 
+> The modern occupation folder: **[[04_BUILDER/architect/00_overview|architect]]** — the three licence levels, the council exam, programmes, pay and the job market, and working abroad.
+
 ### 3.2 The mason: the lodge and the guild
 
 The mason cuts, dresses, and lays stone. London's records date the trade's organisation: the first secure evidence of a masons' guild comes from the Common Council elections of **1376**, a fraternity existed by **1389**, Masons' Hall by **1463**, and the ordinances were ratified in **1481**.
@@ -102,7 +104,7 @@ For most of history the master builder was the manager: he ran the lodge and too
 
 ### 3.7 In Thailand: a school, a licence, and a site
 
-Thailand's first school of architecture opened at **Chulalongkorn University in 1933** (พ.ศ. 2476), founded by **Nart Potiprasat**: architecture became a university subject rather than a royal works department. The **Engineers Act B.E. 2505 (1962)** requires the **ใบ กว.** licence for civil, mechanical, electrical, and several other branches, issued by the **Council of Engineers** (สภาวิศวกร). The Thai names separate the roles: **สถาปนิก** (architect), **วิศวกรโยธา** (civil engineer), **ช่างก่อสร้าง** (construction worker), **ผู้รับเหมา** (contractor).
+Thailand's first school of architecture opened at **Chulalongkorn University in 1933** (พ.ศ. 2476), founded by **Nart Potiprasat**: architecture became a university subject rather than a royal works department. The **Engineers Act B.E. 2505 (1962)** requires the **ใบ กว.** licence for civil, mechanical, electrical, and several other branches, issued by the **Council of Engineers** (สภาวิศวกร). The architect has a law of their own: under the **Architects Act B.E. 2543 (2000)** the **Architect Council** (สภาสถาปนิก) licenses four branches, from buildings to interiors. The Thai names separate the roles: **สถาปนิก** (architect), **วิศวกรโยธา** (civil engineer), **ช่างก่อสร้าง** (construction worker), **ผู้รับเหมา** (contractor).
 
 ## 4. The moves in this tree
 
@@ -143,7 +145,7 @@ Thailand's first school of architecture opened at **Chulalongkorn University in 
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families.
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The architect branch is written up in detail: [[04_BUILDER/architect/00_guide|architect guide]].
 
 Historically this family had two doors, and the door decided the status. Masons and carpenters entered by **apprenticeship**: seven years with a master, a set of tools, and a lodge that guarded the trade. Architects and engineers entered by **school**: the Académie, the École des Ponts, the Beaux-Arts, and later the university. The licensing exam now stands at the end of both.
 
