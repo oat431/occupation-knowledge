@@ -156,5 +156,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Law]] (the courtroom side of the same system), [[07_HEALER/nurse/00_overview|Nursing]] (forensic/medical seam), security guard (private branch of the same family tree)
+> **Related Careers:** [[11_RULER_AND_STEWARD/lawyer/00_overview|Law]] (the courtroom side of the same system), [[07_HEALER/nurse/00_overview|Nursing]] (forensic/medical seam), [[02_HUNTER_FISHER_AND_GATHERER/park_ranger/00_overview|Park ranger]] (arrest powers inside the forest), security guard (private branch of the same family tree)
 > **Family tree:** [[06_WARRIOR_AND_GUARD/06_warrior-and-guard|Warrior and Guard]] — how the police split from the town watch in 1829

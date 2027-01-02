@@ -174,5 +174,5 @@ flowchart TD
 
 ---
 
-> **Related Careers:** [[03_MAKER/engineer/00_overview|Engineer]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Mining engineer · Petroleum engineer · Surveyor · Park ranger · Gemmologist
+> **Related Careers:** [[03_MAKER/engineer/00_overview|Engineer]] · [[12_PRIEST_AND_SCHOLAR/teacher/00_overview|Teacher]] · Mining engineer · Petroleum engineer · Surveyor · [[02_HUNTER_FISHER_AND_GATHERER/park_ranger/00_overview|Park ranger]] · Gemmologist
 > **Family tree:** [[02_HUNTER_FISHER_AND_GATHERER/02_hunter-fisher-and-gatherer|Hunter, Fisher and Gatherer]] · seams with [[04_BUILDER/04_builder|Builder]] (nothing stands without ground) and [[10_MERCHANT/10_merchant|Merchant]] (ore is only ore at a price)

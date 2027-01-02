@@ -98,6 +98,8 @@ Yellowstone was established in 1872 as the first national park, and the job of p
 
 This is where the tree's main move becomes visible. The ancestor took freely from a commons; the descendant is paid to protect the commons from taking. The status climb is real, with uniforms, academies, and badges, but the work is an inversion of the ancestor's work, not a continuation of it.
 
+> The modern occupation folder: **[[02_HUNTER_FISHER_AND_GATHERER/park_ranger/00_overview|park ranger]]** — the two ways in, the contracts behind one uniform, pay, danger, and working abroad.
+
 ### 3.7 In Thailand: fisheries, forests, and mines
 
 Thailand's version of this tree has three strong branches: ประมง (fisheries), ป่าไม้ (forestry), and เหมือง (mining). The forestry branch changed course on 17 January 1989, when a Cabinet resolution banned commercial logging in natural forests after the floods and landslides of 1988; the state has managed the forest without commercial logging ever since. The fisheries branch was forced to modernize in 2015, when the European Union issued Thailand a "yellow card" for illegal, unreported, and unregulated fishing; the Royal Ordinance on Fisheries B.E. 2558 (2015) followed, and the state's inspectors gained powers the old Fisheries Act of 1947 had never given them.
@@ -146,7 +148,7 @@ The habitat table shows the family's history in one column. The extractive branc
 
 ## 8. How people enter it
 
-> Status: STUB. The full treatment waits for a future note on entry paths across the families. The branch with a detailed entry guide is the [[02_HUNTER_FISHER_AND_GATHERER/geologist/00_guide|geologist guide]].
+> Status: STUB. The full treatment waits for a future note on entry paths across the families. The branches with a detailed entry guide are the [[02_HUNTER_FISHER_AND_GATHERER/geologist/00_guide|geologist guide]] and the [[02_HUNTER_FISHER_AND_GATHERER/park_ranger/00_guide|park ranger guide]].
 
 The oldest door was the family and the boat: a fisher learned the tide and the net from a parent, and a hunter learned the ground from the men who walked it. The modern doors are schools and academies. Freiberg (1765) created the mining engineer by teaching the science; the forestry schools of the 19th century did the same for the forester; the ranger and warden academies of the 20th century turned the enforcement role into a trained career. The constant is that the entry test is local knowledge: a fisheries scientist who cannot read a stock and a ranger who cannot read a track are both useless, whatever their certificate says.
 
